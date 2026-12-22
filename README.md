@@ -19,12 +19,14 @@ Type a name or a word of a title in the search box.
 | | |
 |---|---|
 | Conferences in the atlas | 29 of 29 (DATE 1998 to 2026) |
-| Papers | 8700 |
+| Papers | 7729 |
+| Industry papers (Designers' Forum and industrial sessions; counted apart) | 269 |
+| Posters (counted apart) | 974 |
 | Keynotes, panels and invited talks | 754 |
-| Sessions | 2230 (1998 with their chairs) |
-| Authors | 18484 |
-| People without a paper (chairs, speakers) | 779 |
-| Co-author links | 77938 |
+| Sessions | 2244 |
+| Authors | 18592 |
+| People without a paper (chairs, speakers) | 686 |
+| Co-author links | 78062 |
 
 The exact numbers of the current build are in [`data/stats.json`](data/stats.json).
 
@@ -45,6 +47,10 @@ keynote or a panel.
 proceedings), title by title. The few papers of the proceedings that dblp does not list are added from
 Crossref; they are listed in [`data/additions.tsv`](data/additions.tsv).
 
+**Industry papers** are a category of their own too: the papers of the Designers' Forum, which DATE describes as
+a track for practical, industry-oriented design experiences, and of the sessions called "industrial". The list of
+these sessions is in [`data/atlas.yaml`](data/atlas.yaml) (field `kinds`).
+
 **Posters** are a category of their own (labelled "poster", counted apart from papers): the papers of the
 interactive presentation, poster and late breaking results sessions, and the PhD Forum posters, which are
 not in the proceedings and come only from the programmes (`tools/add_programme_posters.py`; posters known
@@ -64,7 +70,7 @@ If dblp is wrong (one person split in two, or two people joined), the fix is a l
 
 ## Not in yet
 
-- Posters, university booth demos, PhD forum, workshops and tutorials of the programmes
+- University booth demos, the PhD forum of 1998-2011 and 2015-2020, workshops and tutorials of the programmes
   (only keynotes, panels and talks of special sessions are taken from the programmes).
 - A few papers per year are not found in the programme and are shown without a session
   (most in 2022: 75 papers).
