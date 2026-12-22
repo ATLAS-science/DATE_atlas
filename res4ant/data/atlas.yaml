@@ -1,0 +1,24 @@
+# Settings of the RES4ANT atlas. The workshop was held only together with DATE, so it has no
+# repository of its own: it lives in the folder res4ant/ of the DATE atlas, and its page is docs/res4ant/
+# (build: ATLAS_SUB=res4ant). Made by tools/import_workshops.py.
+id: res4ant
+short: "RES4ANT"
+name: "International Workshop on RESource Awareness and Application Auto-tuning in Adaptive and heterogeNeous compuTing"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/DATE_atlas
+site: https://atlas-science.github.io/DATE_atlas/res4ant/
+intro: >-
+  Every circle is a person who gave a paper, a poster or a talk at RES4ANT, the International Workshop on RESource Awareness and Application Auto-tuning in Adaptive and heterogeNeous compuTing:
+  a one-time workshop on programs that tune themselves to the computer they run on.
+  It was held together with DATE, the conference Design, Automation and Test in Europe,
+  in 2016, and had its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The authors have the ids of dblp, the computer science bibliography, where dblp knows them.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Every edition is complete.
+talks_note: >-
+  Keynotes, invited talks and panels are shown with a label and counted apart from the papers; turn them
+  off in the list “Show”.

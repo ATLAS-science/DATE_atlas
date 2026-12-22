@@ -1,0 +1,65 @@
+# One row per edition. number: the workshop's own number, dates: its own day (empty = the days of DATE), missing: what is not found yet.
+workshop	year	number	dates	web	missing
+threedint	2009		April 24, 2009	https://past.date-conference.com/date09/conference/workshop-W5	
+threedint	2010		March 12, 2010		
+threedint	2011		March 18, 2011		
+threedint	2012		March 16, 2012	https://past.date-conference.com/date12/conference/session/W5	
+threedint	2013		March 22, 2013	https://past.date-conference.com/date13/conference/workshop-W5	
+threedint	2014		March 28, 2014	https://past.date-conference.com/date14/conference/workshop-w5	
+threedint	2015		March 13, 2015	https://past.date-conference.com/date15/conference/workshop-w05	
+threedint	2022		March 18, 2022	https://date22.date-conference.com/workshop/w02	
+threedint	2023			https://date23.date-conference.com/workshop/w02	
+threedint	2024			https://date24.date-conference.com/workshop/w02	
+threedint	2025			https://date25.date-conference.com/workshop/w02	
+tpmces	2014		March 28, 2014	https://past.date-conference.com/date14/conference/workshop-w8	the session chairs
+asd	2019	1	March 29, 2019	https://www.dagstuhl.de/dagpub/978-3-95977-102-3	
+asd	2020	2	March 13, 2020	https://www.dagstuhl.de/dagpub/978-3-95977-141-2	
+cimws	2020		March 13, 2020	https://date20.date-conference.com/workshop/w02	the keynote and the invited talk (they were still open)
+dgpu	2014	1	March 28, 2014	https://past.date-conference.com/date14/conference/workshop-w1	
+uncert	2015		March 13, 2015	https://past.date-conference.com/date15/conference/workshop-w07	the list of the organizers
+duhde	2014	1	March 28, 2014	https://past.date-conference.com/date14/conference/workshop-w4	
+duhde	2015	2	March 13, 2015	https://past.date-conference.com/date15/conference/workshop-w04	
+duhde	2016	3	March 18, 2016	https://past.date-conference.com/date16/conference/workshop-w02	
+duhde	2017	4	March 31, 2017	https://past.date-conference.com/date17/conference/workshop-w03	
+duhde	2018	5	March 23, 2018	https://past.date-conference.com/date18/conference/workshop-w04	
+duhde	2019	6	March 29, 2019	https://date19.date-conference.com/conference/workshop-w04	the authors of the papers
+earts	2021		February 5, 2021	https://date21.date-conference.com/workshop/w01a	
+earts	2022		March 18, 2022	https://date22.date-conference.com/workshop/w01	the co-authors of the papers (only the speakers are named)
+ecoes	2023	1		https://date23.date-conference.com/workshop/w01	the authors of the posters
+ecoes	2024	2		https://date24.date-conference.com/workshop/w01	the full first names of the speakers
+ecoes	2025	3		https://date25.date-conference.com/workshop/w01	
+emergmem	2016	1	March 18, 2016	https://past.date-conference.com/date16/conference/workshop-w07	
+emergmem	2017	2	March 31, 2017	https://past.date-conference.com/date17/conference/workshop-w02	the co-authors of the papers and posters (only the speakers are named)
+emergmem	2018	3	March 23, 2018	https://past.date-conference.com/date18/conference/workshop-w02	the co-authors of the papers (only the speakers are named)
+ermavss	2016		March 18, 2016	https://ceur-ws.org/Vol-1566	
+es4cps	2014		March 28, 2014	https://doi.org/10.1145/2589650	the sessions, their chairs and the keynotes
+esiit	2018	1	March 23, 2018	https://past.date-conference.com/date18/conference/workshop-w06	the session chairs and the full first names of some authors
+esiit	2019	2	March 29, 2019	https://date19.date-conference.com/conference/workshop-w06	the session chairs
+eslm	2022		March 18, 2022	https://date22.date-conference.com/workshop/w07	the session chairs
+his	2015	1	March 13, 2015	https://arxiv.org/html/1502.07241	
+mbed	2010	1	March 12, 2010	https://past.date-conference.com/date10/content/w6-1st-workshop-model-based-engineering-embedded-systems-design-m-bed-2010	the title of the paper by Niklas Mellegård and Miroslaw Staron (the page prints another title twice)
+mbed	2011	2	March 18, 2011		the programme
+mifi	2015	1	March 13, 2015	https://past.date-conference.com/date15/conference/workshop-w01	
+mifi	2016	2	March 18, 2016	https://past.date-conference.com/date16/conference/workshop-w03	the chair of the first session
+nanosec	2023	1		https://spp-nanosecurity.uni-stuttgart.de/nanosec23	
+nanosec	2024	2		https://spp-nanosecurity.uni-stuttgart.de/nanosec24	
+nanosec	2025	3		https://spp-nanosecurity.uni-stuttgart.de/nanosec25	
+nanosec	2026	4		https://spp-nanosecurity.uni-stuttgart.de/nanosec26	
+neucomp	2013	1	March 22, 2013	https://past.date-conference.com/date13/conference/workshop-w3	the session chairs
+neucomp	2015	2	March 13, 2015	https://past.date-conference.com/date15/conference/workshop-w03	the posters and the session chairs
+optics	2015	1	March 13, 2015	https://past.date-conference.com/date15/conference/workshop-w09	
+optics	2016	2	March 18, 2016	https://past.date-conference.com/date16/conference/workshop-w06	
+optics	2017	3	March 31, 2017	https://past.date-conference.com/date17/conference/workshop-w06	
+optics	2018	4	March 23, 2018	https://past.date-conference.com/date18/conference/workshop-w01	
+optics	2019	5	March 29, 2019	https://date19.date-conference.com/conference/workshop-w01	the session chairs, and the last authors of the posters with more than three authors
+osda	2019	1	March 29, 2019	https://osda.gitlab.io/19	the sessions and their chairs
+osda	2023	3		https://date23.date-conference.com/workshop/w04	the titles of the invited talks (the name of the project each one is about is shown), session chairs
+osda	2024	4		https://date24.date-conference.com/workshop/w04	
+ossmpic	2025			https://date25.date-conference.com/workshop/w05	the co-authors of most papers and posters (only the speakers are named)
+ppes	2011		March 18, 2011	https://drops.dagstuhl.de/entities/volume/OASIcs-volume-18	the sessions and their chairs
+recps	2026			https://date26.date-conference.com/workshop/w01	the session chairs
+res4ant	2016	1	March 18, 2016	https://ceur-ws.org/Vol-1643	
+rescuews	2021		February 5, 2021	https://date21.date-conference.com/workshop/w04	
+sloha	2021		February 5, 2021	https://arxiv.org/html/2102.00818	
+sussec	2022		March 18, 2022	https://date22.date-conference.com/workshop/w09	the co-authors of the papers (only the speakers are named)
+wicert	2013	1	March 22, 2013	https://past.date-conference.com/date13/conference/workshop-w8	

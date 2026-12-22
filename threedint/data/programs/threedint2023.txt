@@ -1,0 +1,17 @@
+# 3D Integration 2023, held with DATE 2023
+# source: https://date23.date-conference.com/workshop/w02 (read 2026-12-22)
+# GAP: the programme names talks only, no papers or posters.
+@session Keynote | Peter Ramm {Peter Ramm Dblpedxfbaa}
+@keynote Chiplets for AI - AI for chiplets | Paul Franzon {Paul D. Franzon Dblpfxpauldfranzon}
+@session Chiplet based systems |
+@invited Occamy - A 432-core RISC-V Based 2.5D Chiplet System for Ultra-Efficient (Mini) Floating-Point Computation | Gianna Paulin {Gianna Paulin Dblpcbaxbaig}
+@invited Toward industrialization of 2.5D/3D heterogeneous solutions for ASICs | Fady Abouzeid {Fady Abouzeid Dblpjexhffa}; Philippe Roche {Philippe Roche Dblpbhxdgjj}
+@invited Energy-Efficient Communication in 2.5D Integrated Systems | Vasilis F. Pavlidis {Vasilis F. Pavlidis Dblpedxdhbe}
+@invited Why Advanced Packaging & 3D Integration Does Matter to Everybody | Anna Fontanelli {Anna Fontanelli Dblpiixbffa}
+@session Advanced 3D architecture and design methodology |
+@invited Temperature-Aware Design of 3D-Stacked Accelerators | Ayse K. Coskun {Ayse K. Coskun Dblphjxdjef}
+@invited Thermally aware 3D sign-off and design enablement of 3-dies stack | Mohamed Naeim {Mohamed Naeim Dblpdfbxahjd}; Dragomir Milojevic {Dragomir Milojevic Dblpidxddei}
+@invited 3D Integration and Advanced Packaging for Modular Quantum Computer based on Diamond Spin Qubits | Ryoichi Ishihara {Ryoichi Ishihara Dblpiixeebe}
+@invited Efficient In Sensor processing based on advanced 3D technologies | Sébastien Thuriès {Sébastien Thuriès Dblpbecxadbg}
+@invited Integrating Fault Tolerance for 2.5D/3D Chiplets Using the Advanced Interface Bus (AIB) | Antoine Rouget {Antoine Rouget Dblpebexfafb}
+@invited Efficient and Reliable Hardware Architectures based on Vertical Nanowire FETs | Bastien Deveautour {Bastien Deveautour Dblpbidxfaha}

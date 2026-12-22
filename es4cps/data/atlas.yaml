@@ -1,0 +1,24 @@
+# Settings of the ES4CPS atlas. The workshop was held only together with DATE, so it has no
+# repository of its own: it lives in the folder es4cps/ of the DATE atlas, and its page is docs/es4cps/
+# (build: ATLAS_SUB=es4cps). Made by tools/import_workshops.py.
+id: es4cps
+short: "ES4CPS"
+name: "International Workshop on Engineering Simulations for Cyber-Physical Systems"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/DATE_atlas
+site: https://atlas-science.github.io/DATE_atlas/es4cps/
+intro: >-
+  Every circle is a person who gave a paper, a poster or a talk at ES4CPS, the International Workshop on Engineering Simulations for Cyber-Physical Systems:
+  a one-time workshop on trying out machines with built-in computers, such as cars, in a computer model before they are built.
+  It was held together with DATE, the conference Design, Automation and Test in Europe,
+  in 2014, and had its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The authors have the ids of dblp, the computer science bibliography, where dblp knows them.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: 2014: the sessions, their chairs and the keynotes.
+talks_note: >-
+  Keynotes, invited talks and panels are shown with a label and counted apart from the papers; turn them
+  off in the list “Show”.

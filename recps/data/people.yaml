@@ -1,0 +1,44 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Most people here are dblp people (tools/import_workshops.py writes their dblp ids),
+# so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:byeonggil-jun-dblpedixfgdj, dblp: "438/5639"}
+  - {id: name:chanhee-lee-dblpjjxiiidyc, dblp: "99/8883-2"}
+  - {id: name:davide-quaglia-dblpiaxegic, dblp: "80/4682"}
+  - {id: name:deeksha-prahlad-dblpeafxjcjc, dblp: "405/9292"}
+  - {id: name:edward-a-lee-dblpidxieg, dblp: "83/846"}
+  - {id: name:ehsan-khodadad-dblpcdaxfbfj, dblp: "230/5159"}
+  - {id: name:elia-brentarolli-dblpeebxgage, dblp: "441/6064"}
+  - {id: name:enrico-fraccaroli-dblpbhaxachf, dblp: "170/0275"}
+  - {id: name:erling-jellum-dblpdcjxdgfi, dblp: "329/3658"}
+  - {id: name:franco-fummi-dblpfaxcaij, dblp: "50/2089"}
+  - {id: name:george-zhao-dblpbeexedib, dblp: "144/4381"}
+  - {id: name:georgios-l-stavrinides-dblpjexhdjc, dblp: "94/7392"}
+  - {id: name:giovanni-pollo-dblpdfhxdfci, dblp: "357/3528"}
+  - {id: name:hoeseok-yang-dblpdfxfdej, dblp: "35/5349"}
+  - {id: name:hokeun-kim-dblpcexddhh, dblp: "24/3377"}
+  - {id: name:hwisoo-so-dblpbdcxibfc, dblp: "132/8152"}
+  - {id: name:jeronimo-castrillon-dblpaexfdch, dblp: "04/5327"}
+  - {id: name:luca-benvenuti-dblpigxfjai, dblp: "86/5908"}
+  - {id: name:luca-pezzarossa-dblpbiexfcei, dblp: "184/5248"}
+  - {id: name:maria-k-michael-dblpbaxcgdd, dblp: "10/2633"}
+  - {id: name:martin-schoeberl-dblpcjxdaag, dblp: "29/3006"}
+  - {id: name:mehdi-ghasemi-dblpdaxbaicgyd, dblp: "30/10826-3"}
+  - {id: name:michel-a-reniers-dblprxmichelareniers, dblp: "r/MichelAReniers"}
+  - {id: name:pawan-kumar-dblpfdxhhd, dblp: "53/773"}
+  - {id: name:pietro-turco-dblpeagxahgg, dblp: "406/0766"}
+  - {id: name:ruicong-ni-dblpeeaxjcea, dblp: "440/9240"}
+  - {id: name:sara-vinco-dblpcfxhdff, dblp: "25/7355"}
+  - {id: name:sebastiano-gaiardelli-dblpdaexjcij, dblp: "304/9289"}
+  - {id: name:tassilo-tanneberger-dblpddhxcgfa, dblp: "337/2650"}
+  - {id: name:tejeswini-jayaramareddy-dblpeeaxedji, dblp: "440/4398"}
+  - {id: name:theocharis-theocharides-dblpfjxdjdd, dblp: "59/3933"}
+  - {id: name:tiziano-villa-dblpfcxfebd, dblp: "52/5413"}

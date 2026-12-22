@@ -1,0 +1,17 @@
+# DUHDe 2018 (5th DUHDe), held with DATE 2018
+# source: https://past.date-conference.com/date18/conference/workshop-w04 (read 2026-12-22)
+@session Design Understanding for Risk Reduction |
+Design Risk Analysis Based on Version Control Data | Raviv Gal {Raviv Gal Dblpbdjxcfhd}
+A Test Register Assignment Method to Reduce the Number of Test Patterns Using Controller Augmentation | Syun Takeda; Toshinori Hosokawa {Toshinori Hosokawa Dblpefxidj}; Hiroshi Yamazaki {Hiroshi Yamazaki Dblpgdxeahd}; Masayoshi Yoshimura {Masayoshi Yoshimura Dblpggxdbfe}
+A Secure Design Method to Detect for Trojan Circuit inserted in Manufacturing Process | Yoshinobu Okuda; Kohei Ohyama; Masayoshi Yoshimura {Masayoshi Yoshimura Dblpggxdbfe}
+@session Turning Data into Knowledge: Tools and Applications I |
+SymbiYosys: Investigating and Verifying Hardware Designs with Formal Open Source Tools | Clifford Wolf {Clifford Wolf Dblpbcbxbegj}
+Modeling Heterogeneous Embedded Systems with TTool | Daniela Genius {Daniela Genius Dblpdbxefcg}; Marie-Minerve Louërat {Marie-Minerve Louërat Dblpagxdgae}; François Pêcheux {François Pêcheux Dblpbjxdifc}; Ludovic Apvrille {Ludovic Apvrille Dblpefxbdgh}; Haralampos-G. Stratigopoulos {Haralampos-G. Stratigopoulos Dblpbbxeab}
+@session Turning Data into Knowledge: Tools and Applications II |
+UMLAUT: Synthesis of Natural Language from Constrained UML Models | Martin Ring {Martin Ring Dblpbdcxajga}; Jannis Stoppe {Jannis Stoppe Dblpdbxifhd}; Rolf Drechsler {Rolf Drechsler Dblpdxrolfdrechsler}
+Subtree Identification for Generating Assertions from Natural Language Descriptions | Ian G. Harris {Ian G. Harris Dblpjjxecae}
+Time-stamps for Hardware Simulation Models Accurate Time-back Annotation | Rehab Massoud {Rehab Massoud Dblpcafxccbe}; Jannis Stoppe {Jannis Stoppe Dblpdbxifhd}; Rolf Drechsler {Rolf Drechsler Dblpdxrolfdrechsler}
+@session Current and Future Techniques |
+Unconventional Computing - What, Why and How | Jan Madsen {Jan Madsen Dblpmxjanmadsen}
+PGSL: Identifying Functional Primitives in Hardware Description Language (HDL) Specifications | Christian Krieg {Christian Krieg Dblpbcexcejg}; Martin Mosbeck {Martin Mosbeck Dblpcdcxacjj}; Clifford Wolf {Clifford Wolf Dblpbcbxbegj}; Axel Jantsch {Axel Jantsch Dblpdixfhee}
+Execution Environment for Dynamic Software Runtime Examination | Kenneth Schmitz {Kenneth Schmitz Dblpbeixbiaf}; Oliver Keszöcze {Oliver Keszöcze Dblpfixbaafc}; Jannis Stoppe {Jannis Stoppe Dblpdbxifhd}; Rolf Drechsler {Rolf Drechsler Dblpdxrolfdrechsler}

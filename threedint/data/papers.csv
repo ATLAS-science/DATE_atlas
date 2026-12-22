@@ -1,0 +1,215 @@
+edition,year,kind,title,people,session,track,programme
+1,2009,session,Session 1,Lisa G. McIlrath,,,threedint2009.txt
+1,2009,keynote,The Promise of Through-Silicon Vias,Sitaram Arkalgud,Session 1,,threedint2009.txt
+1,2009,invited,Requirements for Design-for-3D Environment,Riko Radojcic,Session 1,,threedint2009.txt
+1,2009,session,Session 2,Peter Schneider,,,threedint2009.txt
+1,2009,paper,3D Integration Perspective for Multimedia Products,Dominique Henoff; Laurent Bonnot,Session 2,,threedint2009.txt
+1,2009,paper,Z-Axis Interconnections: Fabrication and Electrical Performance,Voya R. Markovich; Rabindra N. Das; Michael Rowlands; John Lauffer,Session 2,,threedint2009.txt
+1,2009,paper,Impact of Design Choices on 3D SiC Manufacturing Cost,Dimitrios Velenis; Michele Stucchi; Erik Jan Marinissen; Eric Beyne,Session 2,,threedint2009.txt
+1,2009,session,Session 3,Yuan Xie,,,threedint2009.txt
+1,2009,paper,Clock and Power Distribution Networks for 3D Integrated Circuits,Ioannis Savidis; Eby G. Friedman; Vasilis F. Pavlidis; Giovanni De Micheli,Session 3,,threedint2009.txt
+1,2009,paper,Hierarchical Cache System for 3D-Multi-Core Processors in Sub 90nm CMOS,Kumiko Nomura; Keiko Abe; Shinobu Fujita; Yasuhiko Kurosawa; Atsushi Kageshima,Session 3,,threedint2009.txt
+1,2009,paper,Test Strategies for 3D Die-Stacked Integrated Circuits,Dean L. Lewis; Hsien-Hsin S. Lee,Session 3,,threedint2009.txt
+1,2009,session,Panel,,,,threedint2009.txt
+1,2009,panel,The Future of 3D Integration From All Angles,Pol Marchal (moderator); Lisa G. McIlrath; Krishnendu Chakrabarty; Paul Siblerud; Nicolas Sillon; Pascal Urard; Geert Van der Plas,Panel,,threedint2009.txt
+1,2009,session,Poster Sessions 1 & 2,,,,threedint2009.txt
+1,2009,poster,3D Technologies and Data Structures – An Overview,Robert Fischbach; Jens Lienig,Poster Sessions 1 & 2,,threedint2009.txt
+1,2009,poster,System-Level Exploration of 3D Interconnection Schemes,Kostas Siozios; Antonis Papanikolaou; Alexandros Bartzas; Dimitrios Soudris,Poster Sessions 1 & 2,,threedint2009.txt
+1,2009,poster,3D Integrated Smart Antenna Systems,Nakul Haridas; Tughrul Arslan,Poster Sessions 1 & 2,,threedint2009.txt
+1,2009,poster,3D Integration Program Overview,Laurent Bonnot; Pascal Ancey; Damien Riquet; Pascal Urard; David Henry; Astrid Astier,Poster Sessions 1 & 2,,threedint2009.txt
+1,2009,poster,Topology Exploration and Buffer Sizing for 3D Networks-on-Chip,Alexandros Bartzas; Kostas Siozios; Dimitrios Soudris,Poster Sessions 1 & 2,,threedint2009.txt
+1,2009,poster,Closed-Form Equations for Through-Silicon Via Parasitics in 3D ICs,Roshan Weerasekera; Dinesh Pamunuwa; Matt Grange; Hannu Tenhunen; Li-Rong Zheng,Poster Sessions 1 & 2,,threedint2009.txt
+1,2009,poster,"3D-NOCs, TSVs, Asynchronous Circuits, and Serial Vertical Links",Abbas Sheibanyrad; Frédéric Pétrot,Poster Sessions 1 & 2,,threedint2009.txt
+1,2009,poster,Modular Modeling of RF Behavior of Interconnect Structures in 3D Integration,Jörn Stolle; Sven Reitz; Peter Schneider; Andreas Wilde,Poster Sessions 1 & 2,,threedint2009.txt
+1,2009,poster,Evaluating Noise Coupling Issues in Mixed-Signal 3D ICs,Liuchun Cai; Ramesh Harjani,Poster Sessions 1 & 2,,threedint2009.txt
+1,2009,poster,"Design, Verification and Simulation of 3D Circuit",Guruprasad Katti; Bart De Wachter; Marc Nelis; Morin Dehan; Miroslav Cupak; Kristof Croes; Gerd Beeckman; Pol Marchal; Michele Stucchi; Wim Dehaene,Poster Sessions 1 & 2,,threedint2009.txt
+1,2009,poster,Examination of Delay and Signal Integrity Metrics in TSVs,Matt Grange; Roshan Weerasekera; Dinesh Pamunuwa; Hannu Tenhunen,Poster Sessions 1 & 2,,threedint2009.txt
+1,2009,poster,On-Chip Waveform Capturing Functionality Partitioned for 3D Realization,Yuuki Araga; Yoji Bando; Takushi Hashida; Makoto Nagata,Poster Sessions 1 & 2,,threedint2009.txt
+1,2009,poster,Thermal Aware Test Scheduling for Stacked Multi-Chip Modules,N. S. Vinay; Virendra Singh; Erik Larsson,Poster Sessions 1 & 2,,threedint2009.txt
+1,2009,poster,A Prospective Analysis of High-Frequency Cross-Coupling Mechanisms for the Next 3D Packaging Generation,Roberto Antonicelli,Poster Sessions 1 & 2,,threedint2009.txt
+1,2009,poster,Power Integrity Issues in 3D ICs using TSVs,Waqar Ahmad; Qiang Chen; Roshan Weerasekera; Hannu Tenhunen; Li-Rong Zheng,Poster Sessions 1 & 2,,threedint2009.txt
+1,2009,poster,Core Test Wrapper Optimization for 3D ICs with TSVs,Brandon Noia; Krishnendu Chakrabarty,Poster Sessions 1 & 2,,threedint2009.txt
+1,2009,poster,Application of Substrate Noise Simulation Methodology to 3D Stacking,Stephane Bronckers; Geert Van der Plas; Pol Marchal; Yves Rolain,Poster Sessions 1 & 2,,threedint2009.txt
+1,2009,poster,Impact of Thinning on 65nm Device Performance,Dan Perry; Urmi Ray; Sam Gu; Mark Nakamoto; Wing Sy; Kevin Wang; Wouter Ruythooren; Bart Swinnen; Yu Yang; Jurgen Burggraf; David Matheis-Weiss; C. J. Berry; KiWook Lee,Poster Sessions 1 & 2,,threedint2009.txt
+1,2009,poster,Bandwidth Optimization for Through Silicon Via Bundles in 3D ICs,Awet Yemane Weldezion; Li-Rong Zheng; Hannu Tenhunen; Roshan Weerasekera; Dinesh Pamunuwa,Poster Sessions 1 & 2,,threedint2009.txt
+1,2009,poster,Water-Level Based Manufacturing Technologies for Realization of TSV and 3D-Based Applications,Stefan Pargfrieder; Daniel Burgstaller; Otto Bobenstetter; Bioh Kim,Poster Sessions 1 & 2,,threedint2009.txt
+1,2009,poster,SOC Test Architecture and Method for 3D-IC,Chih-Yen Lo; Yu-Tsao Hsing; Li-Ming Denq; Cheng-Wen Wu,Poster Sessions 1 & 2,,threedint2009.txt
+1,2009,poster,Vertical Links for 3D Network-on-Chip,Igor Loi; Federico Angiolini; Luca Benini,Poster Sessions 1 & 2,,threedint2009.txt
+4,2012,session,Session 1: Opening,Stephan Eggersglüß,,,threedint2012.txt
+4,2012,keynote,Design of 3D Specific Systems: Prospectives and Interface Requirements,Paul D. Franzon,Session 1: Opening,,threedint2012.txt
+4,2012,invited,3D IC Test Challenges and Emerging Solutions,Stephen Pateras,Session 1: Opening,,threedint2012.txt
+4,2012,session,"Session 3: Design, Automation and Test of 3D-ICs",Andreas Hansson,,,threedint2012.txt
+4,2012,paper,"Fabrication Cost Analysis for 2D, 2.5D, and 3D IC Design",Chao Zhang; Guangyu Sun,"Session 3: Design, Automation and Test of 3D-ICs",,threedint2012.txt
+4,2012,paper,Performance and Efficiency of 3D Stacked DRAM in a Multicore System,Sachin Idgunji; Djordje Jevdjic; Dragomir Milojevic; Emre Özer,"Session 3: Design, Automation and Test of 3D-ICs",,threedint2012.txt
+4,2012,paper,Designing a 3D Stacked Vector Cache,Ryusuke Egawa; Yusuke Endo; Jubei Tada; Hiroyuki Takizawa; Hiroaki Kobayashi; Gensuke Goto,"Session 3: Design, Automation and Test of 3D-ICs",,threedint2012.txt
+4,2012,paper,Quality Inspection Strategy in 3D-Chip Formation Process,Wolfram Steller; Stephan Dobritz; Juliane Krause,"Session 3: Design, Automation and Test of 3D-ICs",,threedint2012.txt
+4,2012,paper,TSV Cost Aware Circuit Partitioning for 3D-SOCs,Amit Kumar; Sudhakar M. Reddy; Irith Pomeranz; Bernd Becker,"Session 3: Design, Automation and Test of 3D-ICs",,threedint2012.txt
+4,2012,paper,Dynamic Thermal Optimization for 3D NOC,Ra'ed Al-Dujaily; Terrence S. T. Mak; Fei Xia; Alex Yakovlev; Kai-Pui Lam; Chi-Sang Poon,"Session 3: Design, Automation and Test of 3D-ICs",,threedint2012.txt
+4,2012,session,Session 4: Efficient 3D System-in-Package,Urban Ingelsson,,,threedint2012.txt
+4,2012,paper,System-in-Package: Need for a Coherent Chip-Package-Board View,Klaus Pressel,Session 4: Efficient 3D System-in-Package,,threedint2012.txt
+4,2012,paper,Adapting WLP technologies for packaging of MEMS-SiP,Heikki Kuisma; Sami Nurmi,Session 4: Efficient 3D System-in-Package,,threedint2012.txt
+4,2012,paper,Failure analysis of open TSV interconnects,Frank Altmann; Franz Schrank,Session 4: Efficient 3D System-in-Package,,threedint2012.txt
+4,2012,paper,Defect analysis in wafer bonded interfaces for 3D integration,Matthias Petzold; Cathal Cassidy,Session 4: Efficient 3D System-in-Package,,threedint2012.txt
+4,2012,paper,Aspects of probing fine pitch structures in 3D using dedicated probe tools,Thomas Thärigen; Peter Hanaway; Stojan Kanev; Erik Jan Marinissen,Session 4: Efficient 3D System-in-Package,,threedint2012.txt
+4,2012,paper,Contact-less testing platform based on capacitive coupling: I/O pad and probe-card design considerations,Roberto Canegallo; Eleonora Franchi; Cristian Gozzi; Andrea Santomartino,Session 4: Efficient 3D System-in-Package,,threedint2012.txt
+4,2012,session,Session 6: Invited Talk,Bjørn B. Larsen,,,threedint2012.txt
+4,2012,invited,"Design, Implementation, and Test of 3D-MAPS - a Many-Core Processor Using 3-D Integration Technology",Hsien-Hsin S. Lee,Session 6: Invited Talk,,threedint2012.txt
+4,2012,session,Session 7: Panel Discussion,,,,threedint2012.txt
+4,2012,panel,Chip package and board co-design challenges and solution for 3D ICs,Jochen Reisinger (moderator); Peter Schneider; Rainer Kress; Heiko Dudek; Franz Schrank; Ridha Hamza,Session 7: Panel Discussion,,threedint2012.txt
+4,2012,session,Poster Sessions 2 and 5,,,,threedint2012.txt
+4,2012,poster,Timing-aware and Efficient TSV Grouping for 3D-ICs,Yi Zhao; Saqib Khursheed; Bashir M. Al-Hashimi,Poster Sessions 2 and 5,,threedint2012.txt
+4,2012,poster,Cell-Based Die-to-Die Wire-Independent Clock Synchronization,Ji-Wei Ke; Shi-Yu Huang; Chao-Wen Tzeng; Yung-Fa Chou; Ding-Ming Kwai,Poster Sessions 2 and 5,,threedint2012.txt
+4,2012,poster,A 3D Stacked Multi-Core Processor Platform with Improved Testability,Paolo Giovannini; Giulia Beanato; Alessandro Cevrero; Panagiotis Athanasopoulos; Yusuf Leblebici,Poster Sessions 2 and 5,,threedint2012.txt
+4,2012,poster,An Approach for Thermal Optimization of 3D-IC and package,Andy Heinig; Christoph Sohrmann; Uwe Knöchel,Poster Sessions 2 and 5,,threedint2012.txt
+4,2012,poster,Exact Wafer Matching Process for 3D Wafer-to-Wafer Integration,Giorgio Di Natale; Marie-Lise Flottes; Rodolphe Giroudeau; Florent Hernandez,Poster Sessions 2 and 5,,threedint2012.txt
+4,2012,poster,A Novel Inductive Coupling Communications Based on Through Silicon Via Technology,Khaled Salah; Alaa B. El-Rouby; Hani F. Ragai; Yehea I. Ismail,Poster Sessions 2 and 5,,threedint2012.txt
+4,2012,poster,The Impact of EDA Tools in 3D IC Design Space Exploration: A Case Study,Abir M'zah; Omar Hammami; Jouhar Mouine,Poster Sessions 2 and 5,,threedint2012.txt
+4,2012,poster,Logic Layer Communication Platform for 3D-Stacked Memory-on-Processor Architectures,Masoumeh Ebrahimi; Masoud Daneshtalab; Pasi Liljeberg; Juha Plosila,Poster Sessions 2 and 5,,threedint2012.txt
+4,2012,poster,Yield Driven System Integration for 2.5D SoC,Li Jiang; Qiang Xu; Bill Eklow,Poster Sessions 2 and 5,,threedint2012.txt
+4,2012,poster,A TSV-Defect-Tolerance Test Interface for 3D ICs,Che-Wei Chou; Jin-Fu Li,Poster Sessions 2 and 5,,threedint2012.txt
+4,2012,poster,A Built-in Delay Measurement Method for TSVs,Han-Yu Wu; Che-Wei Chou; Jin-Fu Li,Poster Sessions 2 and 5,,threedint2012.txt
+4,2012,poster,TSV-Safe: An Architectural Level Framework to Mitigate TSV Electromigration for 3D ICs,Yuanqing Cheng; Lei Zhang; Yinhe Han; Xiaowei Li,Poster Sessions 2 and 5,,threedint2012.txt
+5,2013,session,Session 1: Opening,Bjørn B. Larsen,,,threedint2013.txt
+5,2013,talk,Welcome Address,Qiang Xu,Session 1: Opening,,threedint2013.txt
+5,2013,keynote,3D IC Design and CAD Research: Challenges and Opportunities,Sung Kyu Lim,Session 1: Opening,,threedint2013.txt
+5,2013,invited,3D IC Test Challenges and Solutions,Erik Jan Marinissen,Session 1: Opening,,threedint2013.txt
+5,2013,session,Sessions 2 and 5: Posters,,,,threedint2013.txt
+5,2013,poster,A Novel On-Chip TSV-Based Bandpass Filter Design,Khaled Salah,Sessions 2 and 5: Posters,,threedint2013.txt
+5,2013,poster,Explicit and Unconditionally Stable Method for the Fast 3-D Simulation of Stacked Chip Power Distribution Networks Connected by Through Silicon Via Arrays,Tadatoshi Sekine; Hideki Asai,Sessions 2 and 5: Posters,,threedint2013.txt
+5,2013,poster,Layout-Technology Interactions and Optimization of Interposer Based Designs,Andy Heinig; Uwe Knöchel,Sessions 2 and 5: Posters,,threedint2013.txt
+5,2013,poster,Physically Based Approach of Simple Compact Modeling for 3D Interconnect in RF Circuits,Fengyuan Sun; Jean-Etienne Lorival; Francis Calmon; Christian Gontrand,Sessions 2 and 5: Posters,,threedint2013.txt
+5,2013,poster,Modeling of 3D-IC Fabrication Step Sequences,Armin Grünewald; Kai Hahn; Rainer Brück,Sessions 2 and 5: Posters,,threedint2013.txt
+5,2013,poster,TSV Interposer for 3D Wafer Level System in Packages,M. Jürgen Wolf,Sessions 2 and 5: Posters,,threedint2013.txt
+5,2013,poster,A New TSV Test Method with Bisection,Huiyun Li,Sessions 2 and 5: Posters,,threedint2013.txt
+5,2013,poster,"WIOMING, a Low Power WideIO Compatible 3D Circuit",Denis Dutoit; Pascal Vivet; Alexandre Valentian,Sessions 2 and 5: Posters,,threedint2013.txt
+5,2013,poster,Analyzing 3D NoC Occupancy and Latency,Yan Ghidini; Matheus T. Moreira; Thais Webber; Ney Calazans; César A. M. Marcon,Sessions 2 and 5: Posters,,threedint2013.txt
+5,2013,session,"Session 3: Design, Manufacturing and Test of 3D-ICs",M. Haykel Ben Jamaa,,,threedint2013.txt
+5,2013,paper,Silicon Interposers with Through Silicon Vias - A Base Approach for 3D Wafer Level System Integration,Kai Zoschke; Rene Puschmann; Oswin Ehrmann; M. Jürgen Wolf; Klaus-Dieter Lang,"Session 3: Design, Manufacturing and Test of 3D-ICs",,threedint2013.txt
+5,2013,paper,Thermal-aware Energy Efficient Run-Time Incremental Mapping for 3-D Networks-on-Chips,Xiaohang Wang; Mei Yang; Yingtao Jiang; Maurizio Palesi; Terrence S. T. Mak,"Session 3: Design, Manufacturing and Test of 3D-ICs",,threedint2013.txt
+5,2013,paper,3D MPSoC Design Using 2D EDA Tools: Analysis of Parameters,Mohamad Hairol Jabbar; Abir M'zah; Omar Hammami; Dominique Houzet,"Session 3: Design, Manufacturing and Test of 3D-ICs",,threedint2013.txt
+5,2013,paper,Pre-bond Test of TSVs in 3D SICs using Ring Oscillators,Yassine Fkih; Pascal Vivet; Bruno Rouzeyre; Marie-Lise Flottes; Giorgio Di Natale,"Session 3: Design, Manufacturing and Test of 3D-ICs",,threedint2013.txt
+5,2013,session,"Session 4: Performance, Reliability and Cost Modelling of 3D ICs",Rishad A. Shafik,,,threedint2013.txt
+5,2013,paper,MoNICA: A Performance- and Thermal-Aware Floorplan Tool for Heterogeneous 3D NoC-based MPSoCs,Felipe Frantz; Débora Matos; Lioua Labrak; Fabien Clermidy; Ian O'Connor; Luigi Carro; Altamiro Amadeu Susin,"Session 4: Performance, Reliability and Cost Modelling of 3D ICs",,threedint2013.txt
+5,2013,paper,Short-Circuit Current Free NEMFET Based Logic and NEMFET-MOS Hybrid 3D Memory,Marius Enachescu; Mihai Lefter; George Razvan Voicu; Sorin Dan Cotofana,"Session 4: Performance, Reliability and Cost Modelling of 3D ICs",,threedint2013.txt
+5,2013,paper,3D-COSTAR: A Cost Model for 3D Stacked ICs,Mottaqiallah Taouil; Said Hamdioui; Erik Jan Marinissen; Sudipta Bhawmik,"Session 4: Performance, Reliability and Cost Modelling of 3D ICs",,threedint2013.txt
+5,2013,paper,"WIOMING, a Low Power Wide IO Compatible 3D Circuit",Denis Dutoit; Pascal Vivet; Alexandre Valentian,"Session 4: Performance, Reliability and Cost Modelling of 3D ICs",,threedint2013.txt
+5,2013,session,Session 6: Invited Talk,Denis Dutoit,,,threedint2013.txt
+5,2013,invited,Expanding the Design-Manufacturing Interface for 3D IC,Juan C. Rey,Session 6: Invited Talk,,threedint2013.txt
+5,2013,session,Session 7: Panel Discussion,Pascal Vivet,,,threedint2013.txt
+5,2013,panel,Panel Discussion,Paul D. Franzon; Georg Kimmich; Juan C. Rey; Ravi Varadarajan; Dragomir Milojevic,Session 7: Panel Discussion,,threedint2013.txt
+6,2014,session,Special Session: Reliability and Thermal issues in 3D ICs,,,,threedint2014.txt
+6,2014,talk,Overview of 3D-Reliability Research in Imec,Kristof Croes,Special Session: Reliability and Thermal issues in 3D ICs,,threedint2014.txt
+6,2014,talk,Advanced Failure Analysis Techniques for 3D Packages,Frank Altmann,Special Session: Reliability and Thermal issues in 3D ICs,,threedint2014.txt
+6,2014,talk,Research Directions on Thermal Impact of 3D Assembly,M. Haykel Ben Jamaa,Special Session: Reliability and Thermal issues in 3D ICs,,threedint2014.txt
+6,2014,session,Opening,Paul D. Franzon,,,threedint2014.txt
+6,2014,keynote,3D Technology – Key Enabler for 3D Heterogeneous Integration,M. Jürgen Wolf,Opening,,threedint2014.txt
+6,2014,session,Invited Talk and Panel,,,,threedint2014.txt
+6,2014,invited,Heterogeneous Sensor Integration; Increased Technology Readiness Level,Maaike Visser,Invited Talk and Panel,,threedint2014.txt
+6,2014,panel,Are Slow Standardization and CAD-Tool Development Hindering the Progress of 3D IC Design and Integration?,Françoise Von Trapp (moderator); Brandon Wang; Jürgen Schlöffel; Makoto Nagata; Mustafa Badaroglu,Invited Talk and Panel,,threedint2014.txt
+6,2014,session,Technology and Design Challenges for 3D ICs,Thomas Thärigen,,,threedint2014.txt
+6,2014,paper,Integration of Through-Silicon Vias in a High Performance BiCMOS Technology for RF-Grounding and 3D-Integration,Matthias Wietstruck; Mehmet Kaynak; Steffen Marschmeyer; Kai Zoschke; Bernd Tillack,Technology and Design Challenges for 3D ICs,,threedint2014.txt
+6,2014,paper,2.5D & 3D Technologies require Innovative Lithography Solutions,Klaus Ruhmer; Philippe Cochet; Roger McCleary,Technology and Design Challenges for 3D ICs,,threedint2014.txt
+6,2014,paper,3D Wirebondless IGBT Module for High Power Applications,Z. Y. Gao; Y. X. Ren; Y. C. Lee; H. L. Yiu; X. Q. Shi,Technology and Design Challenges for 3D ICs,,threedint2014.txt
+6,2014,paper,Towards Trustworthy NoC-Based 3D-MPSoCs,Johanna Sepúlveda; Guy Gogniat; Marius Strum,Technology and Design Challenges for 3D ICs,,threedint2014.txt
+6,2014,paper,A TSV-Property-aware Synthesis Method for Application Specific 3D-NoCs,Felix Miller; Thomas Wild; Andreas Herkersdorf; Vladimir Todorov; Daniel Mueller-Gritschneder; Ulf Schlichtmann,Technology and Design Challenges for 3D ICs,,threedint2014.txt
+6,2014,session,Test and Thermal Challenges for 3D ICs,Basel Halak,,,threedint2014.txt
+6,2014,paper,"Design, Test Generation, Processing, and Pre- and Post-Bond Measurement Results of a 3D-DfT Demonstrator Chip Stack",Erik Jan Marinissen; Bart De Wachter; Stephen O'Loughlin; Sergej Deutsch; Christos Papameletis; Tobias Burgherr,Test and Thermal Challenges for 3D ICs,,threedint2014.txt
+6,2014,paper,Power and DFT Aware Partitioning for 3D-SOCs,Amit Kumar; Sudhakar M. Reddy,Test and Thermal Challenges for 3D ICs,,threedint2014.txt
+6,2014,paper,System Level Thermal Modelling for 3D IC: A Memory-on-Logic 3D Test Case Study,Cristiano Santos; Pascal Vivet; Denis Dutoit; Philippe Garrault; Nicolas Peltier; Ricardo Reis,Test and Thermal Challenges for 3D ICs,,threedint2014.txt
+6,2014,paper,Thermal Power Plane enabling Dual-Side Electrical Interconnects supporting High-Performance Chip Stacking,Thomas Brunschwiler; Stefano Oggioni; Timo Tick; Gerd Schlottig; Hubert Harrer,Test and Thermal Challenges for 3D ICs,,threedint2014.txt
+6,2014,paper,Thermal Coupling in TSV-Based 3-D Integrated Circuits,Ioannis Savidis; Eby G. Friedman,Test and Thermal Challenges for 3D ICs,,threedint2014.txt
+6,2014,session,Posters,,,,threedint2014.txt
+6,2014,poster,A Novel Low-Power TSV Interconnection Scheme Based On Adiabatic Energy-Recovery Logic,Khaled Salah,Posters,,threedint2014.txt
+6,2014,poster,3D IC Test through Power Line Methodology,Alberto Pagani; Alessandro Motta,Posters,,threedint2014.txt
+6,2014,poster,2.5D Test Cost Optimization using 3D-COSTAR,Mottaqiallah Taouil; Said Hamdioui; Erik Jan Marinissen; Sudipta Bhawmik,Posters,,threedint2014.txt
+6,2014,poster,Test Pattern Retargeting in 3D SICs Using an IEEE P1687 based 3DFT architecture,Yassine Fkih; Pascal Vivet; Bruno Rouzeyre; Marie-Lise Flottes; Giorgio Di Natale; Jürgen Schlöffel,Posters,,threedint2014.txt
+6,2014,poster,Impact Analysis of Through-Silicon-Via Variation on Performance and Energy Consumption of 3D Networks-on-Chip Architectures,Michael Opoku Agyeman; Ali Ahmadinia,Posters,,threedint2014.txt
+6,2014,poster,Processing and Microstructure of Solid-Liquid Interdiffusion Interconnects for 3D Integration,Iuliana Panchenko; Juergen Grafe; Maik Mueller; Klaus-Jürgen Wolter; M. Jürgen Wolf; Klaus-Dieter Lang,Posters,,threedint2014.txt
+6,2014,poster,TSV Interposer Platform for 3D Heterogeneous Integration,M. Jürgen Wolf; Klaus-Dieter Lang,Posters,,threedint2014.txt
+7,2015,session,Session 1,Pascal Vivet,,,threedint2015.txt
+7,2015,keynote,Computing in 3D,Paul D. Franzon,Session 1,,threedint2015.txt
+7,2015,session,3D Memories,Christian Weis,,,threedint2015.txt
+7,2015,talk,TSV stacking design and packaging for high bandwidth memories with 1GHz sampling digitized noize monitor,Kazuki Fukuoka,3D Memories,,threedint2015.txt
+7,2015,talk,How 3D Memory is Changing Computing,Robert Patti,3D Memories,,threedint2015.txt
+7,2015,talk,3D Memories: Facts and Fiction,Andreas Hansson,3D Memories,,threedint2015.txt
+7,2015,session,Session 2,,,,threedint2015.txt
+7,2015,invited,Invited talk,Krishnendu Chakrabarty,Session 2,,threedint2015.txt
+7,2015,panel,Panel,Françoise Von Trapp (moderator); Brendan Farley; Denis Dutoit; Hsien-Hsin S. Lee; Geert Van der Plas; Mustafa Badaroglu,Session 2,,threedint2015.txt
+7,2015,session,Die-package co-design,Herb Reiter,,,threedint2015.txt
+7,2015,talk,The 3D-IC EcoSystem today and how to strengthen it further,Herb Reiter,Die-package co-design,,threedint2015.txt
+7,2015,talk,Data Handling for Chip-Package-Board Co-Design and Design Rule Check,Andy Heinig,Die-package co-design,,threedint2015.txt
+7,2015,talk,Silicon-Package Co-Design Challenges from 2D to 3D,Georg Kimmich,Die-package co-design,,threedint2015.txt
+7,2015,talk,IC design aspects of die-package co-design,John Ferguson,Die-package co-design,,threedint2015.txt
+7,2015,session,Session 3,Makoto Nagata,,,threedint2015.txt
+7,2015,paper,Impact of Multi-Vt technique in Eliminating Thermal Runaway during Testing of 3D chips,Seetal Potluri; Satya Trinadh Adireddy; Shiv Govind Singh; Sobhan Babu Chintapalli; Kamakoti Veezhinathan,Session 3,,threedint2015.txt
+7,2015,paper,3D-IC Session-based vs Session-less Test Scheduling: a case study,Marie-Lise Flottes; João Azevedo; Giorgio Di Natale; Bruno Rouzeyre,Session 3,,threedint2015.txt
+7,2015,paper,3D IC Test through Low Noise Power Line Methodology,Alberto Pagani; Alessandro Motta,Session 3,,threedint2015.txt
+7,2015,paper,Broadband Metal-Insulator-Metal Capacitors on Silicon Interposer for Low Impedance Power Distribution Network,Nao Ueda; Cesar Roda Neve; Mikael Detalle; Eric Beyne; Geert Van der Plas; Makoto Nagata,Session 3,,threedint2015.txt
+7,2015,paper,"A TSV to TSV, A TSV to Metal Interconnects, and A TSV to Active Device Coupling Capacitance: Analysis and Recommendations",Khaled Salah,Session 3,,threedint2015.txt
+7,2015,session,Poster List,,,,threedint2015.txt
+7,2015,poster,"A New Contactless Substrate Shipper for ultrathin, 3D, lensed or bumbed Wafers",Jorgen Lundgren,Poster List,,threedint2015.txt
+7,2015,poster,Test and reconfiguration of TSV defect in 3D-IC,Mohamed Benabdeladhim,Poster List,,threedint2015.txt
+7,2015,poster,"MEMS Sensor and IC Developement: Innovative Tools, Methods, Design Practive",Grzegorz Janczyk; Tomasz Bieniek,Poster List,,threedint2015.txt
+7,2015,poster,Pathfinding for 3D Designs Based on Interposer,Vladimir Pasca; Claudia Rusu; Meycène Toumi; Pascal Vivet,Poster List,,threedint2015.txt
+7,2015,poster,Modeling of Rentention Time Errors of 3D-stacked DRAMs based on Real Chip Measurements,Christian Weis; Matthias Jung; Pascal Vivet; Cristiano Santos; Norbert Wehn,Poster List,,threedint2015.txt
+8,2022,session,Workshop Introduction,Mustafa Badaroglu,,,threedint2022.txt
+8,2022,keynote,System Design Technology Co-optimization for 3D Integration,Seung-Chul Song,Workshop Introduction,,threedint2022.txt
+8,2022,session,Session 1: Chiplet Partitioning and System Level Design,Pascal Vivet,,,threedint2022.txt
+8,2022,invited,Occamy - A 2.5D Chiplet System for Ultra-Efficient Floating-Point Computing,Gianna Paulin,Session 1: Chiplet Partitioning and System Level Design,,threedint2022.txt
+8,2022,invited,Chiplet based Architecture: an answer for Europe sovereignty in computing?,Denis Dutoit,Session 1: Chiplet Partitioning and System Level Design,,threedint2022.txt
+8,2022,invited,Automotive Electronic Control Unit (ECU) for ADAS Application based on a Chiplet Approach,Andy Heinig,Session 1: Chiplet Partitioning and System Level Design,,threedint2022.txt
+8,2022,session,Session 2: 3D and Image Sensors,Eric Ollier,,,threedint2022.txt
+8,2022,invited,Efficient Image Feature Extraction Exploiting Massive Parallelism through 3D-Integration,Ricardo Carmona-Galán,Session 2: 3D and Image Sensors,,threedint2022.txt
+8,2022,invited,3D Integration for Smart Event Vision Sensors,Jean-Luc Jaffard,Session 2: 3D and Image Sensors,,threedint2022.txt
+8,2022,invited,3D-Stacked CMOS Image Sensors for High Performance Indirect Time-of-Flight,Cedric Tubert,Session 2: 3D and Image Sensors,,threedint2022.txt
+8,2022,session,"Session 3: Ultra High Density of 3D, Monolithic 3D",Saibal Mukhopadhyay,,,threedint2022.txt
+8,2022,invited,Thin-Film based Monolithic 3D Systems,Umesh Chand,"Session 3: Ultra High Density of 3D, Monolithic 3D",,threedint2022.txt
+8,2022,invited,Temperature-aware Monolithic 3D DNN Accelerators for Biomedical Applications,Prachi Shukla,"Session 3: Ultra High Density of 3D, Monolithic 3D",,threedint2022.txt
+8,2022,invited,A Compute-in-Memory Hardware Accelerator Design with BEOL Transistor based Reconfigurable Interconnect,Shimeng Yu,"Session 3: Ultra High Density of 3D, Monolithic 3D",,threedint2022.txt
+8,2022,invited,NanoSystems for Energy-Efficient Computing using Carbon Nanotube FETs and Monolithic 3D Integration,Tathagata Srimani,"Session 3: Ultra High Density of 3D, Monolithic 3D",,threedint2022.txt
+8,2022,session,Keynote,Subhasish Mitra,,,threedint2022.txt
+8,2022,keynote,3D stacking architectures: opportunities for Augmented Reality applications,Edith Beigné,Keynote,,threedint2022.txt
+8,2022,session,"Session 4: 3D Design, Methodology and Thermal",Peter Ramm,,,threedint2022.txt
+8,2022,invited,Challenges and Opportunities for Thermals in Heterogeneous 3D Packaging,Rajiv Mongia,"Session 4: 3D Design, Methodology and Thermal",,threedint2022.txt
+8,2022,invited,Heterogeneous Packaging Design and Verification Workflows,Anthony Mastroianni,"Session 4: 3D Design, Methodology and Thermal",,threedint2022.txt
+8,2022,invited,EDA Tools and PPA Tradeoff Studies for Micro-Bump and Hybrid Bond 3D ICs,Sung Kyu Lim,"Session 4: 3D Design, Methodology and Thermal",,threedint2022.txt
+8,2022,invited,Towards a Place and Route Flow for High Density 3D-ICs,Mauricio Altieri,"Session 4: 3D Design, Methodology and Thermal",,threedint2022.txt
+9,2023,session,Keynote,Peter Ramm,,,threedint2023.txt
+9,2023,keynote,Chiplets for AI - AI for chiplets,Paul D. Franzon,Keynote,,threedint2023.txt
+9,2023,session,Chiplet based systems,,,,threedint2023.txt
+9,2023,invited,Occamy - A 432-core RISC-V Based 2.5D Chiplet System for Ultra-Efficient (Mini) Floating-Point Computation,Gianna Paulin,Chiplet based systems,,threedint2023.txt
+9,2023,invited,Toward industrialization of 2.5D/3D heterogeneous solutions for ASICs,Fady Abouzeid; Philippe Roche,Chiplet based systems,,threedint2023.txt
+9,2023,invited,Energy-Efficient Communication in 2.5D Integrated Systems,Vasilis F. Pavlidis,Chiplet based systems,,threedint2023.txt
+9,2023,invited,Why Advanced Packaging & 3D Integration Does Matter to Everybody,Anna Fontanelli,Chiplet based systems,,threedint2023.txt
+9,2023,session,Advanced 3D architecture and design methodology,,,,threedint2023.txt
+9,2023,invited,Temperature-Aware Design of 3D-Stacked Accelerators,Ayse K. Coskun,Advanced 3D architecture and design methodology,,threedint2023.txt
+9,2023,invited,Thermally aware 3D sign-off and design enablement of 3-dies stack,Mohamed Naeim; Dragomir Milojevic,Advanced 3D architecture and design methodology,,threedint2023.txt
+9,2023,invited,3D Integration and Advanced Packaging for Modular Quantum Computer based on Diamond Spin Qubits,Ryoichi Ishihara,Advanced 3D architecture and design methodology,,threedint2023.txt
+9,2023,invited,Efficient In Sensor processing based on advanced 3D technologies,Sébastien Thuriès,Advanced 3D architecture and design methodology,,threedint2023.txt
+9,2023,invited,Integrating Fault Tolerance for 2.5D/3D Chiplets Using the Advanced Interface Bus (AIB),Antoine Rouget,Advanced 3D architecture and design methodology,,threedint2023.txt
+9,2023,invited,Efficient and Reliable Hardware Architectures based on Vertical Nanowire FETs,Bastien Deveautour,Advanced 3D architecture and design methodology,,threedint2023.txt
+10,2024,keynote,Enabling a Chiplet Ecosystem,Anthony Mastroianni,,,threedint2024.txt
+10,2024,session,Session 1: Chiplet architecture and AI acceleration,,,,threedint2024.txt
+10,2024,invited,"Occamy - A 432-Core Dual-Chiplet, Dual-HBM2E RISC-V-based Accelerator",Gianna Paulin,Session 1: Chiplet architecture and AI acceleration,,threedint2024.txt
+10,2024,invited,Chiplets for future automotive application,Andy Heinig,Session 1: Chiplet architecture and AI acceleration,,threedint2024.txt
+10,2024,invited,Silicon Photonic Network-on-Interposer Design for Energy Efficient Convolutional,Sudeep Pasricha,Session 1: Chiplet architecture and AI acceleration,,threedint2024.txt
+10,2024,invited,Multiple-Stacked-Wafer (MSW) technology: the appropriate technology for ultra-low power Smart Sensor,Sébastien Thuriès,Session 1: Chiplet architecture and AI acceleration,,threedint2024.txt
+10,2024,session,Session 2: Advanced Architectures and Thermal management,,,,threedint2024.txt
+10,2024,invited,Foundry Monolithic 3D Logic+Memory Stack unlocks Large IC Architectural Benefits,Tathagata Srimani,Session 2: Advanced Architectures and Thermal management,,threedint2024.txt
+10,2024,invited,"3D Evolution in Nanosheet: A Glance on General Purpose AI, Dense-XR and Edge computing",Sudipta Das,Session 2: Advanced Architectures and Thermal management,,threedint2024.txt
+10,2024,invited,Machine Learning for Thermal Modeling of 3D Integrated Circuits,Yuanqing Cheng,Session 2: Advanced Architectures and Thermal management,,threedint2024.txt
+10,2024,invited,Thermal Management for 3D-Stacked Processors,Anuj Pathania,Session 2: Advanced Architectures and Thermal management,,threedint2024.txt
+10,2024,invited,Heterogeneous 3D integration for quantum computer chip,Ryoichi Ishihara,Session 2: Advanced Architectures and Thermal management,,threedint2024.txt
+11,2025,session,Keynote,Pascal Vivet,,,threedint2025.txt
+11,2025,keynote,Status of High-End Performance Packaging (2.5D & 3D) - Technology and Market Trends,Stefan Chitoraga,Keynote,,threedint2025.txt
+11,2025,session,"Session 1: Chiplet and 3D solutions for Automotive, Space and AR/VR applications",Gianna Paulin,,,threedint2025.txt
+11,2025,invited,Challenges of future automotive electronics and solutions for the early evaluation of chiplet-based system concepts,Peter Schneider,"Session 1: Chiplet and 3D solutions for Automotive, Space and AR/VR applications",,threedint2025.txt
+11,2025,invited,3D/2.5D Heterogeneous Circuits for Space and Automotive,Fady Abouzeid,"Session 1: Chiplet and 3D solutions for Automotive, Space and AR/VR applications",,threedint2025.txt
+11,2025,invited,Advancing Space Electronics with Chiplet-Based Architectures,Denis Dutoit,"Session 1: Chiplet and 3D solutions for Automotive, Space and AR/VR applications",,threedint2025.txt
+11,2025,invited,Opportunities for 3D Integration to Enable Augmented Reality Glasses,Tony F. Wu,"Session 1: Chiplet and 3D solutions for Automotive, Space and AR/VR applications",,threedint2025.txt
+11,2025,session,"Session 2: Advanced system integration for Quantum processors, and Innovative 3D Design Flows",Peter Ramm,,,threedint2025.txt
+11,2025,invited,Heterogeneous integration technology in large-scale trapped ion quantum processors,Bassem Badawi,"Session 2: Advanced system integration for Quantum processors, and Innovative 3D Design Flows",,threedint2025.txt
+11,2025,invited,3D implementation flows for multi-die Logic-on-Logic & CMOS2.0,Dragomir Milojevic,"Session 2: Advanced system integration for Quantum processors, and Innovative 3D Design Flows",,threedint2025.txt
+11,2025,invited,Addressing Thermal and Stress Effects in 3D ICs,Nermeen Hossam,"Session 2: Advanced system integration for Quantum processors, and Innovative 3D Design Flows",,threedint2025.txt
+11,2025,invited,PPAT assessment for multi-core SOC in 2D and 3D using electro-thermal co-simulation flow,Selim J. Abou-Samra,"Session 2: Advanced system integration for Quantum processors, and Innovative 3D Design Flows",,threedint2025.txt
+11,2025,panel,Heterogeneous Integration for an open European Chiplet Ecosystem,Pascal Vivet (moderator); Gianna Paulin (moderator); Peter Schneider; Dragomir Milojevic; Denis Dutoit; Fady Abouzeid; Stefan Chitoraga,"Session 2: Advanced system integration for Quantum processors, and Innovative 3D Design Flows",,threedint2025.txt

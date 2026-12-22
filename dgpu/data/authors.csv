@@ -1,0 +1,28 @@
+person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:luigi-carro-dblpcfxfcbe,Luigi Carro,,2,0,0,0,0,0,0,2014,2014,2014,4,1,high,one spelling of the name
+name:paolo-rech-dblpgexfdea,Paolo Rech,,2,0,0,0,0,0,0,2014,2014,2014,4,1,high,one spelling of the name
+name:sudhanva-gurumurthi-dblpghxbafb,Sudhanva Gurumurthi,,1,0,0,0,0,2,0,2014,2014,2014,3,2,high,one spelling of the name
+name:murali-annavaram-dblpacxfibc,Murali Annavaram,,1,0,0,0,0,0,1,2014,2014,2014,2,4,high,one spelling of the name
+name:stefano-di-carlo-dblphixbbgj,Stefano Di Carlo,,1,0,0,0,0,1,0,2014,2014,2014,5,0,high,one spelling of the name
+name:sudhakar-yalamanchili-dblpbexfcda,Sudhakar Yalamanchili,,1,0,0,0,0,1,0,2014,2014,2014,3,2,high,one spelling of the name
+name:claus-braun-dblphfxiddh,Claus Braun,,1,0,0,0,0,0,0,2014,2014,2014,2,3,high,one spelling of the name
+name:daniele-rolfo-dblphhxbagjf,Daniele Rolfo,,1,0,0,0,0,0,0,2014,2014,2014,5,0,high,one spelling of the name
+name:davide-sabena-dblpdgxbbbfh,Davide Sabena,,1,0,0,0,0,0,0,2014,2014,2014,4,1,high,one spelling of the name
+name:giulio-gambardella-dblpebxbagjg,Giulio Gambardella,,1,0,0,0,0,0,0,2014,2014,2014,5,0,high,one spelling of the name
+name:hans-joachim-wunderlich-dblpacxbcjh,Hans-Joachim Wunderlich,,1,0,0,0,0,0,0,2014,2014,2014,2,3,high,one spelling of the name
+name:ippazio-martella-dblpbddxdgia,Ippazio Martella,,1,0,0,0,0,0,0,2014,2014,2014,5,0,high,one spelling of the name
+name:luca-sterpone-dblpggxdfai,Luca Sterpone,,1,0,0,0,0,0,0,2014,2014,2014,4,1,high,one spelling of the name
+name:matteo-sonza-reorda-dblprxmatteosonzareorda,Matteo Sonza Reorda,,1,0,0,0,0,0,0,2014,2014,2014,4,1,high,one spelling of the name
+name:mohammad-abdel-majeed-dblpiexbbceb,Mohammad Abdel-Majeed,,1,0,0,0,0,0,0,2014,2014,2014,2,4,high,one spelling of the name
+name:paolo-prinetto-dblpgaxdbba,Paolo Prinetto,,1,0,0,0,0,0,0,2014,2014,2014,5,0,high,one spelling of the name
+name:pascal-trotta-dblpbddxdhba,Pascal Trotta,,1,0,0,0,0,0,0,2014,2014,2014,5,0,high,one spelling of the name
+name:sebastian-halder-dblpcexbbbgeyc,Sebastian Halder,,1,0,0,0,0,0,0,2014,2014,2014,2,3,high,one spelling of the name
+name:si-li-dblpfexggad,Si Li,,1,0,0,0,0,0,0,2014,2014,2014,3,2,high,one spelling of the name
+name:vilas-sridharan-dblpeaxfhde,Vilas Sridharan,,1,0,0,0,0,0,0,2014,2014,2014,3,2,high,one spelling of the name
+name:waleed-dweik-dblpefxjcji,Waleed Dweik,,1,0,0,0,0,0,0,2014,2014,2014,2,4,high,one spelling of the name
+name:arijit-biswas-dblpbgxfaif,Arijit Biswas,,0,0,0,0,0,2,0,2014,2014,2014,0,-1,medium,"speaker or session chair only, known by name"
+name:ravishankar-k-iyer-dblpixravishankarkiyer,Ravishankar K. Iyer,,0,0,0,0,0,2,0,2014,2014,2014,0,-1,medium,"speaker or session chair only, known by name"
+name:avi-mendelson-dblpabxbdjh,Avi Mendelson,,0,0,0,0,0,1,0,2014,2014,2014,0,-1,medium,"speaker or session chair only, known by name"
+name:bodo-hoppe-dblpffxcfih,Bodo Hoppe,,0,0,0,0,0,1,0,2014,2014,2014,0,-1,medium,"speaker or session chair only, known by name"
+name:dimitris-gizopoulos-dblphjxbgjb,Dimitris Gizopoulos,,0,0,0,0,0,1,0,2014,2014,2014,0,-1,medium,"speaker or session chair only, known by name"
+name:nathan-debardeleben-dblpigxidd,Nathan DeBardeleben,,0,0,0,0,0,0,1,2014,2014,2014,0,-1,medium,"speaker or session chair only, known by name"

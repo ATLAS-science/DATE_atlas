@@ -1,0 +1,16 @@
+edition,year,kind,title,people,session,track,programme
+1,2022,session,Presentation Session 1,,,,eslm2022.txt
+1,2022,paper,Path Margin Analysis and Embedded In-Chip Monitoring for Failure Prediction and Reliability Optimization during the Silicon Lifecycle,Ramsay Allen; Stephen Crosher,Presentation Session 1,,eslm2022.txt
+1,2022,paper,Enabling Silicon Life Cycle Management Means Looking Beyond Silicon,Muhammad Shafique; Mike Denley,Presentation Session 1,,eslm2022.txt
+1,2022,paper,Using Reconfigurable Scan Networks to Support Silicon Lifecycle Management,Natalia Lylina; Chih-Hao Wang; Hans-Joachim Wunderlich,Presentation Session 1,,eslm2022.txt
+1,2022,invited,A cross-layer approach towards management of Silicon lifecycle,Subrat Mishra,Presentation Session 1,,eslm2022.txt
+1,2022,session,Presentation Session 2,,,,eslm2022.txt
+1,2022,paper,Using SLM to address the challenge of security in connected vehicles,Lee Harrison; Siraj Ahmed Shaikh,Presentation Session 2,,eslm2022.txt
+1,2022,paper,EM-Aware Interconnect BIST,Somayeh Sadeghi-Kohan; Sybille Hellebrand; Hans-Joachim Wunderlich,Presentation Session 2,,eslm2022.txt
+1,2022,paper,Silicon Lifecycle Management using Embedded Test & Repair,Grigor Tshagharyan,Presentation Session 2,,eslm2022.txt
+1,2022,invited,Secure Silicon Lifecycle Management from Fab to Deployment,Mark Tehranipoor,Presentation Session 2,,eslm2022.txt
+1,2022,session,Presentation Session 3,,,,eslm2022.txt
+1,2022,paper,In-field debug of compute systems,Sankaran Menon; Rolf Kuehnis,Presentation Session 3,,eslm2022.txt
+1,2022,panel,Challenges of the SLM ecosystem,Hans-Joachim Wunderlich (moderator); Dan Alexandrescu; Jürgen Alt; Sonny Banwari; Artur Jutman; Martino Quattrocchi; Antonio Scrofani; Aileen Ryan; Mark Tehranipoor,Presentation Session 3,,eslm2022.txt
+1,2022,invited,Ensuring Security from Edge Through Edge Throughout the Silicon Lifecycle,Adam Cron,Presentation Session 3,,eslm2022.txt
+1,2022,keynote,Silent Data Corruptions in Large Scale Infrastructure,Harish Dattatraya Dixit,Presentation Session 3,,eslm2022.txt

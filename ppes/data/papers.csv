@@ -1,0 +1,8 @@
+edition,year,kind,title,people,session,track,programme
+1,2011,paper,Software Structure and WCET Predictability,Gernot Gebhard; Christoph Cullmann; Reinhold Heckmann,,,ppes2011.txt
+1,2011,paper,Towards a Time-predictable Dual-Issue Microprocessor: The Patmos Approach,Martin Schoeberl; Pascal Schleuniger; Wolfgang Puffitsch; Florian Brandner; Christian W. Probst,,,ppes2011.txt
+1,2011,paper,A Template for Predictability Definitions with Supporting Evidence,Daniel Grund; Jan Reineke; Reinhard Wilhelm,,,ppes2011.txt
+1,2011,paper,An Overview of Approaches Towards the Timing Analysability of Parallel Architecture,Christine Rochange,,,ppes2011.txt
+1,2011,paper,Towards the Implementation and Evaluation of Semi-Partitioned Multi-Core Scheduling,Yi Zhang; Nan Guan; Wang Yi,,,ppes2011.txt
+1,2011,paper,An Automated Flow to Map Throughput Constrained Applications to a MPSoC,Roel Jordans; Firew Siyoum; Sander Stuijk; Akash Kumar; Henk Corporaal,,,ppes2011.txt
+1,2011,paper,Towards Formally Verified Optimizing Compilation in Flight Control Software,Ricardo Bedin França; Denis Favre-Felix; Xavier Leroy; Marc Pantel; Jean Souyris,,,ppes2011.txt

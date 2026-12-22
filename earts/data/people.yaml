@@ -1,0 +1,42 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Most people here are dblp people (tools/import_workshops.py writes their dblp ids),
+# so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:adrian-evans-dblpbfxeibh, dblp: "15/4817"}
+  - {id: name:alberto-bosio-dblpgcxbead, dblp: "62/1403"}
+  - {id: name:alessandra-nardi-dblpdgxdbda, dblp: "36/3130"}
+  - {id: name:bernhard-bauer-dblpebaxchheyd, dblp: "410/2774-3"}
+  - {id: name:daniel-tille-dblpgexfchj, dblp: "64/5279"}
+  - {id: name:davide-appello-dblpghxbcfa, dblp: "67/1250"}
+  - {id: name:fabien-bouquillon-dblpcdixabjd, dblp: "238/0193"}
+  - {id: name:georges-gielen-dblphbxdbij, dblp: "71/3189"}
+  - {id: name:giovanni-corrente-dblpddaxdhie, dblp: "330/3784"}
+  - {id: name:haolan-liu-dblpcedxhcdg, dblp: "243/7236"}
+  - {id: name:haralampos-g-stratigopoulos-dblpbbxeab, dblp: "11/401"}
+  - {id: name:lee-harrison-dblpccexjdci, dblp: "224/9328"}
+  - {id: name:lieyi-sheng-dblpcjbxgcci, dblp: "291/6228"}
+  - {id: name:marc-hutner-dblpccaxeeci, dblp: "220/4428"}
+  - {id: name:mauro-pipponzi-dblpgjxgbbb, dblp: "69/6111"}
+  - {id: name:mayukh-bhattacharya-dblpefxbhgh, dblp: "45/1767"}
+  - {id: name:meirav-nitzan-dblpdcixecef, dblp: "328/4245"}
+  - {id: name:michelangelo-grosso-dblpigxgcia, dblp: "86/6280"}
+  - {id: name:om-ranjan-dblpbdhxhiih, dblp: "137/7887"}
+  - {id: name:oscar-ballan-dblpfcxbaafd, dblp: "52/10053"}
+  - {id: name:paolo-bernardi-dblpgbxhiyc, dblp: "61/78-2"}
+  - {id: name:riccardo-cantoro-dblpbfdxaace, dblp: "153/0024"}
+  - {id: name:riccardo-groppo-dblpcjexefga, dblp: "294/4560"}
+  - {id: name:sarah-seifi-dblpdejxhghc, dblp: "349/7672"}
+  - {id: name:shivakumar-chonnad-dblpcdexacaa, dblp: "234/0200"}
+  - {id: name:teo-cupaiuolo-dblpdjxibja, dblp: "39/8190"}
+  - {id: name:tobias-kilian-dblpcidxgffg, dblp: "283/6556"}
+  - {id: name:vladimir-zivkovic-dblpcehxfcha, dblp: "247/5270"}
+  - {id: name:wim-dobbelaere-dblpbeixbigd, dblp: "148/1863"}
+  - {id: name:yervant-zorian-dblpaixdjhc, dblp: "08/3972"}

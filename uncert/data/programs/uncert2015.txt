@@ -1,0 +1,23 @@
+# Designing with Uncertainty 2015, held with DATE 2015
+# source: https://past.date-conference.com/date15/conference/workshop-w07 (read 2026-12-22)
+# not found yet: the list of the organizers
+@session Session 1 | Andy M. Tyrrell {Andy M. Tyrrell Dblptxamtyrrell}
+@keynote PAnDA: Programmable Analogue and Digital Array | James Alfred Walker {James Alfred Walker Dblpdfxdiij}
+Thermal-aware Adaptive Energy Minimization of OpenMP Parallel Applications | Rishad Shafik {Rishad Shafik Dblpeahxghid}; Anup Das {Anup Das Dblpjfxjgdj}; Sheng Yang {Sheng Yang Dblpgjxebaeyd}; Geoff V. Merrett {Geoff V. Merrett Dblphjxcihe}; Bashir M. Al-Hashimi {Bashir M. Al-Hashimi Dblpeixfbdj}
+Characterization of Random Telegraph Noise and its impact on reliability of SRAM sense amplifiers | Javier Martin-Martinez {Javier Martin-Martinez Dblpgcxebgj}; Javier Diaz Fortuny {Javier Diaz Fortuny Dblpccfxeiie}; Montserrat Nafría {Montserrat Nafría Dblpbcxhgg}; Xavier Aymerich {Xavier Aymerich Dblpeaxebfg}; Elisenda Roca Moreno {Elisenda Roca Moreno Dblpgfxbaa}; Francisco Fernandez {Francisco Fernandez Dblpbjdxhhgc}; Antonio Rubio {Antonio Rubio Dblpffxghgh}
+Reliable Computation with Unreliable Computers | Kier Dugan {Kier Dugan Dblpbdcxchjj}; Andrew D. Brown {Andrew D. Brown Dblpeexfjia}; Jeff S. Reeve {Jeff S. Reeve Dblpfgxhfic}; Rob Mills {Rob Mills Dblpjgxbhfa}; Steve Furber {Steve Furber Dblpfxstephenbfurber}
+A Multi Cycle Capture Test Generation Method for Low Capture Power Dissipation | Hiroshi Yamazaki {Hiroshi Yamazaki Dblpgdxeahd}; Jun Nishimaki {Jun Nishimaki Dblpbhhxbbdc}; Toshinori Hosokawa {Toshinori Hosokawa Dblpefxidj}; Masayoshi Yoshimura {Masayoshi Yoshimura Dblpggxdbfe}
+Probabilistic Analysis of Power and Temperature Under Process Variation for Electronic System Design | Ivan Ukhov {Ivan Ukhov Dblpfhxbbegh}; Petru Eles {Petru Eles Dblpexpetrueles}; Zebo Peng {Zebo Peng Dblppxzebopeng}
+Measuring the Impact of Variability on the PAnDA Architecture | Simon J. Bale {Simon J. Bale Dblpbdbxhbcc}; James Alfred Walker {James Alfred Walker Dblpdfxdiij}; Martin A. Trefzer {Martin A. Trefzer Dblpabxcjeh}; Andy M. Tyrrell {Andy M. Tyrrell Dblptxamtyrrell}
+@session Session 2 | James Alfred Walker {James Alfred Walker Dblpdfxdiij}
+@keynote Predictive Technology for Advanced Node Design Exploration | Robert C. Aitken {Robert C. Aitken Dblpifxfbjh}
+Abstracting TCAD models above the circuit level | Domenik Helms {Domenik Helms Dblpgcxgghc}; Reef Eilers {Reef Eilers Dblpbcfxcdhj}; Malte Metzdorf {Malte Metzdorf Dblpbcfxcdhi}; Wolfgang Nebel {Wolfgang Nebel Dblpnxwolfgangnebel}
+On the Hardware Trojans Detection, using Mixed-Signal ICs | Georgina Kalogeridou {Georgina Kalogeridou Dblpbggxgjjg}; Nicolas Sklavos {Nicolas Sklavos Dblpfaxgjee}; Andrew W. Moore {Andrew W. Moore Dblpjfxcchjyc}; Odysseas G. Koufopavlou {Odysseas G. Koufopavlou Dblpicxcgcf}
+@session Session 3 | Simon J. Bale {Simon J. Bale Dblpbdbxhbcc}
+@keynote Factoring variability in the TCAD based Design-Technology Co-Optimisation | Asen Asenov {Asen Asenov Dblpijxbffe}
+Statistical Lifetime Analysis in Memristive Crossbar | Peyman Pouyan {Peyman Pouyan Dblpaixbadfa}; Esteve Amat {Esteve Amat Dblpbbgxhfgg}; Antonio Rubio {Antonio Rubio Dblpffxghgh}
+Fast Parametric Fault Modeling of Nanoscale Integrated Circuits | Hassan Ghasemzadeh Mohammadi {Hassan Ghasemzadeh Mohammadi Dblpgcxgacdyc}; Pierre-Emmanuel Gaillardon {Pierre-Emmanuel Gaillardon Dblpeixjfbd}; Giovanni De Micheli {Giovanni De Micheli Dblpdxgdemicheli}
+Reliability Analysis of Comparators | Illani Mohd Nawi {Illani Mohd Nawi Dblpbidxfccc}; Basel Halak {Basel Halak Dblpdcxdgje}; Mark Zwolinski {Mark Zwolinski Dblpjjxcdha}
+High-Sigma Performance Analysis using Multi-Objective Evolutionary Algorithms | James Alfred Walker {James Alfred Walker Dblpdfxdiij}; Simon J. Bale {Simon J. Bale Dblpbdbxhbcc}; Martin A. Trefzer {Martin A. Trefzer Dblpabxcjeh}; Andy M. Tyrrell {Andy M. Tyrrell Dblptxamtyrrell}
+@session Closing keynote | Martin A. Trefzer {Martin A. Trefzer Dblpabxcjeh}
+@keynote Configurable Analogue Design: Conquering Variability in an Uncertain World | Peter Wilson {Peter Wilson Dblpbaxffce}

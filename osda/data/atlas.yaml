@@ -1,0 +1,25 @@
+# Settings of the OSDA atlas. The workshop was held only together with DATE, so it has no
+# repository of its own: it lives in the folder osda/ of the DATE atlas, and its page is docs/osda/
+# (build: ATLAS_SUB=osda). Made by tools/import_workshops.py.
+id: osda
+short: "OSDA"
+name: "Workshop on Open-Source Design Automation"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/DATE_atlas
+site: https://atlas-science.github.io/DATE_atlas/osda/
+intro: >-
+  Every circle is a person who gave a paper, a poster or a talk at OSDA, the Workshop on Open-Source Design Automation:
+  a workshop on free and open programs for designing chips, which anybody can read, use and improve.
+  A fifth workshop was planned for 2025 and cancelled.
+  It was held together with DATE, the conference Design, Automation and Test in Europe,
+  in 2019, 2023-2024, and had its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The authors have the ids of dblp, the computer science bibliography, where dblp knows them.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: 2019: the sessions and their chairs; 2023: the titles of the invited talks (the name of the project each one is about is shown), session chairs; 2024: the whole programme.
+talks_note: >-
+  Keynotes, invited talks and panels are shown with a label and counted apart from the papers; turn them
+  off in the list “Show”.

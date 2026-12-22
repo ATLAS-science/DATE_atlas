@@ -1,0 +1,37 @@
+person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:dietmar-fey-dblpajxehch,Dietmar Fey,,1,0,0,1,0,0,1,2015,2015,2015,8,0,high,one spelling of the name
+name:marc-reichenbach-dblpejxhcbh,Marc Reichenbach,,1,0,0,1,0,0,0,2015,2015,2015,8,0,high,one spelling of the name
+name:frank-hannig-dblpjexbbed,Frank Hannig,,1,0,0,0,0,0,1,2015,2015,2015,5,0,high,one spelling of the name
+name:alain-issard-dblpbeixgdbf,Alain Issard,,1,0,0,0,0,0,0,2015,2015,2015,3,3,high,one spelling of the name
+name:anas-hatim-dblpbddxhgba,Anas Hatim,,0,0,0,1,0,0,0,2015,2015,2015,3,2,high,one spelling of the name
+name:andreas-baenisch-dblpbfjxbjhi,Andreas Baenisch,,1,0,0,0,0,0,0,2015,2015,2015,5,1,high,one spelling of the name
+name:anna-yupatova-dblpbfbxagbc,Anna Yupatova,,0,0,0,1,0,0,0,2015,2015,2015,4,0,high,one spelling of the name
+name:christian-hartmann-dblpecxfaecyd,Christian Hartmann,,0,0,0,1,0,0,0,2015,2015,2015,4,0,high,one spelling of the name
+name:christopher-soell-dblpbfdxagfd,Christopher Soell,,1,0,0,0,0,0,0,2015,2015,2015,5,1,high,one spelling of the name
+name:daniel-lohmann-dblpfhxigd,Daniel Lohmann,,0,0,0,1,0,0,0,2015,2015,2015,2,4,high,one spelling of the name
+name:flavius-gruian-dblpgdxgfhh,Flavius Gruian,,1,0,0,0,0,0,0,2015,2015,2015,2,5,high,one spelling of the name
+name:hao-wu-dblphcxecfaybc,Hao Wu,,0,0,0,1,0,0,0,2015,2015,2015,2,4,high,one spelling of the name
+name:jurgen-seiler-dblpefxeg,Jürgen Seiler,,1,0,0,0,0,0,0,2015,2015,2015,5,1,high,one spelling of the name
+name:jurgen-teich-dblptxjurgenteich,Jürgen Teich,,1,0,0,0,0,0,0,2015,2015,2015,5,0,high,one spelling of the name
+name:konrad-haublein-dblpbfjxbhbg,Konrad Häublein,,1,0,0,0,0,0,0,2015,2015,2015,5,0,high,one spelling of the name
+name:krzysztof-kuchcinski-dblphixbcid,Krzysztof Kuchcinski,,1,0,0,0,0,0,0,2015,2015,2015,2,5,high,one spelling of the name
+name:lan-shi-dblpbbixegej,Lan Shi,,1,0,0,0,0,0,0,2015,2015,2015,5,1,high,one spelling of the name
+name:mehmet-ali-arslan-dblpcbxbaggj,Mehmet Ali Arslan,,1,0,0,0,0,0,0,2015,2015,2015,2,5,high,one spelling of the name
+name:minas-dasygenis-dblpcdxfjgd,Minas Dasygenis,,0,0,0,1,0,0,0,2015,2015,2015,0,6,high,one spelling of the name
+name:mohamed-najoui-dblpbjjxgiia,Mohamed Najoui,,0,0,0,1,0,0,0,2015,2015,2015,3,2,high,one spelling of the name
+name:mounir-bahtat-dblpbiaxgfii,Mounir Bahtat,,0,0,0,1,0,0,0,2015,2015,2015,3,2,high,one spelling of the name
+name:oliver-reiche-dblpbeexeehb,Oliver Reiche,,1,0,0,0,0,0,0,2015,2015,2015,5,0,high,one spelling of the name
+name:reinhard-german-dblpagxdfab,Reinhard German,,0,0,0,1,0,0,0,2015,2015,2015,4,0,high,one spelling of the name
+name:robert-weigel-dblpjdxbibg,Robert Weigel,,1,0,0,0,0,0,0,2015,2015,2015,5,1,high,one spelling of the name
+name:said-belkouch-dblpfbxbabbj,Said Belkouch,,0,0,0,1,0,0,0,2015,2015,2015,3,2,high,one spelling of the name
+name:stephane-mancini-dblpbfxdbfh,Stéphane Mancini,,1,0,0,0,0,0,0,2015,2015,2015,3,3,high,one spelling of the name
+name:sebastien-cleyet-merle-dblpbeixgdcj,Sébastien Cleyet-Merle,,1,0,0,0,0,0,0,2015,2015,2015,3,3,high,one spelling of the name
+name:thomas-ussmueller-dblpadxhcic,Thomas Ussmueller,,1,0,0,0,0,0,0,2015,2015,2015,5,1,high,one spelling of the name
+name:vitor-schwambach-dblpajxfcda,Vítor Schwambach,,1,0,0,0,0,0,0,2015,2015,2015,3,3,high,one spelling of the name
+name:wolfgang-schroder-preikschat-dblpcgxgeii,Wolfgang Schröder-Preikschat,,0,0,0,1,0,0,0,2015,2015,2015,2,4,high,one spelling of the name
+name:francois-berry-dblphgxbdfd,François Berry,,0,0,0,0,0,1,1,2015,2015,2015,0,-1,medium,"speaker or session chair only, known by name"
+name:piotr-dudek-dblpicxddfj,Piotr Dudek,,0,0,0,0,0,1,1,2015,2015,2015,0,-1,medium,"speaker or session chair only, known by name"
+name:diana-goehringer-dblpbdxciee,Diana Goehringer,,0,0,0,0,0,1,0,2015,2015,2015,0,-1,medium,"speaker or session chair only, known by name"
+name:elnar-hajiyev-dblpdixcdbj,Elnar Hajiyev,,0,0,0,0,0,1,0,2015,2015,2015,0,-1,medium,"speaker or session chair only, known by name"
+name:richard-membarth-dblpeexhbic,Richard Membarth,,0,0,0,0,0,1,0,2015,2015,2015,0,-1,medium,"speaker or session chair only, known by name"
+name:wilfried-uhring-dblpfgxigb,Wilfried Uhring,,0,0,0,0,0,1,0,2015,2015,2015,0,-1,medium,"speaker or session chair only, known by name"

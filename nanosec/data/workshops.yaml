@@ -1,0 +1,16 @@
+# All NanoSec workshops, held together with DATE, at the same place, in the same week.
+#
+# n        entry number here (1, 2, 3...); the workshop's own number, where known, is in the comment
+# year     year it took place
+# dates    the workshop's own day where known, else the days of the conference
+# place    city and country: the place of the conference that year
+# web      the page of the workshop or of its proceedings
+# program  the file in data/programs/ with its papers and talks ("" = not found yet)
+# checked  true when the programme was read on that page
+# host     the conference it was held together with: always DATE (date), so in the joint atlas
+#          its galaxy lies inside the DATE galaxy
+
+- {n: 1, year: 2023, dates: "April 17-19, 2023", place: "Antwerp, Belgium", web: "https://spp-nanosecurity.uni-stuttgart.de/nanosec23", program: "nanosec2023.txt", checked: true, host: date}   # 1st NanoSec, with DATE 2023
+- {n: 2, year: 2024, dates: "March 25-27, 2024", place: "Valencia, Spain", web: "https://spp-nanosecurity.uni-stuttgart.de/nanosec24", program: "nanosec2024.txt", checked: true, host: date}   # 2nd NanoSec, with DATE 2024
+- {n: 3, year: 2025, dates: "March 31 - April 2, 2025", place: "Lyon, France", web: "https://spp-nanosecurity.uni-stuttgart.de/nanosec25", program: "nanosec2025.txt", checked: true, host: date}   # 3rd NanoSec, with DATE 2025
+- {n: 4, year: 2026, dates: "April 20-22, 2026", place: "Verona, Italy", web: "https://spp-nanosecurity.uni-stuttgart.de/nanosec26", program: "nanosec2026.txt", checked: true, host: date}   # 4th NanoSec, with DATE 2026

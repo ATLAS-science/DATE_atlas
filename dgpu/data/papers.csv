@@ -1,0 +1,19 @@
+edition,year,kind,title,people,session,track,programme
+1,2014,session,Opening Session,,,,dgpu2014.txt
+1,2014,keynote,GPGPU for dependable systems - a blessing or a curse?,Avi Mendelson,Opening Session,,dgpu2014.txt
+1,2014,session,Invited Talk 1,,,,dgpu2014.txt
+1,2014,invited,GPGPU Reliability - Challenges and Research Directions,Sudhanva Gurumurthi,Invited Talk 1,,dgpu2014.txt
+1,2014,session,Session 1,Murali Annavaram,,,dgpu2014.txt
+1,2014,paper,An improved fault mitigation strategy for CUDA Fermi GPUs,Stefano Di Carlo; Giulio Gambardella; Ippazio Martella; Paolo Prinetto; Daniele Rolfo; Pascal Trotta,Session 1,,dgpu2014.txt
+1,2014,paper,Software-Based Techniques for Reducing the Vulnerability of GPU Applications,Si Li; Vilas Sridharan; Sudhanva Gurumurthi; Sudhakar Yalamanchili,Session 1,,dgpu2014.txt
+1,2014,paper,A-ABFT: Autonomous Algorithm-Based Fault Tolerance on GPUs,Claus Braun; Sebastian Halder; Hans-Joachim Wunderlich,Session 1,,dgpu2014.txt
+1,2014,session,Invited Talk 2,,,,dgpu2014.txt
+1,2014,invited,Reliable Acceleration - Reliability in a World of GPUs & Other Special Purpose Accelerators,Arijit Biswas,Invited Talk 2,,dgpu2014.txt
+1,2014,session,Keynote 2,,,,dgpu2014.txt
+1,2014,keynote,GPU Related Errors in Large Scale Systems: A Study of Blue Waters Supercomputer at NCSA-Illinois,Ravishankar K. Iyer,Keynote 2,,dgpu2014.txt
+1,2014,session,Session 2,Nathan DeBardeleben,,,dgpu2014.txt
+1,2014,paper,Benefits and Countermeasures of Increasing the GPU code Degree of Parallelism,Paolo Rech; Luigi Carro,Session 2,,dgpu2014.txt
+1,2014,paper,On the Evaluation of Soft-Errors Detection Techniques for GPGPUs,Davide Sabena; Matteo Sonza Reorda; Luca Sterpone; Paolo Rech; Luigi Carro,Session 2,,dgpu2014.txt
+1,2014,paper,Tolerating Hard Faults in GPGPUs,Waleed Dweik; Mohammad Abdel-Majeed; Murali Annavaram,Session 2,,dgpu2014.txt
+1,2014,session,Panel Session,,,,dgpu2014.txt
+1,2014,panel,Panel: Dependable GPU Computing,Dimitris Gizopoulos (moderator); Sudhakar Yalamanchili; Ravishankar K. Iyer; Stefano Di Carlo; Sudhanva Gurumurthi; Arijit Biswas; Bodo Hoppe,Panel Session,,dgpu2014.txt

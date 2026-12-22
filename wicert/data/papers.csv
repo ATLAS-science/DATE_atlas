@@ -1,0 +1,22 @@
+edition,year,kind,title,people,session,track,programme
+1,2013,session,Keynote 1,,,,wicert2013.txt
+1,2013,keynote,MULCORS - The Use of MULticore proCessORs in airborne Systems. Project EASA.2011.OP.30,Marc Gatti; Guy-Andre Berthon,Keynote 1,,wicert2013.txt
+1,2013,session,Mixed-criticality HW/SW platforms,Rolf Ernst,,,wicert2013.txt
+1,2013,paper,Isolation of Cores,Claus Stellwag; Swapnil Gandhi; Thorsten Rosenthal,Mixed-criticality HW/SW platforms,,wicert2013.txt
+1,2013,paper,Open platform for mixed-criticality applications,Miguel Méndez; José Luis Gutiérrez Rivas; David Fernández García-Valdecasas; Javier Díaz Alonso,Mixed-criticality HW/SW platforms,,wicert2013.txt
+1,2013,paper,Servosystem control for theatre stage equipment,Pavel Zemcik; Jiri Sevcovic; Pavol Korcek; Michal Kajan; Josef Strnadel,Mixed-criticality HW/SW platforms,,wicert2013.txt
+1,2013,session,"Certification on aerospace, automotive and automation industries with mixed-criticality",Uwe Kremer,,,wicert2013.txt
+1,2013,paper,Hardware and Software Support for Mixed-Criticality Multicore Systems,Glenn Farrall; Claus Stellwag; Jonas Diemer; Rolf Ernst,"Certification on aerospace, automotive and automation industries with mixed-criticality",,wicert2013.txt
+1,2013,paper,IFCIMA - Incremental Functional Certification on Integrated Modular Avionics (IMA),Franck Aimé,"Certification on aerospace, automotive and automation industries with mixed-criticality",,wicert2013.txt
+1,2013,paper,Impact of multicore platforms in hardware and software certification,Risto Nevalainen; Uwe Kremer; Oscar Slotosch; Dragos Truscan; Vicky Wong,"Certification on aerospace, automotive and automation industries with mixed-criticality",,wicert2013.txt
+1,2013,session,Keynote 2,,,,wicert2013.txt
+1,2013,keynote,Industrial practice on mixed-criticality engineering and certification in the aerospace industry,Ondrej Kotaba,Keynote 2,,wicert2013.txt
+1,2013,session,Methods and tools for cost-effective certification of safety critical systems,Huáscar Espinoza,,,wicert2013.txt
+1,2013,paper,Methods and tools for reducing certification costs of mixed-criticality applications on multi-core platforms: the RECOMP approach,Paul Pop; Leonidas Tsiopoulos; Sebastian Voss; Oscar Slotosch; Christoph Ficek; Ulrik Nyman; Alejandra Ruiz Lopez,Methods and tools for cost-effective certification of safety critical systems,,wicert2013.txt
+1,2013,paper,Towards Model-Driven Engineering for Mixed-Criticality Systems: MultiPARTES Approach,Alejandro Alonso; Christophe Jouvray; Salvador Trujillo; Miguel A. de Miguel; Cyril Grepet; José E. Simó,Methods and tools for cost-effective certification of safety critical systems,,wicert2013.txt
+1,2013,paper,Multicore In Real-Time Systems - Temporal Isolation Challenges Due To Shared Resources,Ondrej Kotaba; Michael Paulitsch; Stefan Petters; Henrik Theiling; Jan Nowotsch,Methods and tools for cost-effective certification of safety critical systems,,wicert2013.txt
+1,2013,session,Demonstrators and Posters,Simon Brewerton,,,wicert2013.txt
+1,2013,poster,Mixed-Critical Multi-Processor Motor Controller with Capabilities for Runtime Update of Software,Simon Holmbacka; José Luis Gutiérrez Rivas; Miguel Méndez,Demonstrators and Posters,,wicert2013.txt
+1,2013,poster,RECOMP Demonstration of Mixed-Criticality Approach,Claus Stellwag; Natalia Willey; Swapnil Gandhi; Thorsten Rosenthal,Demonstrators and Posters,,wicert2013.txt
+1,2013,poster,Emergency Shutdown System Demonstrator,Anton Hattendorf; Sebastian Voss,Demonstrators and Posters,,wicert2013.txt
+1,2013,poster,Tools for Compliance Management and Compositional Safety Assurance,Alejandra Ruiz Lopez; Huáscar Espinoza,Demonstrators and Posters,,wicert2013.txt

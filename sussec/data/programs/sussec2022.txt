@@ -1,0 +1,18 @@
+# Sustainability in Security 2022, held with DATE 2022
+# source: https://date22.date-conference.com/workshop/w09 (read 2026-12-22)
+# not found yet: the co-authors of the papers (only the speakers are named)
+@session Keynote 1 | Subhadeep Banik {Subhadeep Banik Dblpcaxdajd}
+@keynote Nanoelectronics: An Enabler for Sustainable Security | Ilia Polian {Ilia Polian Dblpjexeffc}
+@session Session 1: Lightweight Physical Primitives for Security | Apostolos P. Fournaris {Apostolos P. Fournaris Dblpidxegcc}
+On the Sustainability of Lightweight Cryptography Based on Flash PUF | Nikolaos Athanasios Anagnostopoulos {Nikolaos Athanasios Anagnostopoulos Dblpbhhxcchd}
+A One-Time PUF Protocol for Improving Sustainability and Security for Hardware-Rooted Lightweight Security Systems | Owen Millwood {Owen Millwood Dblpcidxdbai}
+Physically Related Functions: A New Hardware Security Primitive for Lightweight Cryptographic Protocols | Harishma Boyapally {Harishma Boyapally Dblpbjfxibcf}
+@session Keynote 2 | Francesco Regazzoni {Francesco Regazzoni Dblpdbxbeijyb}
+@keynote Sustainable Security: What Do We Sustain, and for Whom? | Jan Tobias Mühlberg {Jan Tobias Mühlberg Dblpiexeaee}
+@session Keynote 3 | Elif Bilge Kavun {Elif Bilge Kavun Dblpaaxifgj}
+@keynote Programmability and Sustainability in the Future Internet | Paola Grosso {Paola Grosso Dblpfaxdcbi}
+@session Session 2: Lightweight Security & Safety for Emerging Technologies | Ilia Polian {Ilia Polian Dblpjexeffc}
+Functional Safety of Deep Neural Network Accelerator | Kanad Basu {Kanad Basu Dblpaixbdda}
+Sustainable Lattice Based Cryptography Using OpenCL Number-Theoretic Transform | Apostolos P. Fournaris {Apostolos P. Fournaris Dblpidxegcc}
+Remote Attestation of IoT Devices: Past, Present and Future | Md Masoom Rabbani {Md Masoom Rabbani Dblpcacxjaad}
+@panel Is Security An Enabler, An Enemy or Simply A Nightmare for Sustainability? | Francesco Regazzoni {Francesco Regazzoni Dblpdbxbeijyb} [moderator]; Elif Bilge Kavun {Elif Bilge Kavun Dblpaaxifgj} [moderator]; David Bol {David Bol Dblpiixghh}; Yuri Demchenko {Yuri Demchenko Dblpjfxcaba}; Marc Stöttinger {Marc Stöttinger Dblpggxhjbd}; Ruggero Susella {Ruggero Susella Dblpahxibfb}

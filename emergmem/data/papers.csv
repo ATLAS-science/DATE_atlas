@@ -1,0 +1,84 @@
+edition,year,kind,title,people,session,track,programme
+1,2016,session,Opening and 1st Keynote,Christian Weis,,,emergmem2016.txt
+1,2016,keynote,"Tomorrow's High-Bandwidth, High-Capacity, Low-Power Memory System",Bruce L. Jacob,Opening and 1st Keynote,,emergmem2016.txt
+1,2016,session,"Special Session on ""Memory Challenges in Emerging Applications""",Pascal Vivet,,,emergmem2016.txt
+1,2016,talk,New Approaches to Unified Memories,Paul D. Franzon,"Special Session on ""Memory Challenges in Emerging Applications""",,emergmem2016.txt
+1,2016,talk,Turning memory challenges into opportunities,Andreas Hansson,"Special Session on ""Memory Challenges in Emerging Applications""",,emergmem2016.txt
+1,2016,talk,Non-Volatile MCU for IoT Applications,Fabien Clermidy,"Special Session on ""Memory Challenges in Emerging Applications""",,emergmem2016.txt
+1,2016,talk,MAD: New LETI Non-Volatile Memory MPW Prototype Platform,Fabien Clermidy,"Special Session on ""Memory Challenges in Emerging Applications""",,emergmem2016.txt
+1,2016,session,Invited Talk and Panel,Robert C. Aitken,,,emergmem2016.txt
+1,2016,invited,Circuit and architectural techniques for minimum-energy operation of SRAM-based cache arrays,Borivoje Nikolic,Invited Talk and Panel,,emergmem2016.txt
+1,2016,panel,Will current memories be replaced by new emerging NV memories? When and which ones?,Robert C. Aitken (moderator); Ahmed Hemani; Ivan Ivanov; Ian O'Connor; Yervant Zorian; Jan Van Houdt,Invited Talk and Panel,,emergmem2016.txt
+1,2016,session,2nd Keynote,Bastien Giraud,,,emergmem2016.txt
+1,2016,keynote,"Abundant-Data Computing: The N3XT 1,000XT",Subhasish Mitra,2nd Keynote,,emergmem2016.txt
+1,2016,session,"Special Session on ""Trends in Emerging Memory Technologies""",Gregory Di Pendina,,,emergmem2016.txt
+1,2016,talk,Embedded ECC Solutions for emerging memories (PCMs),Marco Ferrari,"Special Session on ""Trends in Emerging Memory Technologies""",,emergmem2016.txt
+1,2016,talk,Can RRAMs be more than just memories?,Pierre-Emmanuel Gaillardon,"Special Session on ""Trends in Emerging Memory Technologies""",,emergmem2016.txt
+1,2016,talk,OxRAM Memory: From technology to macrocell design,Jean-Michel Portal,"Special Session on ""Trends in Emerging Memory Technologies""",,emergmem2016.txt
+1,2016,session,Industry Short Talks,Matthias Jung,,,emergmem2016.txt
+1,2016,talk,High Bandwidth Memory for future system architectures,Yanghan Yoon; Jaejin Lee,Industry Short Talks,,emergmem2016.txt
+1,2016,talk,Scalable and efficient Processing In memory for Big Data,Jean-François Roy,Industry Short Talks,,emergmem2016.txt
+1,2016,session,Open Call Paper Session,Kaya Can Akyel,,,emergmem2016.txt
+1,2016,paper,Spin Orbit Torque memory for non-volatile microprocessor caches,Fabian Oboril; Rajendra Bishnoi; Mojtaba Ebrahimi; Mehdi Baradaran Tahoori; Gregory Di Pendina; Kotb Jabeur; Guillaume Prenat,Open Call Paper Session,,emergmem2016.txt
+1,2016,paper,A counter-based read circuit tolerant to process variation for low-voltage operating STT-MRAM,Yohei Umeki; Koji Yanagida; Hiroaki Kurotsu; Hiroto Kitahara; Haruki Mori; Shintaro Izumi; Masahiko Yoshimoto; Hiroshi Kawaguchi; Shusuke Yoshimoto; Koji Tsunoda; Toshihiro Sugii,Open Call Paper Session,,emergmem2016.txt
+1,2016,paper,Enabling Low Leakage SRAM Memories at system level: A case study,Ajay Kapoor; Nur Engin,Open Call Paper Session,,emergmem2016.txt
+1,2016,paper,A Case for Near Memory Computation Inside the Smart Memory Cube,Erfan Azarkhish; Davide Rossi; Igor Loi; Luca Benini,Open Call Paper Session,,emergmem2016.txt
+1,2016,paper,Design Considerations of Die-Stacked DRAM Caches,Rou-Li Melody Wang; Yun-Chao Yu; Jin-Fu Li,Open Call Paper Session,,emergmem2016.txt
+1,2016,session,Poster List,Kaya Can Akyel,,,emergmem2016.txt
+1,2016,poster,Memristor: The Enabler for Processing-in-Memory,Said Hamdioui,Poster List,,emergmem2016.txt
+1,2016,poster,Architecture Evaluation Tool for 3D CAMs,Yong-Xiao Chen; Jin-Fu Li,Poster List,,emergmem2016.txt
+1,2016,poster,Application study: RRAM for Low-Power Microcontrollers,Frank Vater; Mario Schölzel,Poster List,,emergmem2016.txt
+1,2016,poster,RAPIDO Testing of Assisted Write and Read operations for Ultra-Low Power SRAMs,Joseph Nguyen; David Turgis; David Bonciani; Brice Lhomme; Yann Carminati; Olivier Callen; Guillaume Guirleo; Lorenzo Ciampolini; Gérard Ghibaudo,Poster List,,emergmem2016.txt
+1,2016,poster,A Wide-Operating Range Standard-Cell Based Memory in 28nm FD-SOI,Oskar Andersson; Babak Mohammadi; Joachim Neves Rodrigues,Poster List,,emergmem2016.txt
+1,2016,poster,Case study: 3D memory customisations for three data-parallel scientific applications,Nasim Farahini; Matthias Jung; Pei Liu; Syed M. A. H. Jafri; Christian Weis; Ahmed Hemani; Norbert Wehn,Poster List,,emergmem2016.txt
+1,2016,poster,300 mm & 200 mm Advanced Memories Platform and MPW Shuttle at Leti,Kaya Can Akyel; Fabien Clermidy; Jean-François Nodin; Luca Perniola,Poster List,,emergmem2016.txt
+1,2016,poster,Processing within a Memristive Memory,Rotem Ben Hur; Shahar Kvatinsky,Poster List,,emergmem2016.txt
+2,2017,session,Opening and 1st Keynote,Christian Weis,,,emergmem2017.txt
+2,2017,keynote,Tomorrow's Memory Systems,Bruce L. Jacob,Opening and 1st Keynote,,emergmem2017.txt
+2,2017,session,Special Session on Emerging Memory Applications,Pascal Vivet,,,emergmem2017.txt
+2,2017,talk,Narrower-purpose Computing for Efficient Near-Memory Processing,Stephan Diestelhorst,Special Session on Emerging Memory Applications,,emergmem2017.txt
+2,2017,talk,Scalable Deep-Learning with Smart Memory Cubes,Erfan Azarkhish,Special Session on Emerging Memory Applications,,emergmem2017.txt
+2,2017,session,Invited Talk and Panel,Ian O'Connor,,,emergmem2017.txt
+2,2017,invited,Invited talk,Paul D. Franzon,Invited Talk and Panel,,emergmem2017.txt
+2,2017,panel,Near-memory and in-memory computing,Ian O'Connor (moderator); Francky Catthoor; Ahmed Hemani; Jean-François Roy; Elisa Vianello; Said Hamdioui,Invited Talk and Panel,,emergmem2017.txt
+2,2017,session,2nd Keynote and Special Session II,Bastien Giraud,,,emergmem2017.txt
+2,2017,keynote,Energy-Efficient Processing and Why the Memory Matters,Borivoje Nikolic,2nd Keynote and Special Session II,,emergmem2017.txt
+2,2017,talk,Pushing the limits: challenges of low-voltage operation in ULL High Density (HD) SRAM,Lorenzo Ciampolini,2nd Keynote and Special Session II,,emergmem2017.txt
+2,2017,talk,Evaluation of ternary computing approaches with NVM technologies,Dietmar Fey,2nd Keynote and Special Session II,,emergmem2017.txt
+2,2017,talk,Resistive RAM-Centric Computing: Design and Modeling Methodology,Haitong Li,2nd Keynote and Special Session II,,emergmem2017.txt
+2,2017,session,Special Session on Emerging RRAMs and MRAMs,Said Hamdioui,,,emergmem2017.txt
+2,2017,talk,SOT-MRAM: an energy efficient cache memory alternative,Marc Drouard,Special Session on Emerging RRAMs and MRAMs,,emergmem2017.txt
+2,2017,talk,Majority-based Synthesis for RRAM-based in-memory computing,Pierre-Emmanuel Gaillardon,Special Session on Emerging RRAMs and MRAMs,,emergmem2017.txt
+2,2017,talk,An overview of Normally-off MCU based on hybrid NVM/CMOS circuits,Jean-Michel Portal,Special Session on Emerging RRAMs and MRAMs,,emergmem2017.txt
+2,2017,session,Open Call Paper Session,Matthias Jung,,,emergmem2017.txt
+2,2017,paper,Ultra-Low Power and Compact TFET Multibit Latch and its Applications for Low Voltage Applications,Navneet Gupta,Open Call Paper Session,,emergmem2017.txt
+2,2017,paper,MAGPIE: System-level Evaluation of Manycore Systems with Emerging Memory Technologies,Florent Bruguier,Open Call Paper Session,,emergmem2017.txt
+2,2017,session,Poster List,,,,emergmem2017.txt
+2,2017,poster,A Non-Volatile Flip-Flop Using Memristive Voltage Divider,Mehrdad Biglari,Poster List,,emergmem2017.txt
+2,2017,poster,In-Memory Computation of Transitive Closure,Alvaro Velasquez,Poster List,,emergmem2017.txt
+2,2017,poster,A Scalable Near-Data Processing Simulator,Geraldo F. Oliveira,Poster List,,emergmem2017.txt
+2,2017,poster,Disruptive 3D Technology: Recent Advances on COOLCUBE(TM),Mélanie Brocard,Poster List,,emergmem2017.txt
+2,2017,poster,300 MM & 200 MM ADVANCED MEMORY PLATFORM AND MPW SHUTTLE AT LETI,Elisa Vianello,Poster List,,emergmem2017.txt
+2,2017,poster,4T SRAM Bitcell in 3D CoolCube Technology Exploiting Dynamic Back Biasing,Réda Boumchedda,Poster List,,emergmem2017.txt
+3,2018,session,Keynote,Christian Weis,,,emergmem2018.txt
+3,2018,keynote,Processing Data Where It Makes Sense in Modern Computing Systems: Enabling In-Memory Computation,Onur Mutlu,Keynote,,emergmem2018.txt
+3,2018,session,Invited Talk about Emerging Neuromorphic Applications,Pascal Vivet,,,emergmem2018.txt
+3,2018,invited,SpiNNaker2: Energy Efficient Neuromorphic Computing in 22nm FDSOI CMOS,Sebastian Höppner,Invited Talk about Emerging Neuromorphic Applications,,emergmem2018.txt
+3,2018,session,Industry Talk and Panel,Ian O'Connor,,,emergmem2018.txt
+3,2018,talk,Applications of phase-change memory in non-von Neumann computing,Manuel Le Gallo,Industry Talk and Panel,,emergmem2018.txt
+3,2018,panel,Deep Learning: what is the best Memory to choose?,Ian O'Connor (moderator); Elisa Vianello; Andrew J. Walker; Manuel Le Gallo,Industry Talk and Panel,,emergmem2018.txt
+3,2018,session,"Keynote and Special Session I on ""In-Memory Computing""",Said Hamdioui,,,emergmem2018.txt
+3,2018,keynote,Memory-Centric Architectures for Artificial Intelligence,Paul D. Franzon,"Keynote and Special Session I on ""In-Memory Computing""",,emergmem2018.txt
+3,2018,talk,Memristive Memory Processing Unit (mMPU) for Real Processing in Memory,Nishil Talati,"Keynote and Special Session I on ""In-Memory Computing""",,emergmem2018.txt
+3,2018,talk,The Processing In Memory Revolution,Fabrice Devaux,"Keynote and Special Session I on ""In-Memory Computing""",,emergmem2018.txt
+3,2018,talk,Conceptual design of a RISC-V compatible processor core using ternary arithmetic unit with memristive MLC storage,Dietmar Fey,"Keynote and Special Session I on ""In-Memory Computing""",,emergmem2018.txt
+3,2018,session,"Special Session II on ""Emerging RRAMs and Alternatives""",Bastien Giraud,,,emergmem2018.txt
+3,2018,talk,Challenges for Memristive Circuit Design,Anne Siemon,"Special Session II on ""Emerging RRAMs and Alternatives""",,emergmem2018.txt
+3,2018,talk,Reliability Modeling Framework for Emerging STT-MRAM,Rajendra Bishnoi,"Special Session II on ""Emerging RRAMs and Alternatives""",,emergmem2018.txt
+3,2018,talk,Compact modeling of resistive switching memories,Marc Bocquet,"Special Session II on ""Emerging RRAMs and Alternatives""",,emergmem2018.txt
+3,2018,session,Open Call Paper Session,Matthias Jung,,,emergmem2018.txt
+3,2018,paper,Quantifying the Performance Overhead of NVML,William Wang,Open Call Paper Session,,emergmem2018.txt
+3,2018,paper,RRAM-based Automata Processor,Jintao Yu,Open Call Paper Session,,emergmem2018.txt
+3,2018,paper,Energy Efficient DRAM Cache with Unconventional Row Buffer Size,Nyunyi M. Tshibangu,Open Call Paper Session,,emergmem2018.txt
+3,2018,paper,A 3-D Priority Address Encoder for 3-D Content Addressable Memories,Jin-Fu Li,Open Call Paper Session,,emergmem2018.txt
+3,2018,paper,Asynchronous Ultra Wide Voltage Range Two-Port SRAM Circuit for Fast Wake-up IoT Platform,Réda Boumchedda,Open Call Paper Session,,emergmem2018.txt

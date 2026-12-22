@@ -1,0 +1,20 @@
+# Dependable GPU Computing 2014 (1st Dependable GPU Computing), held with DATE 2014
+# source: https://past.date-conference.com/date14/conference/workshop-w1 (read 2026-12-22)
+@session Opening Session |
+@keynote GPGPU for dependable systems - a blessing or a curse? | Avi Mendelson {Avi Mendelson Dblpabxbdjh}
+@session Invited Talk 1 |
+@invited GPGPU Reliability - Challenges and Research Directions | Sudhanva Gurumurthi {Sudhanva Gurumurthi Dblpghxbafb}
+@session Session 1 | Murali Annavaram {Murali Annavaram Dblpacxfibc}
+An improved fault mitigation strategy for CUDA Fermi GPUs | Stefano Di Carlo {Stefano Di Carlo Dblphixbbgj}; Giulio Gambardella {Giulio Gambardella Dblpebxbagjg}; Ippazio Martella {Ippazio Martella Dblpbddxdgia}; Paolo Prinetto {Paolo Prinetto Dblpgaxdbba}; Daniele Rolfo {Daniele Rolfo Dblphhxbagjf}; Pascal Trotta {Pascal Trotta Dblpbddxdhba}
+Software-Based Techniques for Reducing the Vulnerability of GPU Applications | Si Li {Si Li Dblpfexggad}; Vilas Sridharan {Vilas Sridharan Dblpeaxfhde}; Sudhanva Gurumurthi {Sudhanva Gurumurthi Dblpghxbafb}; Sudhakar Yalamanchili {Sudhakar Yalamanchili Dblpbexfcda}
+A-ABFT: Autonomous Algorithm-Based Fault Tolerance on GPUs | Claus Braun {Claus Braun Dblphfxiddh}; Sebastian Halder {Sebastian Halder Dblpcexbbbgeyc}; Hans-Joachim Wunderlich {Hans-Joachim Wunderlich Dblpacxbcjh}
+@session Invited Talk 2 |
+@invited Reliable Acceleration - Reliability in a World of GPUs & Other Special Purpose Accelerators | Arijit Biswas {Arijit Biswas Dblpbgxfaif}
+@session Keynote 2 |
+@keynote GPU Related Errors in Large Scale Systems: A Study of Blue Waters Supercomputer at NCSA-Illinois | Ravishankar K. Iyer {Ravishankar K. Iyer Dblpixravishankarkiyer}
+@session Session 2 | Nathan DeBardeleben {Nathan DeBardeleben Dblpigxidd}
+Benefits and Countermeasures of Increasing the GPU code Degree of Parallelism | Paolo Rech {Paolo Rech Dblpgexfdea}; Luigi Carro {Luigi Carro Dblpcfxfcbe}
+On the Evaluation of Soft-Errors Detection Techniques for GPGPUs | Davide Sabena {Davide Sabena Dblpdgxbbbfh}; Matteo Sonza Reorda {Matteo Sonza Reorda Dblprxmatteosonzareorda}; Luca Sterpone {Luca Sterpone Dblpggxdfai}; Paolo Rech {Paolo Rech Dblpgexfdea}; Luigi Carro {Luigi Carro Dblpcfxfcbe}
+Tolerating Hard Faults in GPGPUs | Waleed Dweik {Waleed Dweik Dblpefxjcji}; Mohammad Abdel-Majeed {Mohammad Abdel-Majeed Dblpiexbbceb}; Murali Annavaram {Murali Annavaram Dblpacxfibc}
+@session Panel Session |
+@panel Panel: Dependable GPU Computing | Dimitris Gizopoulos {Dimitris Gizopoulos Dblphjxbgjb} [moderator]; Sudhakar Yalamanchili {Sudhakar Yalamanchili Dblpbexfcda}; Ravishankar K. Iyer {Ravishankar K. Iyer Dblpixravishankarkiyer}; Stefano Di Carlo {Stefano Di Carlo Dblphixbbgj}; Sudhanva Gurumurthi {Sudhanva Gurumurthi Dblpghxbafb}; Arijit Biswas {Arijit Biswas Dblpbgxfaif}; Bodo Hoppe {Bodo Hoppe Dblpffxcfih}

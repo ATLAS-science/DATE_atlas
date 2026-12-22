@@ -1,0 +1,24 @@
+# Settings of the WICERT atlas. The workshop was held only together with DATE, so it has no
+# repository of its own: it lives in the folder wicert/ of the DATE atlas, and its page is docs/wicert/
+# (build: ATLAS_SUB=wicert). Made by tools/import_workshops.py.
+id: wicert
+short: "WICERT"
+name: "Workshop on Industry-Driven Approaches for Cost-effective Certification of Safety-Critical, Mixed-Criticality Systems"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/DATE_atlas
+site: https://atlas-science.github.io/DATE_atlas/wicert/
+intro: >-
+  Every circle is a person who gave a paper, a poster or a talk at WICERT, the Workshop on Industry-Driven Approaches for Cost-effective Certification of Safety-Critical, Mixed-Criticality Systems:
+  a workshop on proving that one computer can safely do important and unimportant work at the same time, for example in a plane or a car.
+  It was held together with DATE, the conference Design, Automation and Test in Europe,
+  in 2013, and had its own organizers, paper sessions and poster session.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The authors have the ids of dblp, the computer science bibliography, where dblp knows them.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Every edition is complete.
+talks_note: >-
+  Keynotes, invited talks and panels are shown with a label and counted apart from the papers; turn them
+  off in the list “Show”.

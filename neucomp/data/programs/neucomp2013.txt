@@ -1,0 +1,29 @@
+# NeuComp 2013 (1st NeuComp), held with DATE 2013
+# source: https://past.date-conference.com/date13/conference/workshop-w3 (read 2026-12-22)
+# not found yet: the session chairs
+@talk Brain: principles & modeling abstractions | Jeff Krichmar {Jeff Krichmar Dblpdexgacj}
+@talk Simulating the brain without a computer - Achievements and Challenges of Brain Inspired Computing | Karlheinz Meier {Karlheinz Meier Dblpibxfhhc}; Simon Friedman
+@talk Neuromorphic Visual Systems on FPGAs | Vijaykrishnan Narayanan {Vijaykrishnan Narayanan Dblpvxnarayananvijaykrishnan}
+@talk When neural networks meet error-correction coding: new perspectives in associative memories | Claude Berrou {Claude Berrou Dblpdexdgbf}
+@talk The emergent microconnectome of neocortical circuitry | Sean Hill {Sean Hill Dblpedfxgfjj}
+@talk SpiNNaker: a Biologically-Inspired Massively-Parallel Architecture | Steve Furber {Steve Furber Dblpfxstephenbfurber}; Alexander Rast {Alexander Rast Dblpchfxheja}
+@talk Hierarchical event-based reconfigurable systems for cognitive neuromorphic engineering | Emre Neftci {Emre Neftci Dblpgcxfcid}; Gert Cauwenberghs {Gert Cauwenberghs Dblpefxbiee}
+@talk UPSIDE - Unconventional Processing of Signals for Intelligent Data Exploitation | Dan Hammerstrom {Dan Hammerstrom Dblpagxcjd}
+@talk A Scalable Analog Neuromorphic Learning System | Narayan Srinivasa {Narayan Srinivasa Dblpabxegij}
+@talk A closed-loop neurobotic system for fine touch sensing | Angelo Arleo {Angelo Arleo Dblpdaxdgig}
+@session Posters |
+@poster On the computational role of astrocyte - neuron coupling in brain function | Liam McDaid {Liam McDaid Dblpmxliammcdaid}; Jim Harkin {Jim Harkin Dblpibxgjac}
+@poster Advances in Scalable Interconnect for Bio-Inspired Computational Platforms | Jim Harkin {Jim Harkin Dblpibxgjac}; Snaider Carrillo {Snaider Carrillo Dblpacxhfc}; Liam McDaid {Liam McDaid Dblpmxliammcdaid}
+@poster Experimental study of electrical Morris-Lecar neuron | Rachid Behdad {Rachid Behdad Dblpbghxbhaf}; Stéphane Binczak {Stéphane Binczak Dblpdjxjea}; Vladimir I. Nekorkin {Vladimir I. Nekorkin Dblpdcxehgg}; Alexey S. Dmitrichev {Alexey S. Dmitrichev Dblpbghxbgei}; Jean-Marie Bilbault {Jean-Marie Bilbault Dblpcjxdjdc}
+@poster Hardware architecture of Self-Organizing Maps | Laurent Rodriguez {Laurent Rodriguez Dblpiexbaahb}; Laurent Fiack {Laurent Fiack Dblpbeaxadib}; Benoît Miramond {Benoît Miramond Dblphbxbcjf}
+@poster Validation of neural networks onto FPGA | Laurent Rodriguez {Laurent Rodriguez Dblpiexbaahb}; Laurent Fiack {Laurent Fiack Dblpbeaxadib}; Benoît Miramond {Benoît Miramond Dblphbxbcjf}; Erik Hochapfel {Erik Hochapfel Dblpbeexeefd}
+@poster A Neuromorphic VLSI Implementation of a Simplified Electrosensory System in a Weakly Electric Fish | Syed Ahmed Aamir {Syed Ahmed Aamir Dblpigxbafde}; Jacob Engelmann {Jacob Engelmann Dblpddxhadc}; Leonel Gomez {Leonel Gomez Dblpcbxfdgf}; Elisabetta Chicca {Elisabetta Chicca Dblpiixbgef}
+@poster Training Scheme Analysis for Memristor-Based Neuromorphic Design | Miao Hu {Miao Hu Dblphexibijyc}; Hai Li {Hai Li Dblpdaxfddayb}; Qing Wu {Qing Wu Dblpgcxggyc}; Garrett S. Rose {Garrett S. Rose Dblpajxbdhg}; Yiran Chen {Yiran Chen Dblpiaxbgeb}
+@poster Bio-Inspired Artificial Olfactory System | Ping-Chen Huang {Ping-Chen Huang Dblpjbxbagbf}; Jan M. Rabaey {Jan M. Rabaey Dblprxjmrabaey}
+@poster Event management for large scale event-driven digital hardware spiking neural networks | Louis-Charles Caron {Louis-Charles Caron Dblpehxjifc}; Michiel D'Haene {Michiel D'Haene Dblpgdxccdh}; Frédéric Mailhot {Frédéric Mailhot Dblpaaxgaib}; Benjamin Schrauwen {Benjamin Schrauwen Dblpcdxbjeh}; Jean Rouat {Jean Rouat Dblpcgxfjhh}
+@poster Embedded Hardware Spiking Neural Network for UWB Bladder Volume Classification | Finn Krewer {Finn Krewer Dblpbeixeiid}; Fearghal Morgan {Fearghal Morgan Dblpaaxbefh}; Sandeep Pande {Sandeep Pande Dblpjcxiidg}; Martin O'Halloran {Martin O'Halloran Dblphjxdhgj}; Brian McGinley {Brian McGinley Dblpajxeac}; Seamus Cawley {Seamus Cawley Dblpidxjhdg}; Jim Harkin {Jim Harkin Dblpibxgjac}; Liam McDaid {Liam McDaid Dblpmxliammcdaid}
+@poster Towards Formalization of Embedded Brain Reading | Elsa Andrea Kirchner {Elsa Andrea Kirchner Dblpcbxbaagi}; Rolf Drechsler {Rolf Drechsler Dblpdxrolfdrechsler}
+@poster Learning visual stimuli in neuromorphic VLSI | Federico Corradi {Federico Corradi Dblpbdhxdbac}; Massimiliano Giulioni {Massimiliano Giulioni Dblpadxbgei}; Vittorio Dante {Vittorio Dante Dblpjfxdggb}; Paolo Del Giudice {Paolo Del Giudice Dblpjfxeccd}
+@poster Design Exploration of EMBRACE Hardware Spiking Neural Network Architecture | Sandeep Pande {Sandeep Pande Dblpjcxiidg}; Fearghal Morgan {Fearghal Morgan Dblpaaxbefh}
+@poster A VLSI chip with spike-based synaptic plasticity for online learning in real-time | Fabio Stefanini {Fabio Stefanini Dblpccxjedb}; Mattia Rigotti {Mattia Rigotti Dblpabxjibg}; Stefano Fusi {Stefano Fusi Dblphixdfji}; Giacomo Indiveri {Giacomo Indiveri Dblpjixbchf}
+@poster Brain Inspired Information Association on Hardware | Khadeer Ahmed {Khadeer Ahmed Dblpbefxeaai}; Wei Liu {Wei Liu Dblpejxdcid}; Qinru Qiu {Qinru Qiu Dblpgexbbca}

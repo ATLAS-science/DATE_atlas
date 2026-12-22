@@ -1,0 +1,23 @@
+# HIS 2015 (1st HIS), held with DATE 2015
+# source: https://past.date-conference.com/date15/conference/workshop-w08 (read 2026-12-22)
+@session Keynote speech 1 |
+@keynote Vision Sensors with Pixel-Parallel Cellular Processor Arrays | Piotr Dudek {Piotr Dudek Dblpicxddfj}
+@session Smart Vision Architectures and Heterogeneous MPSoCs | François Berry {François Berry Dblphgxbdfd}
+@invited Approaching Application Requirements with Adaptive Heterogeneous MPSoC | Diana Goehringer {Diana Goehringer Dblpbdxciee}
+Estimating the Potential Speedup of Computer Vision Applications on Embedded Multiprocessors | Vítor Schwambach {Vítor Schwambach Dblpajxfcda}; Sébastien Cleyet-Merle {Sébastien Cleyet-Merle Dblpbeixgdcj}; Alain Issard {Alain Issard Dblpbeixgdbf}; Stéphane Mancini {Stéphane Mancini Dblpbfxdbfh}
+@session Domain-Specific Languages and Scheduling Techniques for Heterogeneous Computing | Frank Hannig {Frank Hannig Dblpjexbbed}
+@invited AnyDSL: A Compiler-Framework for Domain-Specific Libraries & Languages (DSLLs) | Richard Membarth {Richard Membarth Dblpeexhbic}
+A Comparative Study of Scheduling Techniques for Multimedia Applications on SIMD Pipelines | Mehmet Ali Arslan {Mehmet Ali Arslan Dblpcbxbaggj}; Flavius Gruian {Flavius Gruian Dblpgdxgfhh}; Krzysztof Kuchcinski {Krzysztof Kuchcinski Dblphixbcid}
+@session Keynote speech 2 |
+@keynote DreamCam: A modular FPGA-Based Smart Camera Architecture | François Berry {François Berry Dblphgxbdfd}
+@session Cameras and Accelerators | Piotr Dudek {Piotr Dudek Dblpicxddfj}
+@invited Accelerated Image Processing: Experience from the CARP Project | Elnar Hajiyev {Elnar Hajiyev Dblpdixcdbj}
+Automatic Optimization of Hardware Accelerators for Image Processing | Oliver Reiche {Oliver Reiche Dblpbeexeehb}; Konrad Häublein {Konrad Häublein Dblpbfjxbhbg}; Marc Reichenbach {Marc Reichenbach Dblpejxhcbh}; Frank Hannig {Frank Hannig Dblpjexbbed}; Jürgen Teich {Jürgen Teich Dblptxjurgenteich}; Dietmar Fey {Dietmar Fey Dblpajxehch}
+@session Posters |
+@poster Efficient Implementation of Givens QR Decomposition on VLIW DSP Architecture for Orthogonal Matching Pursuit Image Reconstruction | Mohamed Najoui {Mohamed Najoui Dblpbjjxgiia}; Anas Hatim {Anas Hatim Dblpbddxhgba}; Mounir Bahtat {Mounir Bahtat Dblpbiaxgfii}; Said Belkouch {Said Belkouch Dblpfbxbabbj}
+@poster A Graph-Partition Based Scheduling Policy for Heterogeneous Architectures | Hao Wu {Hao Wu Dblphcxecfaybc}; Daniel Lohmann {Daniel Lohmann Dblpfhxigd}; Wolfgang Schröder-Preikschat {Wolfgang Schröder-Preikschat Dblpcgxgeii}
+@poster A Holistic Approach for Modelling and Synthesis of Image Processing Applications to Heterogeneous Computing | Christian Hartmann {Christian Hartmann Dblpecxfaecyd}; Anna Yupatova {Anna Yupatova Dblpbfbxagbc}; Marc Reichenbach {Marc Reichenbach Dblpejxhcbh}; Dietmar Fey {Dietmar Fey Dblpajxehch}; Reinhard German {Reinhard German Dblpagxdfab}
+@poster Generation and Validation of Custom Multiplication IP Blocks from the Web | Minas Dasygenis {Minas Dasygenis Dblpcdxfjgd}
+@session Technologies for Smart Sensors | Dietmar Fey {Dietmar Fey Dblpajxehch}
+@invited Smart and Ultrafast CMOS Image Sensors: The Dream Come True with 3D Heterogeneous Microelectronic | Wilfried Uhring {Wilfried Uhring Dblpfgxigb}
+Concept for a CMOS Image Sensor Suited for Analog Image Pre-Processing | Lan Shi {Lan Shi Dblpbbixegej}; Christopher Soell {Christopher Soell Dblpbfdxagfd}; Andreas Baenisch {Andreas Baenisch Dblpbfjxbjhi}; Robert Weigel {Robert Weigel Dblpjdxbibg}; Jürgen Seiler {Jürgen Seiler Dblpefxeg}; Thomas Ussmueller {Thomas Ussmueller Dblpadxhcic}

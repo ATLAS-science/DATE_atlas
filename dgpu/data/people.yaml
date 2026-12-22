@@ -1,0 +1,39 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Most people here are dblp people (tools/import_workshops.py writes their dblp ids),
+# so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:arijit-biswas-dblpbgxfaif, dblp: "16/5085"}
+  - {id: name:avi-mendelson-dblpabxbdjh, dblp: "01/1397"}
+  - {id: name:bodo-hoppe-dblpffxcfih, dblp: "55/2587"}
+  - {id: name:claus-braun-dblphfxiddh, dblp: "75/8337"}
+  - {id: name:daniele-rolfo-dblphhxbagjf, dblp: "77/10695"}
+  - {id: name:davide-sabena-dblpdgxbbbfh, dblp: "36/11157"}
+  - {id: name:dimitris-gizopoulos-dblphjxbgjb, dblp: "79/1691"}
+  - {id: name:giulio-gambardella-dblpebxbagjg, dblp: "41/10696"}
+  - {id: name:hans-joachim-wunderlich-dblpacxbcjh, dblp: "02/1297"}
+  - {id: name:ippazio-martella-dblpbddxdgia, dblp: "133/3680"}
+  - {id: name:luca-sterpone-dblpggxdfai, dblp: "66/3508"}
+  - {id: name:luigi-carro-dblpcfxfcbe, dblp: "25/5214"}
+  - {id: name:matteo-sonza-reorda-dblprxmatteosonzareorda, dblp: "r/MatteoSonzaReorda"}
+  - {id: name:mohammad-abdel-majeed-dblpiexbbceb, dblp: "84/11241"}
+  - {id: name:murali-annavaram-dblpacxfibc, dblp: "02/5812"}
+  - {id: name:nathan-debardeleben-dblpigxidd, dblp: "86/833"}
+  - {id: name:paolo-prinetto-dblpgaxdbba, dblp: "60/3110"}
+  - {id: name:paolo-rech-dblpgexfdea, dblp: "64/5340"}
+  - {id: name:pascal-trotta-dblpbddxdhba, dblp: "133/3710"}
+  - {id: name:ravishankar-k-iyer-dblpixravishankarkiyer, dblp: "i/RavishankarKIyer"}
+  - {id: name:sebastian-halder-dblpcexbbbgeyc, dblp: "24/11164-2"}
+  - {id: name:si-li-dblpfexggad, dblp: "54/6603"}
+  - {id: name:stefano-di-carlo-dblphixbbgj, dblp: "78/1169"}
+  - {id: name:sudhakar-yalamanchili-dblpbexfcda, dblp: "14/5230"}
+  - {id: name:sudhanva-gurumurthi-dblpghxbafb, dblp: "67/1051"}
+  - {id: name:vilas-sridharan-dblpeaxfhde, dblp: "40/5734"}
+  - {id: name:waleed-dweik-dblpefxjcji, dblp: "45/9298"}

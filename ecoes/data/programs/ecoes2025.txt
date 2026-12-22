@@ -1,0 +1,12 @@
+# Eco-ES 2025 (3rd Eco-ES), held with DATE 2025
+# source: https://date25.date-conference.com/workshop/w01 (read 2026-12-22)
+# GAP: the programme names talks only, no papers or posters.
+@session Sustainable development of electronics | Jean-Christophe Crebier {Jean-Christophe Crebier Dblpibxcc}
+@keynote A long way towards more sustainable electronics | Jean-Pierre Raskin {Jean-Pierre Raskin Dblpbdxieef}
+@talk Fabrication of a PCB for a remote control unit using additive manufacturing techniques | Jamal Tallal
+@talk Identification of Electronic Components for Life Cycle Assessment | Benjamin Chedotel {Benjamin Chedotel Dblpeajxjbcj}
+@talk Life Cycle Analysis for Greener Small Electronics: An Extended Model for IoT | Morgan Monroe
+@session Second life of electronics and reduction of e-waste | Jean-Christophe Crebier {Jean-Christophe Crebier Dblpibxcc}
+@talk Sustainable electronics: How DPP can facilitate components recovery and reuse | Marc Joussé
+@talk Recovery of critical metals from electronic waste (WEEE) by applying a selected bacterial consortium as a nature-based solution | Jean Martins {Jean Martins Dblpdhfxdcac}
+@talk Collecting Electronic Waste: Gaps in Behavior of Citizens and SMEs in Estonia | Yannick Le Moullec {Yannick Le Moullec Dblpebxbie}

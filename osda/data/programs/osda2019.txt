@@ -1,0 +1,16 @@
+# OSDA 2019 (1st OSDA), held with DATE 2019
+# source: https://osda.gitlab.io/19 (read 2026-12-22)
+# not found yet: the sessions and their chairs
+LiteX: an open-source SoC builder and library based on Migen Python DSL | Florent Kermarrec {Florent Kermarrec Dblpcgdxhcbd}; Sébastien Bourdeauducq {Sébastien Bourdeauducq Dblpcgexffdj}; Jean-Christophe Le Lann {Jean-Christophe Le Lann Dblpjdxcjca}; Hannah Badier {Hannah Badier Dblpcebxajda}
+On Hardware Verification In An Open Source Context | Ben Marshall {Ben Marshall Dblpccaxbbhc}
+PyGears: A Functional Approach to Hardware Design | Bogdan Vukobratović {Bogdan Vukobratović Dblpbcbxcace}; Andrea Erdeljan {Andrea Erdeljan Dblpccixcebc}; Damjan Rakanović {Damjan Rakanović Dblpcbaxfeih}
+Enabling FPGA Domain-specific Compilers Through Open Source | Alireza Kaviani {Alireza Kaviani Dblpchxeeagyc}; Chris Lavin {Chris Lavin Dblpgjxjade}
+@poster Minitracer: A minimalist requirements tracer for HDL designs | Carlos López-Melendo; Hipólito Guzmán-Miranda {Hipólito Guzmán-Miranda Dblpcjxgead}
+OpenFPGA: a Complete Open Source Framework for FPGA Prototyping | Baudouin Chauviere {Baudouin Chauviere Dblpcfcxhiji}; Aurélien Alacchi {Aurélien Alacchi Dblpcfcxhiai}; Edouard Giacomin {Edouard Giacomin Dblpbjgxdhbe}; Xifan Tang {Xifan Tang Dblpbddxfjbe}; Pierre-Emmanuel Gaillardon {Pierre-Emmanuel Gaillardon Dblpeixjfbd}
+@talk Draft of CERN OHL (Open Hardware Licence) v2: We need your feedback | Tristan Gingold {Tristan Gingold Dblpcaaxhbid}
+@talk GHDL: Present and Future | Tristan Gingold {Tristan Gingold Dblpcaaxhbid}
+@invited UVVM - The fastest growing FPGA verification methodology world-wide! | Espen Tallaksen
+PRGA: An Open-source Framework for Building and Using Custom FPGAs | Ang Li {Ang Li Dblpddxciafybb}; David Wentzlaff {David Wentzlaff Dblpejxecdj}
+An Open-source Framework for Xilinx FPGA Reliability Evaluation | Aitzan Sari {Aitzan Sari Dblpaixbaiad}; Vasileios Vlagkoulis {Vasileios Vlagkoulis Dblpcehxacbj}; Mihalis Psarakis {Mihalis Psarakis Dblpiaxbdic}
+Python Wraps Yosys for Rapid Open-Source EDA Application Development | Benedikt Tutzer {Benedikt Tutzer Dblpchcxiecb}; Christian Krieg {Christian Krieg Dblpbcexcejg}; Clifford Wolf {Clifford Wolf Dblpbcbxbegj}; Axel Jantsch {Axel Jantsch Dblpdixfhee}
+@invited FuseSoC - Cores never been so much fun | Olof Kindgren {Olof Kindgren Dblpdadxjdbc}

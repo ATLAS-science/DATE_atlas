@@ -1,0 +1,12 @@
+edition,year,kind,title,people,session,track,programme
+1,2020,panel,Computation-In-Memory (CIM): from Device to Applications,Henri-Pierre Charles; Shahar Kvatinsky; Alexandre Levisse; Georgios Ch. Sirakoulis,,,cimws2020.txt
+1,2020,session,Scientific Presentations,,,,cimws2020.txt
+1,2020,paper,Impact of On-Chip Interconnect on In-Memory Acceleration of Deep Neural Networks,Gokul Krishnan; Sumit K. Mandal; Chaitali Chakrabarti; Jae-sun Seo; Umit Y. Ogras; Yu Cao,Scientific Presentations,,cimws2020.txt
+1,2020,paper,Conversion-in-Memory Using Floating-Gate Memristive Neural Networks,Loai Danial; Shahar Kvatinsky,Scientific Presentations,,cimws2020.txt
+1,2020,paper,Exact Stochastic Computing Multiplication in Memristive Memory,Mohsen Riahi Alam; M. Hassan Najafi; Nima TaheriNejad,Scientific Presentations,,cimws2020.txt
+1,2020,paper,Efficient 8-bit matrix multiplication on Computational SRAM architecture,Kévin Mambu; Henri-Pierre Charles; Maha Kooli,Scientific Presentations,,cimws2020.txt
+1,2020,paper,Simulation and experimental characterization of memristive crossbar arrays for computation-in-memory,Johannes Mohr; Christopher Bengel; M. Abu; Said Hamdioui; Dirk J. Wouters; Stephan Menzel; Rainer Waser,Scientific Presentations,,cimws2020.txt
+1,2020,paper,Sensing and Processing in Memristive Arrays,Saurabh Khandelwal; Shahar Kvatinsky; Marco Ottavi; Eugenio Martinelli; Abusaleh Jabir,Scientific Presentations,,cimws2020.txt
+1,2020,paper,Exploration of a Scalable Vector-Tile-based In-Memory Computing Architecture,Roman Gauchi; Valentin Egloff; Maha Kooli; Jean-Philippe Noel; Bastien Giraud; Pascal Vivet; Subhasish Mitra; Henri-Pierre Charles,Scientific Presentations,,cimws2020.txt
+1,2020,paper,Reuse-aware architecture and synthesis flow for NVM-based FPGAs,João Paulo Cardoso de Lima; Rafael Fão de Moura; Luigi Carro,Scientific Presentations,,cimws2020.txt
+1,2020,paper,Toward CIM architecture with a new tile-level simulator,Mahdi Zahedi; Stephan Wong; Said Hamdioui,Scientific Presentations,,cimws2020.txt

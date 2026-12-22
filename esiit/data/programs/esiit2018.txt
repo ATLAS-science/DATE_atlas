@@ -1,0 +1,25 @@
+# ESIIT 2018 (1st ESIIT), held with DATE 2018
+# source: https://past.date-conference.com/date18/conference/workshop-w06 (read 2026-12-22)
+# not found yet: the session chairs and the full first names of some authors
+@session Opening keynote and invited talks |
+@keynote Rethinking Firmware Design | Wolfgang Ecker {Wolfgang Ecker Dblpexwolfgangecker}
+@invited Connected Sensors as Sense Organs of the IIoT | Alexander Buhmann {Alexander Buhmann Dblpcexebfh}
+@invited Ultra Low Power Solutions for IoT Devices | Lauri Koskinen {Lauri Koskinen Dblpcbxfgge}
+@invited Bridging the Gap between Hardware Description Languages and IP-XACT | Esko Pekkarinen {Esko Pekkarinen Dblpbfgxceja}; Timo D. Hämäläinen {Timo D. Hämäläinen Dblphxtimohamalainen}
+@session Session I: Applications |
+Towards Context-Dependent Robot Platform for Industrial Automation | Harumi Watanabe {Harumi Watanabe Dblphaxfech}; Takeshi Ohkawa {Takeshi Ohkawa Dblpeixefae}; Mikiko Sato {Mikiko Sato Dblpgcxdei}; Nobuhiko Ogura {Nobuhiko Ogura Dblpbcgxdiaj}; Makoto Imamura {Makoto Imamura Dblpeixefcd}
+Virtual Prototype Based Analysis Framework in Model-Driven Development: A Use Case Study | Frederik Haxel {Frederik Haxel Dblpbijxjgdh}; Leon Hielscher {Leon Hielscher Dblpcfdxgbbc}; Sebastian Reiter {Sebastian Reiter Dblpgexbaejjyd}; Alexander Viehl {Alexander Viehl Dblphgxecia}; Oliver Bringmann {Oliver Bringmann Dblpagxgied}; Wolfgang Rosenstiel {Wolfgang Rosenstiel Dblprxwrosenstiel}
+Distributed Visual SLAM Processing in Robot-Cloud Cooperative System | Takeshi Ohkawa {Takeshi Ohkawa Dblpeixefae}; A. Soya; Yutaro Sugata; Takuya Matsumoto {Takuya Matsumoto Dblpfjxdjfc}; Kanemitsu Ootsu {Kanemitsu Ootsu Dblpjixbgjd}; Takashi Yokota {Takashi Yokota Dblpjdxcchc}
+Gesture Recognition for Embedded Interactions in Industrial Automation Applications | Johann-Peter Wolff {Johann-Peter Wolff Dblpbecxhjdj}; Christian Haubelt {Christian Haubelt Dblpdhxgifj}
+@session Session II: Model-Driven Design and HW & SW Generation |
+The Third Major Revolution in Embedded Development | P. Lieber; R. Bretz
+A Structured Approach for Generating Embedded Software | D. Keerthikumara; Wolfgang Ecker {Wolfgang Ecker Dblpexwolfgangecker}; Lorenzo Servadei {Lorenzo Servadei Dblpbjhxheje}; Michael Werner {Michael Werner Dblphaxeajd}
+A Model for the Generation of Firmware and HW/SW Interfaces | Martin Dittrich {Martin Dittrich Dblpcbexifdj}; Rafael Stahl {Rafael Stahl Dblpccjxihii}; Daniel Mueller-Gritschneder {Daniel Mueller-Gritschneder Dblpjgxibii}; Ulf Schlichtmann {Ulf Schlichtmann Dblpahxgieb}
+Automatic Generation of Sensor Hardware by a Declarative Distributed Stream Processing System | S. Coe; Andrey Mokhov {Andrey Mokhov Dblpfixdbff}; Paul Watson {Paul Watson Dblpccxdgdeyb}
+@session Session III: Optimization & Analysis |
+Model-Driven Analysis and Design of IoT Systems | Eugenio Villar {Eugenio Villar Dblphixfgic}
+Modeling and Generating Timing-Predictable Firmware for IoT Nodes Using Standard C++ | J.-J. Benz; Oliver Bringmann {Oliver Bringmann Dblpagxgied}
+Design-Time Optimization Techniques for Low-Power Embedded Memory Subsystems | Manuel Strobel {Manuel Strobel Dblpbegxghef}; Martin Radetzki {Martin Radetzki Dblpjexfbh}
+ESL Black Box Power Estimation: Automatic Calibration for IEEE UPF 3.0 Power Models | Gereon Onnebrink {Gereon Führ Dblpbhdxijhi}; Florian Walbroel {Florian Walbroel Dblpbhixcdib}; Rainer Leupers {Rainer Leupers Dblpbexgdag}; Stefan Schürmans {Stefan Schürmans Dblpbcgxdejj}; X. Chen
+Evaluation of Power State Cross Coverage in Firmware-Based Power Management | Vladimir Herdt {Vladimir Herdt Dblpbdaxbdhf}; Hoang Minh Le {Hoang Minh Le Dblpbaxbgdeyb}; Daniel Große {Daniel Große Dblpgixhfi}; Rolf Drechsler {Rolf Drechsler Dblpdxrolfdrechsler}
+HW/SW Co-Equivalence Checking for Firmware Optimization | Michael Schwarz {Michael Schwarz Dblpaixbbbhyba}; Dominik Stoffel {Dominik Stoffel Dblpjfxcdid}; Wolfgang Kunz {Wolfgang Kunz Dblpgjxehde}

@@ -1,0 +1,13 @@
+edition,year,kind,title,people,session,track,programme
+1,2021,keynote,In-Sensor ML - Heterogeneous Computing in a mW,Luca Benini,,,sloha2021.txt
+1,2021,keynote,Specialization in Hardware Architectures for Deep Learning,Michaela Blott,,,sloha2021.txt
+1,2021,paper,Enabling Energy Efficient Machine Learning on a Ultra-Low-Power Vision Sensor for IoT,Francesco Paissan; Massimo Gottardi; Elisabetta Farella,,,sloha2021.txt
+1,2021,paper,Bit Error Tolerance Metrics for Binarized Neural Networks,Sebastian Buschjäger; Jian-Jia Chen; Kuan-Hsun Chen; Mario Günzel; Katharina Morik; Rodion Novkin; Lukas Pfahler; Mikail Yayla,,,sloha2021.txt
+1,2021,paper,Benchmarking Quantized Neural Networks on FPGAs with FINN,Quentin Ducasse; Pascal Cotret; Loïc Lagadec; Robert Stewart,,,sloha2021.txt
+1,2021,paper,Why is FPGA-GPU Heterogeneity the Best Option for Embedded Deep Neural Networks?,Walther Carballo-Hernández; Maxime Pelcat; François Berry,,,sloha2021.txt
+1,2021,paper,Fast Exploration of Weight Sharing Opportunities for CNN Compression,Etienne Dupuis; David Novo; Ian O'Connor; Alberto Bosio,,,sloha2021.txt
+1,2021,paper,Pick the Right Edge Device: Towards Power and Performance Estimation of CUDA-based CNNs on GPGPUs,Christopher A. Metz; Mehran Goli; Rolf Drechsler,,,sloha2021.txt
+1,2021,paper,QoS-Aware Power Minimization of Distributed Many-Core Servers using Transfer Q-Learning,Dainius Jenkus; Fei Xia; Rishad Shafik; Alex Yakovlev,,,sloha2021.txt
+1,2021,paper,Modular Approach to Data Preprocessing in ALOHA and Application to a Smart Industry Use Case,Cristina Chesta; Luca Rinelli,,,sloha2021.txt
+1,2021,paper,Transparent FPGA Acceleration with TensorFlow,Simon Pfenning; Philipp Holzinger; Marc Reichenbach,,,sloha2021.txt
+1,2021,paper,Hardware-efficient Residual Networks for FPGAs,Olivia Weng; Alireza Khodamoradi; Ryan Kastner,,,sloha2021.txt

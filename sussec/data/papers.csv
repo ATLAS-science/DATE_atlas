@@ -1,0 +1,16 @@
+edition,year,kind,title,people,session,track,programme
+1,2022,session,Keynote 1,Subhadeep Banik,,,sussec2022.txt
+1,2022,keynote,Nanoelectronics: An Enabler for Sustainable Security,Ilia Polian,Keynote 1,,sussec2022.txt
+1,2022,session,Session 1: Lightweight Physical Primitives for Security,Apostolos P. Fournaris,,,sussec2022.txt
+1,2022,paper,On the Sustainability of Lightweight Cryptography Based on Flash PUF,Nikolaos Athanasios Anagnostopoulos,Session 1: Lightweight Physical Primitives for Security,,sussec2022.txt
+1,2022,paper,A One-Time PUF Protocol for Improving Sustainability and Security for Hardware-Rooted Lightweight Security Systems,Owen Millwood,Session 1: Lightweight Physical Primitives for Security,,sussec2022.txt
+1,2022,paper,Physically Related Functions: A New Hardware Security Primitive for Lightweight Cryptographic Protocols,Harishma Boyapally,Session 1: Lightweight Physical Primitives for Security,,sussec2022.txt
+1,2022,session,Keynote 2,Francesco Regazzoni,,,sussec2022.txt
+1,2022,keynote,"Sustainable Security: What Do We Sustain, and for Whom?",Jan Tobias Mühlberg,Keynote 2,,sussec2022.txt
+1,2022,session,Keynote 3,Elif Bilge Kavun,,,sussec2022.txt
+1,2022,keynote,Programmability and Sustainability in the Future Internet,Paola Grosso,Keynote 3,,sussec2022.txt
+1,2022,session,Session 2: Lightweight Security & Safety for Emerging Technologies,Ilia Polian,,,sussec2022.txt
+1,2022,paper,Functional Safety of Deep Neural Network Accelerator,Kanad Basu,Session 2: Lightweight Security & Safety for Emerging Technologies,,sussec2022.txt
+1,2022,paper,Sustainable Lattice Based Cryptography Using OpenCL Number-Theoretic Transform,Apostolos P. Fournaris,Session 2: Lightweight Security & Safety for Emerging Technologies,,sussec2022.txt
+1,2022,paper,"Remote Attestation of IoT Devices: Past, Present and Future",Md Masoom Rabbani,Session 2: Lightweight Security & Safety for Emerging Technologies,,sussec2022.txt
+1,2022,panel,"Is Security An Enabler, An Enemy or Simply A Nightmare for Sustainability?",Francesco Regazzoni (moderator); Elif Bilge Kavun (moderator); David Bol; Yuri Demchenko; Marc Stöttinger; Ruggero Susella,Session 2: Lightweight Security & Safety for Emerging Technologies,,sussec2022.txt

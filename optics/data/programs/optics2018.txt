@@ -1,0 +1,25 @@
+# OPTICS 2018 (4th OPTICS), held with DATE 2018
+# source: https://past.date-conference.com/date18/conference/workshop-w01 (read 2026-12-22)
+# GAP: the programme names talks only, no papers or posters.
+@session Technological Advances | Sébastien Le Beux {Sébastien Le Beux Dblpeexbcdi}
+@keynote Silicon photonics technology for advanced computing applications | Bert Jan Offrein {Bert Jan Offrein Dblpacxccdj}
+@talk Silicon photonics: towards heterogeneous and multi-layer integration for very high density circuits | Stéphane Bernabé {Stéphane Bernabé Dblpcbgxdchj}
+@talk Monolithic III-V quantum-dot lasers for silicon photonics | Siming Chen {Siming Chen Dblpbfgxjgaa}
+@talk Towards low power electro-optics modulators | Laurent Vivien {Laurent Vivien Dblpbjgxebai}
+@session Silicon Photonics in High Performance Computing | Sébastien Le Beux {Sébastien Le Beux Dblpeexbcdi}; Mahdi Nikdast {Mahdi Nikdast Dblpahxidbe}
+@talk The IIT Delhi photonics stack | Smruti R. Sarangi {Smruti R. Sarangi Dblpsxsmrutirsarangi}
+@talk Electro-photonic NoC designs for kilocore systems | José L. Abellán {José L. Abellán Dblpafxfebg}
+@talk RSON: an inter/intra-chip silicon photonic network for rack-scale computing systems | Peng Yang {Peng Yang Dblpfhxfeedyd}
+@session Silicon Photonics Design Automation | Jiang Xu {Jiang Xu Dblpcaxedjgyb}
+@keynote Enabling photonic IC design | Pieter Dumon {Pieter Dumon Dblpgjxfccb}
+@talk EDA for ONoCs: Achievements, challenges, and opportunities | Ulf Schlichtmann {Ulf Schlichtmann Dblpahxgieb}
+@talk Interfacing 3D-stacked electronic and optical NoCs with mixed CMOS-ECL bridges: a realistic preliminary assessment | Davide Bertozzi {Davide Bertozzi Dblpeixfdja}
+@talk Offline optimization of wavelength allocation and laser to deal with Energy-Performance tradeoffs in nanophotonic interconnects | Cédric Killian {Cédric Killian Dblpajxjadc}
+@session Design requirements, Challenges, and Applications | Jiang Xu {Jiang Xu Dblpcaxedjgyb}
+@talk Thermally-tuned photonic links towards full electro-optical computing | Yvain Thonnart {Yvain Thonnart Dblpafxbbhh}
+@talk Crosstalk in petabyte/s interconnection | Alan Rolf Mickelson {Alan Rolf Mickelson Dblpadxhefa}
+@talk Photonics in computing: use "more than a link" for getting "more than Moore" | Nikos Pleros {Nikos Pleros Dblpcgxhiib}
+@talk A light speed integrated optical parallel multiplier exploiting approximate binary logarithms with deterministic errors | Jun Shiomi {Jun Shiomi Dblpbgaxbfif}
+@talk Optimal pairing and non-uniform channel alignment of microring-based transceivers for comb laser-driven DWDM silicon photonics | Yuyang Wang
+@session Panel Discussion |
+@panel Panel Discussion | Laurent Vivien {Laurent Vivien Dblpbjgxebai} [moderator]; Bert Jan Offrein {Bert Jan Offrein Dblpacxccdj}; Davide Bertozzi {Davide Bertozzi Dblpeixfdja}; Nikos Pleros {Nikos Pleros Dblpcgxhiib}; Pieter Dumon {Pieter Dumon Dblpgjxfccb}; Stéphane Bernabé {Stéphane Bernabé Dblpcbgxdchj}; Yvain Thonnart {Yvain Thonnart Dblpafxbbhh}

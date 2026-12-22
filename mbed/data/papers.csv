@@ -1,0 +1,19 @@
+edition,year,kind,title,people,session,track,programme
+1,2010,invited,"MARTE, Version 1",Bran Selic,,,mbed2010.txt
+1,2010,invited,Industrial motivation on the use of MARTE and retour on industrial experiences,Laurent Rioux,,,mbed2010.txt
+1,2010,paper,Extension to MARTE Profile for Modeling Dynamic Power Management of Embedded Systems,Tero Arpinen; Erno Salminen; Timo D. Hämäläinen; Marko Hännikäinen,,,mbed2010.txt
+1,2010,paper,Using MARTE for Designing Power Supply Section of WSNs,Marcello Mura; Mauro Prevostini,,,mbed2010.txt
+1,2010,paper,Modeling of Configurations for Embedded System Implementation in MARTE,Imran Rafiq Quadri; Abdoulaye Gamatié; Pierre Boulet; Jean-Luc Dekeyser,,,mbed2010.txt
+1,2010,invited,Railway Industrial Requirements for Model-Based Safety Engineering,Fabien Belmonte,,,mbed2010.txt
+1,2010,paper,Integrating a SysML-based system modeling process with Safety Engineering,Sven Scholz; Kleanthis Thramboulidis,,,mbed2010.txt
+1,2010,paper,Using MARTE in Code-centric Real-time Projects Providing Evolution Support,Peter Ulbrich; Christoph Elsner; Martin Hoffmann; Reiner Schmid; Wolfgang Schröder-Preikschat,,,mbed2010.txt
+1,2010,invited,MARTE in Action,Sébastien Gérard,,,mbed2010.txt
+1,2010,paper,Model-based approach for performance assessment of a video transmission application for automotive,Sébastien Le Nours; Olivier Pasquier,,,mbed2010.txt
+1,2010,paper,Model-based virtual prototyping for early automotive software systems evaluation,Jochen Zimmermann; Michael Pressler; Alexander Viehl; Oliver Bringmann; Wolfgang Rosenstiel,,,mbed2010.txt
+1,2010,paper,Novel Model Driven Design and validation techniques for Adaptive Cruise Control,Wah Man Cheung; Gareth Howells; Klaus D. McDonald-Maier; Andrew B. T. Hopkins; Tughrul Arslan; John Derrick,,,mbed2010.txt
+1,2010,paper,"A UML Profile for SysML based comodeling, -simulation and -synthesis Of embedded Systems",Fabian Mischkalla; Da He; Wolfgang Müller,,,mbed2010.txt
+1,2010,paper,Managing Hardware Verification Complexity with Aspect-Oriented Model-Driven Engineering,Éamonn Linehan; Siobhán Clarke,,,mbed2010.txt
+1,2010,paper,From idea to modeling workbench and executable code: Rapid Prototyping of innovative modeling concepts for embedded systems with Eclipse and Open Source,Andreas Graf; Miriam Brückner,,,mbed2010.txt
+1,2010,paper,Are you aware of the design decisions? On how modeling should support design,Hristina Moneva; Roelof Hamberg; Teade Punter,,,mbed2010.txt
+1,2010,paper,Increasing Reliability of Embedded Systems in a SysML Centered MBSE Process: Application to LEA Project,Robin Cressent; Pierre David; Vincent Idasiak; Frédéric Kratz,,,mbed2010.txt
+1,2010,paper,Automatic Layout and Structure-Based Editing of UML Diagrams,Hauke Fuhrmann; Miro Spönemann; Michael Matzen; Reinhard von Hanxleden,,,mbed2010.txt

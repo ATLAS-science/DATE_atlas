@@ -1,0 +1,21 @@
+edition,year,kind,title,people,session,track,programme
+1,2015,session,Session 1,Andy M. Tyrrell,,,uncert2015.txt
+1,2015,keynote,PAnDA: Programmable Analogue and Digital Array,James Alfred Walker,Session 1,,uncert2015.txt
+1,2015,paper,Thermal-aware Adaptive Energy Minimization of OpenMP Parallel Applications,Rishad Shafik; Anup Das; Sheng Yang; Geoff V. Merrett; Bashir M. Al-Hashimi,Session 1,,uncert2015.txt
+1,2015,paper,Characterization of Random Telegraph Noise and its impact on reliability of SRAM sense amplifiers,Javier Martin-Martinez; Javier Diaz Fortuny; Montserrat Nafría; Xavier Aymerich; Elisenda Roca Moreno; Francisco Fernandez; Antonio Rubio,Session 1,,uncert2015.txt
+1,2015,paper,Reliable Computation with Unreliable Computers,Kier Dugan; Andrew D. Brown; Jeff S. Reeve; Rob Mills; Steve Furber,Session 1,,uncert2015.txt
+1,2015,paper,A Multi Cycle Capture Test Generation Method for Low Capture Power Dissipation,Hiroshi Yamazaki; Jun Nishimaki; Toshinori Hosokawa; Masayoshi Yoshimura,Session 1,,uncert2015.txt
+1,2015,paper,Probabilistic Analysis of Power and Temperature Under Process Variation for Electronic System Design,Ivan Ukhov; Petru Eles; Zebo Peng,Session 1,,uncert2015.txt
+1,2015,paper,Measuring the Impact of Variability on the PAnDA Architecture,Simon J. Bale; James Alfred Walker; Martin A. Trefzer; Andy M. Tyrrell,Session 1,,uncert2015.txt
+1,2015,session,Session 2,James Alfred Walker,,,uncert2015.txt
+1,2015,keynote,Predictive Technology for Advanced Node Design Exploration,Robert C. Aitken,Session 2,,uncert2015.txt
+1,2015,paper,Abstracting TCAD models above the circuit level,Domenik Helms; Reef Eilers; Malte Metzdorf; Wolfgang Nebel,Session 2,,uncert2015.txt
+1,2015,paper,"On the Hardware Trojans Detection, using Mixed-Signal ICs",Georgina Kalogeridou; Nicolas Sklavos; Andrew W. Moore; Odysseas G. Koufopavlou,Session 2,,uncert2015.txt
+1,2015,session,Session 3,Simon J. Bale,,,uncert2015.txt
+1,2015,keynote,Factoring variability in the TCAD based Design-Technology Co-Optimisation,Asen Asenov,Session 3,,uncert2015.txt
+1,2015,paper,Statistical Lifetime Analysis in Memristive Crossbar,Peyman Pouyan; Esteve Amat; Antonio Rubio,Session 3,,uncert2015.txt
+1,2015,paper,Fast Parametric Fault Modeling of Nanoscale Integrated Circuits,Hassan Ghasemzadeh Mohammadi; Pierre-Emmanuel Gaillardon; Giovanni De Micheli,Session 3,,uncert2015.txt
+1,2015,paper,Reliability Analysis of Comparators,Illani Mohd Nawi; Basel Halak; Mark Zwolinski,Session 3,,uncert2015.txt
+1,2015,paper,High-Sigma Performance Analysis using Multi-Objective Evolutionary Algorithms,James Alfred Walker; Simon J. Bale; Martin A. Trefzer; Andy M. Tyrrell,Session 3,,uncert2015.txt
+1,2015,session,Closing keynote,Martin A. Trefzer,,,uncert2015.txt
+1,2015,keynote,Configurable Analogue Design: Conquering Variability in an Uncertain World,Peter Wilson,Closing keynote,,uncert2015.txt

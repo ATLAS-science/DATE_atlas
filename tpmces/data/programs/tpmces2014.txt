@@ -1,0 +1,34 @@
+# 3PMCES 2014, held with DATE 2014
+# source: https://past.date-conference.com/date14/conference/workshop-w8 (read 2026-12-22)
+# not found yet: the session chairs
+@session Keynote Presentation |
+@keynote Trustworthy Contract Computing through Seamless System Build and Operation | Tapani Ahonen {Tapani Ahonen Dblpgcxfcac}
+@session Session 1 |
+@talk Predictable Portability of Parallel Code Based on Increased Semantic Information Sharing and Fork-Join Programming | Konstantin Popov {Konstantin Popov Dblpbbxdgga}
+@session Managing Execution in Dynamic Environment |
+Efficient Leader Election for Synchronous Shared-Memory Systems | Vicent Sanz Marco {Vicent Sanz Marco Dblpcabxdbef}; Raimund Kirner {Raimund Kirner Dblpeixffjc}; Michael Zolda {Michael Zolda Dblpiaxbhfg}
+A Proposal on Parallel Software Development for Network-on-Chip based Many-Core system | Guoqing Zhang {Guoqing Zhang Dblpchxfidc}; Tapani Ahonen {Tapani Ahonen Dblpgcxfcac}
+A Power-Aware Framework for Executing Streaming Programs on Networks-on-Chip | Nilesh Karavadara {Nilesh Karavadara Dblpcbcxcbjf}; Simon Folie; Michael Zolda {Michael Zolda Dblpiaxbhfg}; Vu Thien Nga Nguyen {Vu Thien Nga Nguyen Dblpafxjafh}; Raimund Kirner {Raimund Kirner Dblpeixffjc}
+@session Invited Talk |
+@invited Performance Prediction and Software Development on Many-core Processor Platform | Benoît Dupont de Dinechin {Benoît Dupont de Dinechin Dblpehxggbb}
+@session Reliability and Safety of Multi-Core Platforms |
+Hardware/Software-based Runtime Control of Multicore Processors-on-Chip for Reliability Management under Aging Constraints | Walter Stechele {Walter Stechele Dblpdhxddhe}; Erol Koser {Erol Koser Dblpbhaxafgc}
+@talk MPSoC performance degradation (due to aging) predictability at high abstraction level and Applications | Olivier Héron {Olivier Héron Dblpjhxij}
+@session European Projects Cluster |
+European Project Cluster on Mixed-Criticality Systems | Salvador Trujillo {Salvador Trujillo Dblpajxebea}; Roman Obermaisser {Roman Obermaisser Dblpgexbbac}; Kim Grüttner {Kim Grüttner Dblphgxbdcj}; Francisco J. Cazorla {Francisco J. Cazorla Dblpfcxbgcj}; Jon Pérez {Jon Pérez Dblpbixibcc}
+@session System Design Technologies |
+Timing Analysis of a Heterogeneous Architecture with Massively Parallel Processor Arrays | Deepak Gangadharan {Deepak Gangadharan Dblpjixhefc}; Alexandru Tanase {Alexandru Tanase Dblpbdcxicba}; Frank Hannig {Frank Hannig Dblpjexbbed}; Jürgen Teich {Jürgen Teich Dblptxjurgenteich}
+An Accurate Power Estimation Method for MPSoC Based on SystemC Virtual Prototyping | Khouloud Zine Elabidine {Khouloud Zine Elabidine Dblpbicxbffd}
+Parallelization of Object Detection Algorithm through Hardware Threads for MPSoCs | David Watson {David Watson Dblpdhxebgf}; Ali Ahmadinia {Ali Ahmadinia Dblphaxfai}; Gordon Morison {Gordon Morison Dblpbcaxbhba}; Tom Buggy {Tom Buggy Dblpbhxdjhj}
+@session Panel Session |
+@panel What is still needed to have a reliable embedded system development ecosystem in place? | Achim Rettberg {Achim Rettberg Dblpfgxgcjd} [moderator]; Sven Karlsson {Sven Karlsson Dblpbdxgfa}; Tapani Ahonen {Tapani Ahonen Dblpgcxfcac}; Kim Grüttner {Kim Grüttner Dblphgxbdcj}; Benoît Dupont de Dinechin {Benoît Dupont de Dinechin Dblpehxggbb}; Walter Stechele {Walter Stechele Dblpdhxddhe}
+@session Poster Presentations |
+@poster Adaptive Resource Control in Multi-core Systems | Alexei Iliasov {Alexei Iliasov Dblpbbxefhj}; Ashur Rafiev {Ashur Rafiev Dblpfcxdfa}; Alexander B. Romanovsky {Alexander B. Romanovsky Dblprxalexanderbromanovsky}; Andrey Mokhov {Andrey Mokhov Dblpfixdbff}; Alex Yakovlev {Alex Yakovlev Dblpidxeidh}; Fei Xia {Fei Xia Dblphjxbaibyb}
+@poster Criticality-Aware Functionality Allocation for Distributed Multicore Real-Time Systems | Junhe Gan {Junhe Gan Dblphcxjcfg}; Paul Pop {Paul Pop Dblpdcxcbaf}; Jan Madsen {Jan Madsen Dblpmxjanmadsen}
+@poster Estimating Video Decoding Energies And Processing Times Utilizing Virtual Hardware | Sebastian Berschneider {Sebastian Berschneider Dblpbbixjiig}; Christian Herglotz {Christian Herglotz Dblpbcaxhagg}; Marc Reichenbach {Marc Reichenbach Dblpejxhcbh}; Dietmar Fey {Dietmar Fey Dblpajxehch}; André Kaup {André Kaup Dblpaaxgdcj}
+@poster Increased Reliability of Many-Core Platforms through Thermal Feedback Control | Matthias Becker {Matthias Becker Dblpgjxddgjye}; Kristian Sandström {Kristian Sandström Dblpfexgbgc}; Moris Behnam {Moris Behnam Dblpjbxefj}; Thomas Nolte {Thomas Nolte Dblpddxebjd}
+@poster Performance Analysis of a Computer Vision Application with the STHORM OpenCL SDK | Vítor Schwambach {Vítor Schwambach Dblpajxfcda}; Sébastien Cleyet-Merle {Sébastien Cleyet-Merle Dblpbeixgdcj}; Alain Issard {Alain Issard Dblpbeixgdbf}; Stéphane Mancini {Stéphane Mancini Dblpbfxdbfh}
+@poster PSE - Performance Simulation Environment | Jussi Hanhirova {Jussi Hanhirova Dblpbhgxhfdd}; Vesa Hirvisalo {Vesa Hirvisalo Dblpjgxehbj}
+@poster Scaling Performance of FFT Computation on an Industrial Integrated GPU Co-processor: Experiments with Algorithm Adaptation | Mohamed Amine Bergach {Mohamed Amine Bergach Dblpbgdxbjba}; Serge Tissot {Serge Tissot Dblpbgdxbiah}; Michel Syska {Michel Syska Dblpagxdjfj}; Robert de Simone {Robert de Simone Dblpggxgijj}
+@poster Smart Scheduling of Streaming Applications via Timed Automata | Waheed Ahmad {Waheed Ahmad Dblpbdexbcfj}; Robert de Groote {Robert de Groote Dblpedxbibg}; Philip K. F. Hölzenspies {Philip K. F. Hölzenspies Dblpecxbjga}; Mariëlle Stoelinga {Mariëlle Stoelinga Dblpcaxdjab}; Jaco van de Pol {Jaco van de Pol Dblppxjvdpol}
+@poster System Level Design Framework for Many-core Architectures | Pablo Peñil {Pablo Peñil Dblpdfxigid}; Luis Diaz {Luis Diaz Dblpffxjcfg}; Pablo Sánchez {Pablo Sánchez Dblpdfxcgfi}

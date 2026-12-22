@@ -1,0 +1,48 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Most people here are dblp people (tools/import_workshops.py writes their dblp ids),
+# so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:alain-issard-dblpbeixgdbf, dblp: "148/6315"}
+  - {id: name:anas-hatim-dblpbddxhgba, dblp: "133/7610"}
+  - {id: name:andreas-baenisch-dblpbfjxbjhi, dblp: "159/1978"}
+  - {id: name:anna-yupatova-dblpbfbxagbc, dblp: "151/0612"}
+  - {id: name:christian-hartmann-dblpecxfaecyd, dblp: "42/5042-3"}
+  - {id: name:christopher-soell-dblpbfdxagfd, dblp: "153/0653"}
+  - {id: name:daniel-lohmann-dblpfhxigd, dblp: "57/863"}
+  - {id: name:diana-goehringer-dblpbdxciee, dblp: "13/2844"}
+  - {id: name:dietmar-fey-dblpajxehch, dblp: "09/4727"}
+  - {id: name:elnar-hajiyev-dblpdixcdbj, dblp: "38/2319"}
+  - {id: name:flavius-gruian-dblpgdxgfhh, dblp: "63/6577"}
+  - {id: name:francois-berry-dblphgxbdfd, dblp: "76/1353"}
+  - {id: name:frank-hannig-dblpjexbbed, dblp: "94/1143"}
+  - {id: name:hao-wu-dblphcxecfaybc, dblp: "72/4250-12"}
+  - {id: name:jurgen-seiler-dblpefxeg, dblp: "45/46"}
+  - {id: name:jurgen-teich-dblptxjurgenteich, dblp: "t/JurgenTeich"}
+  - {id: name:konrad-haublein-dblpbfjxbhbg, dblp: "159/1716"}
+  - {id: name:krzysztof-kuchcinski-dblphixbcid, dblp: "78/1283"}
+  - {id: name:lan-shi-dblpbbixegej, dblp: "118/4649"}
+  - {id: name:marc-reichenbach-dblpejxhcbh, dblp: "49/7217"}
+  - {id: name:mehmet-ali-arslan-dblpcbxbaggj, dblp: "21/10669"}
+  - {id: name:minas-dasygenis-dblpcdxfjgd, dblp: "23/5963"}
+  - {id: name:mohamed-najoui-dblpbjjxgiia, dblp: "199/6880"}
+  - {id: name:mounir-bahtat-dblpbiaxgfii, dblp: "180/6588"}
+  - {id: name:oliver-reiche-dblpbeexeehb, dblp: "144/4471"}
+  - {id: name:piotr-dudek-dblpicxddfj, dblp: "82/3359"}
+  - {id: name:reinhard-german-dblpagxdfab, dblp: "06/3501"}
+  - {id: name:richard-membarth-dblpeexhbic, dblp: "44/7182"}
+  - {id: name:robert-weigel-dblpjdxbibg, dblp: "93/1816"}
+  - {id: name:said-belkouch-dblpfbxbabbj, dblp: "51/10119"}
+  - {id: name:sebastien-cleyet-merle-dblpbeixgdcj, dblp: "148/6329"}
+  - {id: name:stephane-mancini-dblpbfxdbfh, dblp: "15/3157"}
+  - {id: name:thomas-ussmueller-dblpadxhcic, dblp: "03/7282"}
+  - {id: name:vitor-schwambach-dblpajxfcda, dblp: "09/5230"}
+  - {id: name:wilfried-uhring-dblpfgxigb, dblp: "56/861"}
+  - {id: name:wolfgang-schroder-preikschat-dblpcgxgeii, dblp: "26/6488"}

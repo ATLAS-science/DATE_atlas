@@ -1,0 +1,28 @@
+# OPTICS 2016 (2nd OPTICS), held with DATE 2016
+# source: https://past.date-conference.com/date16/conference/workshop-w06 (read 2026-12-22)
+@session Morning Session I | Sébastien Le Beux {Sébastien Le Beux Dblpeexbcdi}
+@talk Towards Next Generation of Silicon Photonics Technology | Sébastien Cremer {Sébastien Cremer Dblpcibxadje}
+@talk Laser Integration Challenges for On-Chip Optical Interconnects | Yoan Léger {Yoan Léger Dblpbgjxjead}
+@talk Electro-Optical Integration of III-V-on-Silicon for Efficient On-Chip Laser Sources | Marc Seifried {Marc Seifried Dblpcibxajhf}
+@talk Integrated Nanophotonics for fJ/bit On-Chip Optical Communications | Akihiko Shinya {Akihiko Shinya Dblpbbhxfgjj}
+Selective Coupling Functionalities for On-Chip Mode-Division Multiplexing | Alberto Parini {Alberto Parini Dblpdaixjdaj}; Yann Boucher; Christophe Peucheret {Christophe Peucheret Dblpafxegfh}
+PhoNoCMap: an Application Mapping Tool for Photonic Networks-on-Chip | Edoardo Fusella {Edoardo Fusella Dblpbdgxdihg}; Alessandro Cilardo {Alessandro Cilardo Dblpbixcjfb}
+OptiShare: a Dynamic Channel Sharing Scheme for Power Efficient On-Chip Optical Architectures | Eldhose Peter {Eldhose Peter Dblpbgdxehid}; Smruti R. Sarangi {Smruti R. Sarangi Dblpsxsmrutirsarangi}
+Synthesis of Optical Circuits with Contradictory Optimization Objectives | Arighna Deb {Arighna Deb Dblpbdaxebdc}; Robert Wille {Robert Wille Dblpjixbhee}; Oliver Keszöcze {Oliver Keszöcze Dblpfixbaafc}; Stefan Hillmich {Stefan Hillmich Dblpbhjxcjdi}; Rolf Drechsler {Rolf Drechsler Dblpdxrolfdrechsler}
+@session Morning Session II | Mahdi Nikdast {Mahdi Nikdast Dblpahxidbe}
+@talk Optical Interconnections and Power Consumption in Cloud Computing | Alan Rolf Mickelson {Alan Rolf Mickelson Dblpadxhefa}
+@talk Communication Requirements Inside a Chip | José Flich {José Flich Dblpihxbbfi}
+@talk Modeling and Analysis of Off-Chip Optical and Electrical Interconnects and Interfaces | Jiang Xu {Jiang Xu Dblpcaxedjgyb}
+@session Afternoon Session I | Jiang Xu {Jiang Xu Dblpcaxedjgyb}
+@talk Impact of High-Speed Modulation on the Scalability of Silicon Photonic | Sébastien Rumley {Sébastien Rumley Dblphbxbijb}
+@talk Towards Energy-Proportional Optical Interconnects | Nikos Hardavellas {Nikos Hardavellas Dblphxnikolaoshardavellas}
+@talk Design Space Exploration of Optical Interfaces for Silicon Photonic Interconnects | Olivier Sentieys {Olivier Sentieys Dblpcixeabe}
+@talk Thermal Management of Manycore Systems with Photonic NoCs | Ayse K. Coskun {Ayse K. Coskun Dblphjxdjef}
+@session Afternoon Session II | Gabriela Nicolescu {Gabriela Nicolescu Dblpdjxbfig}
+@talk Network-on-Chip Using Silicon Photonics Waveguide Arrays | Isabella Cerutti {Isabella Cerutti Dblpbcxfjga}
+@talk Enabling Silicon Photonics Technology with EDA | Ruping Cao {Ruping Cao Dblpbfgxggff}
+@talk Fabrication Non-Uniformity in Silicon Photonic Interconnects | Mahdi Nikdast {Mahdi Nikdast Dblpahxidbe}
+@talk Layout Design of Wavelength-Routed Optical NoCs: the Global Picture | Davide Bertozzi {Davide Bertozzi Dblpeixfdja}
+@talk Thermal Aware Design Method for On-Chip Optical Interconnect | Ian O'Connor {Ian O'Connor Dblpaexbcji}
+@session Panel Discussion |
+@panel Panel Discussion | Ian O'Connor {Ian O'Connor Dblpaexbcji} [moderator]; Alan Rolf Mickelson {Alan Rolf Mickelson Dblpadxhefa}; Gabriela Nicolescu {Gabriela Nicolescu Dblpdjxbfig}; Sébastien Rumley {Sébastien Rumley Dblphbxbijb}; Sébastien Cremer {Sébastien Cremer Dblpcibxadje}; Yoan Léger {Yoan Léger Dblpbgjxjead}

@@ -1,0 +1,23 @@
+# OSDA 2023 (3rd OSDA), held with DATE 2023
+# source: https://date23.date-conference.com/workshop/w04 (read 2026-12-22)
+# not found yet: the titles of the invited talks (the name of the project each one is about is shown), session chairs
+@session Front-end and Applications |
+@invited vhd2vl | Larry Doolittle {Larry Doolittle Dblpdehxihgi}
+@invited SODA Synthesizer | Antonino Tumeo {Antonino Tumeo Dblpfdxdgfe}
+@invited OpenRAM | Matthew Guthaus {Matthew Guthaus Dblphaxbiac}
+@invited TaskFlow | Tsung-Wei Huang {Tsung-Wei Huang Dblpbdxhjdd}
+@invited Caravel | Tim Edwards {Tim Edwards Dblpjexfedd}
+@invited BSV and BH | Rishiyur S. Nikhil {Rishiyur S. Nikhil Dblpjbxdeg}
+@invited Spade | Frans Skarman {Frans Skarman Dblpchgxdiih}
+@session Poster Session |
+@poster Hog 2023.1: a collaborative management tool to handle Git-based HDL repository | Davide Cieri {Davide Cieri Dblpcidxdchc}; Nicolò Vladi Biesuz {Nicolò Vladi Biesuz Dblpbhhxibjd}; Rimsky Alejandro Rojas Caballero {Rimsky Alejandro Rojas Caballero Dblpdeexcjhg}; Francesco Gonnella {Francesco Gonnella Dblpdeexdiab}; Nico Giangiacomi {Nico Giangiacomi Dblpdeexdfdb}; Guillermo Loustau De Linares {Guillermo Loustau De Linares Dblpdeexdieh}; Andrew Peck {Andrew Peck Dblpibxedgf}
+@poster Programming Language Assisted Waveform Analysis: A Case Study on the Instruction Performance of SERV | Lucas Klemmer {Lucas Klemmer Dblpcicxihci}; Daniel Große {Daniel Große Dblpgixhfi}
+@poster Newad: A register map automation tool for Verilog | Vamsi K. Vytla {Vamsi K. Vytla Dblpdehxicag}; Larry Doolittle {Larry Doolittle Dblpdehxihgi}
+@poster Towards Power Characterization of FPGA Architectures To Enable Open-Source Power Estimation Using Micro-Benchmarks | Stefan Riesenberger {Stefan Riesenberger Dblpdeexgdee}; Christian Krieg {Christian Krieg Dblpbcexcejg}
+@session Back-End and Verification |
+@invited OpenROAD | Andrew B. Kahng {Andrew B. Kahng Dblpkxandrewbkahng}
+@invited Coriolis2 | Jean-Paul Chaput {Jean-Paul Chaput Dblpbfxcdg}
+@invited nextpnr, FABulous | Myrtle Shah {Myrtle Shah Dblpddcxgfdh}
+@invited GHDL | Tristan Gingold {Tristan Gingold Dblpcaaxhbid}
+@invited OSVVM | Jim Lewis {Jim Lewis Dblpcgxccdc}
+@invited Yosys, EQY, MCY | Claire Xenia Wolf {Claire Xenia Wolf Dblpefbxdfbe}

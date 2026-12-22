@@ -1,0 +1,25 @@
+# ESIIT 2019 (2nd ESIIT), held with DATE 2019
+# source: https://date19.date-conference.com/conference/workshop-w06 (read 2026-12-22)
+# not found yet: the session chairs
+@session Session I: Invited Industrial Session |
+@invited Proposals for IP-XACT Extensions from Embedded Controller Use Cases | Michael Velten {Michael Velten Dblpfexedeg}; Wolfgang Ecker {Wolfgang Ecker Dblpexwolfgangecker}
+@invited Automation of Embedded Software Development for Smart Sensor ASICs | Aljoscha Kirchner {Aljoscha Kirchner Dblpccjxihjb}; Jan-Hendrik Oetjens {Jan-Hendrik Oetjens Dblphixgfef}; Oliver Bringmann {Oliver Bringmann Dblpagxgied}
+@session Session II: Applications for the IOT |
+An Experimental Platform for Cooperative Work with Context-Oriented Programming and Hardware Reconfiguration for Industry IoT | Harumi Watanabe {Harumi Watanabe Dblphaxfech}; Mikiko Sato {Mikiko Sato Dblpgcxdei}; Ikuta Tanigawa {Ikuta Tanigawa Dblpbfjxjdia}; Mariya Kawamura; Nobuhiko Ogura {Nobuhiko Ogura Dblpbcgxdiaj}; Takeshi Ohkawa {Takeshi Ohkawa Dblpeixefae}
+Inertial Sensor Based Robot Gesture Detection for Safe Human-Robot Interaction | Johann-Peter Wolff {Johann-Peter Wolff Dblpbecxhjdj}; Christian Haubelt {Christian Haubelt Dblpdhxgifj}; Rolf Schmedes {Rolf Schmedes Dblpcdixfgae}; Kim Grüttner {Kim Grüttner Dblphgxbdcj}
+An Open-Source, IoT-Tailored Face Detection Software | Panagiotis Kalodimas; Antonis Nikitakis {Antonis Nikitakis Dblpjixggbb}; Ioannis Papaefstathiou {Ioannis Papaefstathiou Dblpbjxeeij}
+Component-based FPGA Development of Intelligent Image Processing for Industrial IoT Devices | Kenta Arai {Kenta Arai Dblphbxdjaj}; Takeshi Ohkawa {Takeshi Ohkawa Dblpeixefae}; Kanemitsu Ootsu {Kanemitsu Ootsu Dblpjixbgjd}; Takashi Yokota {Takashi Yokota Dblpjdxcchc}
+@session Session III: Invited Industrial Presentations |
+@invited BaSys 4.0: An Open-Source Middleware for the Industrial Internet of Things | Frank Schnicke {Frank Schnicke Dblpcebxajee}; Markus Damm {Markus Damm Dblpejxjff}; Thomas Kuhn {Thomas Kuhn Dblpijxcgggyb}
+@session Session IV: Safety, Security, Performance and Power Optimizations & Analysis for the IoT |
+Firmware-Driven Optimization of the Hardware/Software Interface for IoT Nodes | Rafael Stahl {Rafael Stahl Dblpccjxihii}; Daniel Mueller-Gritschneder {Daniel Mueller-Gritschneder Dblpjgxibii}; Ulf Schlichtmann {Ulf Schlichtmann Dblpahxgieb}
+A Heuristic for Multi Objective Software Application Mappings on Heterogeneous MPSoCs | Gereon Führ {Gereon Führ Dblpbhdxijhi}; Ahmed Hallawa {Ahmed Hallawa Dblpbjixbfgh}; Rainer Leupers {Rainer Leupers Dblpbexgdag}; Gerd Ascheid {Gerd Ascheid Dblpacxfddg}; Awaid-Ud-Din Shaheen {Awaid-Ud-Din Shaheen Dblpcddxibdb}
+Source-level Power Simulation of IoT Firmware for Energy Evaluation | Michael Kuhn {Michael Kuhn Dblpddxdghd}; Oliver Bringmann {Oliver Bringmann Dblpagxgied}
+Towards Distributed Runtime Monitoring with C++ Contracts | Rolf Schmedes {Rolf Schmedes Dblpcdixfgae}; Philipp Ittershagen {Philipp Ittershagen Dblpbbgxbhfb}
+Security Chain Tool for IoT Secure Applications | Christoph Schmittner {Christoph Schmittner Dblpbfaxiahj}; Abdelkader Magdy Shaaban {Abdelkader Magdy Shaaban Dblpccfxhijc}
+QEMU for Dynamic Memory Analysis of Security Sensitive Software | Peer Adelt {Peer Adelt Dblpbjbxgigi}; Bastian Koppelmann {Bastian Koppelmann Dblpbecxhjbg}; Wolfgang Müller {Wolfgang Müller Dblpmxwmullerd}; Johann-Christoph Scheytt {Johann-Christoph Scheytt Dblphhxjej}; Benedikt Driessen {Benedikt Driessen Dblpfaxbeci}
+@session Session V: Model Based Frameworks for IoT Software Development |
+A Syntax Oriented Code Generation Approach for SoC Design Automation | Michael Werner {Michael Werner Dblphaxeajd}; Andreas Neumeier {Andreas Neumeier Dblpdfhxgebf}; Wolfgang Ecker {Wolfgang Ecker Dblpexwolfgangecker}
+Ecosystem for Agile Design of Future-Proof RISC-V Based IoT-Devices | Leon Hielscher {Leon Hielscher Dblpcfdxgbbc}; Frederik Haxel {Frederik Haxel Dblpbijxjgdh}; Arthur Kühlwein {Arthur Kühlwein Dblpbggxeefe}; Sebastian Reiter {Sebastian Reiter Dblpgexbaejjyd}; Alexander Viehl {Alexander Viehl Dblphgxecia}; Oliver Bringmann {Oliver Bringmann Dblpagxgied}; Wolfgang Rosenstiel {Wolfgang Rosenstiel Dblprxwrosenstiel}
+Towards Stateflow Model-Aware Debugging Using Model-to-Source Tags with LLDB | Bewoayia Kebianyor {Bewoayia Kebianyor Dblpcecxjgaj}; Philipp Ittershagen {Philipp Ittershagen Dblpbbgxbhfb}; Kim Grüttner {Kim Grüttner Dblphgxbdcj}
+Tackling the Challenges of Internet-of-Things-Development Using Models | Rupert Schlick {Rupert Schlick Dblpiixfjbb}; Willibald Krenn {Willibald Krenn Dblpdhxhfdj}

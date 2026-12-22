@@ -1,0 +1,24 @@
+# Settings of the Designing with Uncertainty atlas. The workshop was held only together with DATE, so it has no
+# repository of its own: it lives in the folder uncert/ of the DATE atlas, and its page is docs/uncert/
+# (build: ATLAS_SUB=uncert). Made by tools/import_workshops.py.
+id: uncert
+short: "Designing with Uncertainty"
+name: "Workshop on Designing with Uncertainty: Opportunities and Challenges"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/DATE_atlas
+site: https://atlas-science.github.io/DATE_atlas/uncert/
+intro: >-
+  Every circle is a person who gave a paper, a poster or a talk at Designing with Uncertainty, the Workshop on Designing with Uncertainty: Opportunities and Challenges:
+  a workshop on chips whose tiny parts all come out a little different from each other, and on ways to live with that.
+  It was held together with DATE, the conference Design, Automation and Test in Europe,
+  in 2015, and had its own session chairs and its own contributed papers.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The authors have the ids of dblp, the computer science bibliography, where dblp knows them.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: 2015: the list of the organizers.
+talks_note: >-
+  Keynotes, invited talks and panels are shown with a label and counted apart from the papers; turn them
+  off in the list “Show”.

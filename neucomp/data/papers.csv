@@ -1,0 +1,35 @@
+edition,year,kind,title,people,session,track,programme
+1,2013,talk,Brain: principles & modeling abstractions,Jeff Krichmar,,,neucomp2013.txt
+1,2013,talk,Simulating the brain without a computer - Achievements and Challenges of Brain Inspired Computing,Karlheinz Meier; Simon Friedman,,,neucomp2013.txt
+1,2013,talk,Neuromorphic Visual Systems on FPGAs,Vijaykrishnan Narayanan,,,neucomp2013.txt
+1,2013,talk,When neural networks meet error-correction coding: new perspectives in associative memories,Claude Berrou,,,neucomp2013.txt
+1,2013,talk,The emergent microconnectome of neocortical circuitry,Sean Hill,,,neucomp2013.txt
+1,2013,talk,SpiNNaker: a Biologically-Inspired Massively-Parallel Architecture,Steve Furber; Alexander Rast,,,neucomp2013.txt
+1,2013,talk,Hierarchical event-based reconfigurable systems for cognitive neuromorphic engineering,Emre Neftci; Gert Cauwenberghs,,,neucomp2013.txt
+1,2013,talk,UPSIDE - Unconventional Processing of Signals for Intelligent Data Exploitation,Dan Hammerstrom,,,neucomp2013.txt
+1,2013,talk,A Scalable Analog Neuromorphic Learning System,Narayan Srinivasa,,,neucomp2013.txt
+1,2013,talk,A closed-loop neurobotic system for fine touch sensing,Angelo Arleo,,,neucomp2013.txt
+1,2013,session,Posters,,,,neucomp2013.txt
+1,2013,poster,On the computational role of astrocyte - neuron coupling in brain function,Liam McDaid; Jim Harkin,Posters,,neucomp2013.txt
+1,2013,poster,Advances in Scalable Interconnect for Bio-Inspired Computational Platforms,Jim Harkin; Snaider Carrillo; Liam McDaid,Posters,,neucomp2013.txt
+1,2013,poster,Experimental study of electrical Morris-Lecar neuron,Rachid Behdad; Stéphane Binczak; Vladimir I. Nekorkin; Alexey S. Dmitrichev; Jean-Marie Bilbault,Posters,,neucomp2013.txt
+1,2013,poster,Hardware architecture of Self-Organizing Maps,Laurent Rodriguez; Laurent Fiack; Benoît Miramond,Posters,,neucomp2013.txt
+1,2013,poster,Validation of neural networks onto FPGA,Laurent Rodriguez; Laurent Fiack; Benoît Miramond; Erik Hochapfel,Posters,,neucomp2013.txt
+1,2013,poster,A Neuromorphic VLSI Implementation of a Simplified Electrosensory System in a Weakly Electric Fish,Syed Ahmed Aamir; Jacob Engelmann; Leonel Gomez; Elisabetta Chicca,Posters,,neucomp2013.txt
+1,2013,poster,Training Scheme Analysis for Memristor-Based Neuromorphic Design,Miao Hu; Hai Li; Qing Wu; Garrett S. Rose; Yiran Chen,Posters,,neucomp2013.txt
+1,2013,poster,Bio-Inspired Artificial Olfactory System,Ping-Chen Huang; Jan M. Rabaey,Posters,,neucomp2013.txt
+1,2013,poster,Event management for large scale event-driven digital hardware spiking neural networks,Louis-Charles Caron; Michiel D'Haene; Frédéric Mailhot; Benjamin Schrauwen; Jean Rouat,Posters,,neucomp2013.txt
+1,2013,poster,Embedded Hardware Spiking Neural Network for UWB Bladder Volume Classification,Finn Krewer; Fearghal Morgan; Sandeep Pande; Martin O'Halloran; Brian McGinley; Seamus Cawley; Jim Harkin; Liam McDaid,Posters,,neucomp2013.txt
+1,2013,poster,Towards Formalization of Embedded Brain Reading,Elsa Andrea Kirchner; Rolf Drechsler,Posters,,neucomp2013.txt
+1,2013,poster,Learning visual stimuli in neuromorphic VLSI,Federico Corradi; Massimiliano Giulioni; Vittorio Dante; Paolo Del Giudice,Posters,,neucomp2013.txt
+1,2013,poster,Design Exploration of EMBRACE Hardware Spiking Neural Network Architecture,Sandeep Pande; Fearghal Morgan,Posters,,neucomp2013.txt
+1,2013,poster,A VLSI chip with spike-based synaptic plasticity for online learning in real-time,Fabio Stefanini; Mattia Rigotti; Stefano Fusi; Giacomo Indiveri,Posters,,neucomp2013.txt
+1,2013,poster,Brain Inspired Information Association on Hardware,Khadeer Ahmed; Wei Liu; Qinru Qiu,Posters,,neucomp2013.txt
+2,2015,talk,The SPiNNaker Project,Steve Furber,,,neucomp2015.txt
+2,2015,talk,On-line learning in real-time behaving neuromorphic systems,Giacomo Indiveri,,,neucomp2015.txt
+2,2015,talk,The Brain simulator,Romain Brette,,,neucomp2015.txt
+2,2015,talk,Digital Neuromorphic Systems,Rajit Manohar,,,neucomp2015.txt
+2,2015,talk,Computational Neuroscience for Technology: Event-based Vision Sensors and Information Processing,Jörg Conradt,,,neucomp2015.txt
+2,2015,talk,The design and design automation of memristor-based neuromorphic computing systems,Yiran Chen,,,neucomp2015.txt
+2,2015,talk,"Biological inspiration, functionality and hardware implementation aspects of BCPNN",Anders Lansner,,,neucomp2015.txt
+2,2015,talk,Tools and Frameworks for Constructing Spiking Neural Network Models of Brain Circuits,Kristofor D. Carlson,,,neucomp2015.txt

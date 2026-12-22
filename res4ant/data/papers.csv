@@ -1,0 +1,10 @@
+edition,year,kind,title,people,session,track,programme
+1,2016,paper,Resource-Aware Application Execution Exploiting the BarbequeRTRM,Giuseppe Massari; Simone Libutti; William Fornaciari; Federico Reghenzani; Gianmario Pozzi,,,res4ant2016.txt
+1,2016,paper,A Scalable Black-Box Optimization System for Auto-Tuning VLSI Synthesis Programs,Matthew M. Ziegler; Hung-Yi Liu; George Gristede; Bruce Owens; Ricardo Nigaglioni; Luca P. Carloni,,,res4ant2016.txt
+1,2016,paper,Using Reference Attribute Grammar-Controlled Rewriting for Runtime Resource Management,Johannes Mey; René Schöne; Daniel Langner; Christoff Bürger,,,res4ant2016.txt
+1,2016,paper,Search Space Reduction for E/E-Architecture Partitioning,Andreas Ettner,,,res4ant2016.txt
+1,2016,paper,An Evaluation of Autotuning Techniques for the Compiler Optimization Problems,Amir Hossein Ashouri; Gianluca Palermo; Cristina Silvano,,,res4ant2016.txt
+1,2016,paper,A Combined Fault Detection and Discrimination Strategy for Resource-Sensitive Platforms,Richard McWilliam; Philipp Schiefer; Alan Purvis,,,res4ant2016.txt
+1,2016,paper,Auto-tuning Fault Tolerance Technique for DSP-Based Circuits in Transportation Systems,Ihsen Alouani; Smaïl Niar; Yassin El Hillali; Mazen A. R. Saghir; Fadi J. Kurdahi; Menhaj Atika,,,res4ant2016.txt
+1,2016,paper,Automatic Pruning of Autotuning Parameter Space for OpenCL Applications,Ahmet Erdem; Gianluca Palermo; Cristina Silvano,,,res4ant2016.txt
+1,2016,paper,Application Adaptation at Runtime through Dynamic Knobs Autotuning,Davide Gadioli; Gianluca Palermo; Cristina Silvano,,,res4ant2016.txt

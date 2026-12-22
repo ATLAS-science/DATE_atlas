@@ -1,0 +1,10 @@
+# PPES 2011, held with DATE 2011
+# source: https://doi.org/10.4230/OASIcs.PPES.2011 (read 2026-12-22)
+# not found yet: the sessions and their chairs
+Software Structure and WCET Predictability | Gernot Gebhard {Gernot Gebhard Dblpfcxeaic}; Christoph Cullmann {Christoph Cullmann Dblpdexfiaa}; Reinhold Heckmann {Reinhold Heckmann Dblphxreinholdheckmann}
+Towards a Time-predictable Dual-Issue Microprocessor: The Patmos Approach | Martin Schoeberl {Martin Schoeberl Dblpcjxdaag}; Pascal Schleuniger {Pascal Schleuniger Dblpfcxhjbe}; Wolfgang Puffitsch {Wolfgang Puffitsch Dblpigxfbef}; Florian Brandner {Florian Brandner Dblpejxbhae}; Christian W. Probst {Christian W. Probst Dblppxchristianwprobst}
+A Template for Predictability Definitions with Supporting Evidence | Daniel Grund {Daniel Grund Dblpdaxgaif}; Jan Reineke {Jan Reineke Dblpghxdddb}; Reinhard Wilhelm {Reinhard Wilhelm Dblpwxreinhardwilhelm}
+An Overview of Approaches Towards the Timing Analysability of Parallel Architecture | Christine Rochange {Christine Rochange Dblpfcxcfjh}
+Towards the Implementation and Evaluation of Semi-Partitioned Multi-Core Scheduling | Yi Zhang {Yi Zhang Dblpgexgfeeyfg}; Nan Guan {Nan Guan Dblpefxfebb}; Wang Yi {Wang Yi Dblpyxwangyi}
+An Automated Flow to Map Throughput Constrained Applications to a MPSoC | Roel Jordans {Roel Jordans Dblpfgxjdgb}; Firew Siyoum {Firew Siyoum Dblpfjxjdgb}; Sander Stuijk {Sander Stuijk Dblpecxgfbd}; Akash Kumar {Akash Kumar Dblpcjxebe}; Henk Corporaal {Henk Corporaal Dblpfdxgdhf}
+Towards Formally Verified Optimizing Compilation in Flight Control Software | Ricardo Bedin França {Ricardo Bedin França Dblpjbxcfbi}; Denis Favre-Felix {Denis Favre-Felix Dblpjjxbicg}; Xavier Leroy {Xavier Leroy Dblpadxdfc}; Marc Pantel {Marc Pantel Dblpdjxedhb}; Jean Souyris {Jean Souyris Dblpfcxcjdi}

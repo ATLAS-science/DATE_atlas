@@ -1,0 +1,24 @@
+# RESCUE 2021, held with DATE 2021
+# source: https://date21.date-conference.com/workshop/w04 (read 2026-12-22)
+@session Reliability, Security, and Quality | Matteo Sonza Reorda {Matteo Sonza Reorda Dblprxmatteosonzareorda}; Marcelo Brandalero {Marcelo Brandalero Dblpbgaxefji}
+@invited Design Optimisation by Exploiting Workload Dependence of Aging | Pieter Weckx {Pieter Weckx Dblpbcdxicae}
+Performance and Security Analysis using a Flexible Design Obfuscation Method | Zain Ul Abideen {Zain Ul Abideen Dblpbjaxjdhhyc}; Samuel Pagliarini {Samuel Pagliarini Dblpdbxbaagj}
+Towards Formalization of Enhanced Privacy ID (EPID)-based Remote Attestation in Intel SGX | Muhammad Usama Sardar {Muhammad Usama Sardar Dblpbiaxifgj}; Christof Fetzer {Christof Fetzer Dblpfxchristoffetzer}
+A Novel Side-Channel Trojan Insertion via ECO | Tiago Diadami Perez {Tiago Diadami Perez Dblpcbexfcdf}; Samuel Pagliarini {Samuel Pagliarini Dblpdbxbaagj}
+Methods for Calculating Non-Homogeneous Continuous Time Markov Chains | Jan Řezníček {Jan Řezníček Dblpcedxbahc}; Martin Kohlík {Martin Kohlík Dblpfixihef}; Hana Kubátová {Hana Kubátová Dblpgaxdjeh}
+A Memory-Upscaled Boolean Satisfiability Solver for Complex On-Chip Self-Verification Tasks | Buse Ustaoglu {Buse Ustaoglu Dblpbdhxdbfd}; Sebastian Huhn {Sebastian Huhn Dblpbidxfbjeyb}; Rolf Drechsler {Rolf Drechsler Dblpdxrolfdrechsler}
+Efficient Techniques to Boost RISC-V Compliance Testing | Vladimir Herdt {Vladimir Herdt Dblpbdaxbdhf}; Rolf Drechsler {Rolf Drechsler Dblpdxrolfdrechsler}
+@session Invited talk | Luca Sterpone {Luca Sterpone Dblpggxdfai}
+@invited Automating Safety and Security from Chip to Cloud: Challenges and Opportunities | Paul Duplys {Paul Duplys Dblpegxhhif}
+@session Keynote | Peter Langendörfer {Peter Langendörfer Dblplxpeterlangendorfer}
+@keynote Re-Engineering Test and Reliability for Emerging Computing Technologies | Said Hamdioui {Said Hamdioui Dblphfxejea}
+@session RESCUE Research Highlights | Maksim Jenihhin {Maksim Jenihhin Dblpdixggii}
+Processor Behavior Under Faults | Troya Çağıl Köylü {Troya Çağıl Köylü Dblpcidxbdia}; Cezar Reinbrecht {Cezar Reinbrecht Dblpiexbaed}; Marcelo Brandalero {Marcelo Brandalero Dblpbgaxefji}; Said Hamdioui {Said Hamdioui Dblphfxejea}; Mottaqiallah Taouil {Mottaqiallah Taouil Dblphdxjafg}
+Run-time Dynamic Configuration of Functional Units Redundancy for Mixed-Critical Scenarios | Raphael Segabinazzi Ferreira {Raphael Segabinazzi Ferreira Dblpbgjxjdae}; Jörg Nolte {Jörg Nolte Dblpifxbijc}
+Radiation Hardness Does Not Mean Tamper Resistance | Dmytro Petryk {Dmytro Petryk Dblpchcxhfcg}; Zoya Dyka {Zoya Dyka Dblpbexeghd}; Milos Krstic {Milos Krstic Dblpddxbjfe}; Peter Langendörfer {Peter Langendörfer Dblplxpeterlangendorfer}
+AutoSoC: A Suite of Open-Source Automotive SoC Benchmarks | Felipe Augusto da Silva {Felipe Augusto da Silva Dblpcfaxadba}; Ahmet Cagri Bagbaba {Ahmet Cagri Bagbaba Dblpbfixbhjc}; Said Hamdioui {Said Hamdioui Dblphfxejea}; Christian Sauer {Christian Sauer Dblpegxggac}
+IEEE 1687 IJTAG - Interdependent Aspects of Quality and Reliability | Aleksa Damljanovic {Aleksa Damljanovic Dblpcddxbggb}; Giovanni Squillero {Giovanni Squillero Dblpiaxchg}
+Machine Learning to Tackle the Challenges of Soft Errors in Complex Circuits | Thomas Lange {Thomas Lange Dblphixcdea}; Aneesh Balakrishnan {Aneesh Balakrishnan Dblpcehxabjh}; Dan Alexandrescu {Dan Alexandrescu Dblpdgxegga}; Luca Sterpone {Luca Sterpone Dblpggxdfai}
+@session Invited talk | Milos Krstic {Milos Krstic Dblpddxbjfe}
+@invited PPA, Reliability, Security, and Quality: They Have to Integrate! | Steve Carlson {Steve Carlson Dblpagxccdj}
+@panel Reliability, Security, and Quality: Will They Really Integrate? | Giorgio Di Natale {Giorgio Di Natale Dblphbxfieh} [moderator]; Dan Alexandrescu {Dan Alexandrescu Dblpdgxegga}; Davide Appello {Davide Appello Dblpghxbcfa}; Francky Catthoor {Francky Catthoor Dblpgbxddac}; Georgios Selimis {Georgios Selimis Dblpcdxjfcb}; Jürgen Alt {Jürgen Alt Dblpdjxfbeb}; Marc Witteman {Marc Witteman Dblpbghxdbge}; Paul Duplys {Paul Duplys Dblpegxhhif}; Steve Carlson {Steve Carlson Dblpagxccdj}

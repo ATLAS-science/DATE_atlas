@@ -1,0 +1,14 @@
+# SLOHA 2021, held with DATE 2021
+# source: https://arxiv.org/html/2102.00818 (read 2026-12-22)
+@keynote In-Sensor ML - Heterogeneous Computing in a mW | Luca Benini {Luca Benini Dblpbxlucabenini}
+@keynote Specialization in Hardware Architectures for Deep Learning | Michaela Blott {Michaela Blott Dblpeaxgeah}
+Enabling Energy Efficient Machine Learning on a Ultra-Low-Power Vision Sensor for IoT | Francesco Paissan {Francesco Paissan Dblpcegxjfib}; Massimo Gottardi {Massimo Gottardi Dblpdgxfifa}; Elisabetta Farella {Elisabetta Farella Dblpcdxeegi}
+Bit Error Tolerance Metrics for Binarized Neural Networks | Sebastian Buschjäger {Sebastian Buschjäger Dblpcbaxedag}; Jian-Jia Chen {Jian-Jia Chen Dblphaxbjgb}; Kuan-Hsun Chen {Kuan-Hsun Chen Dblpbgdxjded}; Mario Günzel {Mario Günzel Dblpcfgxejcj}; Katharina Morik {Katharina Morik Dblpmxkatharinamorik}; Rodion Novkin {Rodion Novkin Dblpcfixagjg}; Lukas Pfahler {Lukas Pfahler Dblpcbdxbige}; Mikail Yayla {Mikail Yayla Dblpcccxdgcg}
+Benchmarking Quantized Neural Networks on FPGAs with FINN | Quentin Ducasse {Quentin Ducasse Dblpciexhjih}; Pascal Cotret {Pascal Cotret Dblphgxjigb}; Loïc Lagadec {Loïc Lagadec Dblpchxbehe}; Robert Stewart {Robert Stewart Dblpahxhgic}
+Why is FPGA-GPU Heterogeneity the Best Option for Embedded Deep Neural Networks? | Walther Carballo-Hernández {Walther Carballo-Hernández Dblpcajxigcg}; Maxime Pelcat {Maxime Pelcat Dblpdaxecia}; François Berry {François Berry Dblphgxbdfd}
+Fast Exploration of Weight Sharing Opportunities for CNN Compression | Etienne Dupuis {Etienne Dupuis Dblpcgfxifhf}; David Novo {David Novo Dblpihxedfa}; Ian O'Connor {Ian O'Connor Dblpaexbcji}; Alberto Bosio {Alberto Bosio Dblpgcxbead}
+Pick the Right Edge Device: Towards Power and Performance Estimation of CUDA-based CNNs on GPGPUs | Christopher A. Metz {Christopher A. Metz Dblpciexhjdh}; Mehran Goli {Mehran Goli Dblpbebxafif}; Rolf Drechsler {Rolf Drechsler Dblpdxrolfdrechsler}
+QoS-Aware Power Minimization of Distributed Many-Core Servers using Transfer Q-Learning | Dainius Jenkus {Dainius Jenkus Dblpcahxbhdf}; Fei Xia {Fei Xia Dblphjxbaibyb}; Rishad Shafik {Rishad Shafik Dblpeahxghid}; Alex Yakovlev {Alex Yakovlev Dblpidxeidh}
+Modular Approach to Data Preprocessing in ALOHA and Application to a Smart Industry Use Case | Cristina Chesta {Cristina Chesta Dblpibxbedd}; Luca Rinelli {Luca Rinelli Dblpciexicia}
+Transparent FPGA Acceleration with TensorFlow | Simon Pfenning {Simon Pfenning Dblpcifxegjf}; Philipp Holzinger {Philipp Holzinger Dblpbihxijhd}; Marc Reichenbach {Marc Reichenbach Dblpejxhcbh}
+Hardware-efficient Residual Networks for FPGAs | Olivia Weng {Olivia Weng Dblpciexhjga}; Alireza Khodamoradi {Alireza Khodamoradi Dblpbhbxhjdi}; Ryan Kastner {Ryan Kastner Dblpbfxdcdb}

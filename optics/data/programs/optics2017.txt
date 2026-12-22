@@ -1,0 +1,23 @@
+# OPTICS 2017 (3rd OPTICS), held with DATE 2017
+# source: https://past.date-conference.com/date17/conference/workshop-w06 (read 2026-12-22)
+# GAP: the programme names talks only, no papers or posters.
+@session What is New on the Technology Side? | Sébastien Le Beux {Sébastien Le Beux Dblpeexbcdi}
+@talk Electro-Optical Integration Technology for High-Bandwidth Optical Interconnects | Bert Jan Offrein {Bert Jan Offrein Dblpacxccdj}
+@talk On the Way to Photonic Interposers, Building Blocks for Short-Distance Optical Communication | Yvain Thonnart {Yvain Thonnart Dblpafxbbhh}
+@talk Germanium Receivers for Low Power Consumption Photonic Circuits | Laurent Vivien {Laurent Vivien Dblpbjgxebai}
+@talk Opportunities and Obstacles of Monolithic III-V Integration on Silicon | Yoan Léger {Yoan Léger Dblpbgjxjead}
+@session Applications of Silicon Photonics | Mahdi Nikdast {Mahdi Nikdast Dblpahxidbe}
+@talk Applications of CMOS-Compatible Integrated Photonics Beyond Interconnect and Telecom | Xavier Rottenberg {Xavier Rottenberg Dblpcgfxbhcj}
+@talk Optics in Data Center Disaggregation | Alan Rolf Mickelson {Alan Rolf Mickelson Dblpadxhefa}
+@talk An Optical Parallel Adder Towards Light Speed Data Processing | Tohru Ishihara {Tohru Ishihara Dblpcjxegci}
+@session Opportunities and Challenges | Jiang Xu {Jiang Xu Dblpcaxedjgyb}
+@talk Scaling Up Silicon Photonic Circuits: Where Are the Challenges? | Wim Bogaerts {Wim Bogaerts Dblpaaxhfig}
+@talk Impact of Planar Photonic Switch Architecture on Worse-Case Power Penalty | Sébastien Rumley {Sébastien Rumley Dblphbxbijb}
+@talk Towards Accurate Silicon Photonics Platform Qualification for Static and Dynamic Purposes | Jean-François Carpentier {Jean-François Carpentier Dblpcgxfchf}
+@talk Temperature Sensitivity Analysis and Power Consumption Optimization of Optical Networks-on-Chip | Yaoyao Ye {Yaoyao Ye Dblpffxhjga}
+@session Design Automation and Methodologies | Sébastien Le Beux {Sébastien Le Beux Dblpeexbcdi}
+@talk Towards Electronic-Photonic Design Automation for Optical Interconnect Networks | Nikolay Karelin {Nikolay Karelin Dblpcjbxcjda}
+@talk Challenges for mask layout for silicon photonic devices and circuits | Marcel van der Vliet
+@talk From Circuit-Level to Component-Level Simulation and Back - PDK Driven Design Automation | Jonas Flueckiger {Jonas Flueckiger Dblpcixbbddh}
+@talk Design Automation Beyond its Electronic Roots: Toward a Synthesis Methodology for Wavelength-Routed Optical Networks-on-Chip | Davide Bertozzi {Davide Bertozzi Dblpeixfdja}
+@talk Silicon Photonics Scalable Design Framework: From Design Concept to Physical Verification | Hossam Sarhan {Hossam Sarhan Dblpbecxabgg}

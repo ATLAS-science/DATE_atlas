@@ -1,0 +1,100 @@
+edition,year,kind,title,people,session,track,programme
+1,2023,session,Keynote,Ilia Polian,,,nanosec2023.txt
+1,2023,keynote,Securing the Internet of Bodies using Human Body as a 'Wire',Shreyas Sen,Keynote,,nanosec2023.txt
+1,2023,session,Session 1: PUFs and RNGs,Nan Du,,,nanosec2023.txt
+1,2023,paper,Carbon-Nanotube-Based Physical Unclonable Functions and True Random Number Generators,Nikolaos Athanasios Anagnostopoulos; Tolga Arul; Simon Böttger; Florian Frank; Ali Mohamed; Martin Hartmann; Sascha Hermann; Stefan Katzenbeisser,Session 1: PUFs and RNGs,,nanosec2023.txt
+1,2023,paper,Towards a PVT-Variation Resistant Resistor-Based PUF,Carl Riehm; Christoph Frisch; Florin Burcea; Matthias Hiller; Michael Pehl; Ralf Brederlow,Session 1: PUFs and RNGs,,nanosec2023.txt
+1,2023,session,Session 2: Side-channel Attacks,Ingrid Verbauwhede,,,nanosec2023.txt
+1,2023,paper,Practical Considerations for Optical Side-Channel Analysis: A Case Study on Reconfigurable FETs,Thilo Krachenfels; Giulio Galderisi; Thomas Mikolajick; Jens Trommer; Jean-Pierre Seifert,Session 2: Side-channel Attacks,,nanosec2023.txt
+1,2023,paper,Side-Channel Leakage Evaluation of Multi-Chip Cryptographic Modules,Kazuki Monta; Takumi Matsumaru; Takaaki Okidono; Takuji Miki; Makoto Nagata,Session 2: Side-channel Attacks,,nanosec2023.txt
+1,2023,session,Poster session,Shahar Kvatinsky,,,nanosec2023.txt
+1,2023,poster,PUFMem: Intrinsic Physical Unclonable Functions from Emerging Non-Volatile Memories,Tolga Arul; Stefan Katzenbeisser; Florian Frank,Poster session,,nanosec2023.txt
+1,2023,poster,nanoEBeam: E Beam Probing for backside attacks against nanoscale ICs,Frank Altmann; Jörg Jatzkowski; Elham Amini; Jean-Pierre Seifert; Christian Boit; Thilo Krachenfels,Poster session,,nanosec2023.txt
+1,2023,poster,STAMPS: From Strain to Trust: tAMper aware silicon PufS,Ralf Brederlow; Matthias Hiller,Poster session,,nanosec2023.txt
+1,2023,poster,RAINCOAT: Randomization in Secure Nano-Scale Microarchitectures,Christian Niesler; Jan Philipp Thoma; Lucas Davi; Tim Güneysu,Poster session,,nanosec2023.txt
+1,2023,poster,OptiSecure: Securing Nano-Circuits against Optical Probing,Sajjad Parvin; Thilo Krachenfels; Frank Sill Torres; Jean-Pierre Seifert; Rolf Drechsler,Poster session,,nanosec2023.txt
+1,2023,poster,MemCrypto: Towards Secure Electroforming-free Memristive Cryptographic Implementations,Nan Du; Ilia Polian,Poster session,,nanosec2023.txt
+1,2023,poster,HaSPro: Verifiable Hardware Security for Out-of-Order Processors,Thomas Eisenbarth; Wolfgang Kunz; Tobias Jauch,Poster session,,nanosec2023.txt
+1,2023,poster,NANOSEC: Tamper-Evident PUFs based on Nanostructures for Secure and Robust Hardware Security Primitives,Sascha Hermann; Stefan Katzenbeisser; Nikolaos Athanasios Anagnostopoulos,Poster session,,nanosec2023.txt
+1,2023,poster,SecuReFET: Secure Circuits through inherent Reconfigurable FET,Shubham Rai; Akash Kumar; Giulio Galderisi; Thomas Mikolajick; Jens Trommer,Poster session,,nanosec2023.txt
+1,2023,poster,BioNanoLock: Bio-Nanoelectronic based Logic Locking for Secure Systems,Farhad Merchant; Vivek Pachauri; Rainer Leupers; Elmira Moussavi,Poster session,,nanosec2023.txt
+1,2023,poster,RRAMPUFTRNG: CMOS-compatible RRAM-based structures for the implementation of Physical Unclonable Functions (PUF) and True Random Number Generators (TRNG),Sahitya Yarragolla; Torben Hemke; Thomas Mussenbrock,Poster session,,nanosec2023.txt
+1,2023,session,Session 3: Trustworthy Electronics,Jean-Pierre Seifert,,,nanosec2023.txt
+1,2023,paper,Quantifying Trust in Hardware through Physical Inspection,Bernhard Lippmann; Matthias Ludwig; Horst Gieser,Session 3: Trustworthy Electronics,,nanosec2023.txt
+1,2023,paper,(Un)Attractiveness for State Machine Obfuscation,Michaela Brunner; Hye Hyun Lee; Alexander Hepp; Johanna Baehr; Georg Sigl,Session 3: Trustworthy Electronics,,nanosec2023.txt
+1,2023,paper,Thwarting Structural Attacks on Logic Locking with Reconfigurable Nanotechnologies,Armin Darjani; Nima Kavand; Akash Kumar,Session 3: Trustworthy Electronics,,nanosec2023.txt
+1,2023,panel,Security Issues in Heterogeneous Systems,Ilia Polian (moderator); Farimah Farahmandi; Sandip Kundu; Shahar Kvatinsky; Johanna Sepúlveda,Session 3: Trustworthy Electronics,,nanosec2023.txt
+2,2024,session,Keynote,Michael Hutter,,,nanosec2024.txt
+2,2024,keynote,The Impact of Logic Synthesis and Technology Mapping on Logic Locking Security,Lilas Alrahis,Keynote,,nanosec2024.txt
+2,2024,session,Session 1: Secure Architectures,Giorgio Di Natale,,,nanosec2024.txt
+2,2024,paper,Okapi: A Lightweight Architecture for Secure Speculation Exploiting Locality of Memory Accesses,Philipp Schmitz; Tobias Jauch; Alex Wezel; Mohammad Rahmani Fadiheh; Thore Tiemann; Jonah Heller; Thomas Eisenbarth; Dominik Stoffel; Wolfgang Kunz,Session 1: Secure Architectures,,nanosec2024.txt
+2,2024,paper,Neuromorphic and In-Memory Computing Based on Memristive Circuits for Predictive Maintenance and Supply-Chain Management and Security,Nikolaos Athanasios Anagnostopoulos; Nico Mexis; Stefan Katzenbeisser; Elif Bilge Kavun; Tolga Arul,Session 1: Secure Architectures,,nanosec2024.txt
+2,2024,session,Poster session,,,,nanosec2024.txt
+2,2024,poster,OnE-Secure: Securing State-of-the-Art Chips Against High-Resolution Contactless Optical and Electron-Beam Probing Attacks,Sebastian Brand; Rolf Drechsler; Jean-Pierre Seifert; Frank Sill Torres,Poster session,,nanosec2024.txt
+2,2024,poster,STAMPS-PLUS: Exploration of an integrated Strain-based TAMPer Sensor for PUF and TRNG concepts with best-in-class Leakage resilience and robUStness,Ralf Brederlow; Matthias Hiller; Michael Pehl,Poster session,,nanosec2024.txt
+2,2024,poster,RAINCOAT: Randomization in Secure Nano-Scale Microarchitectures 2,Lucas Davi; Tim Güneysu,Poster session,,nanosec2024.txt
+2,2024,poster,EMBOSOM: Embedded Software Security into Modern Emerging Hardware Paradigms,Rolf Drechsler; Tim Güneysu,Poster session,,nanosec2024.txt
+2,2024,poster,MemCrypto: Towards Secure Electroforming-free Memristive Cryptographic Implementations,Nan Du; Ilia Polian,Poster session,,nanosec2024.txt
+2,2024,poster,HaSPro: Verifiable Hardware Security for Out-of-Order Processors,Thomas Eisenbarth; Wolfgang Kunz,Poster session,,nanosec2024.txt
+2,2024,poster,NanoSec2: Nanomaterial-based platform electronics for PUF circuits with extended entropy sources,Sascha Hermann; Stefan Katzenbeisser; Elif Bilge Kavun,Poster session,,nanosec2024.txt
+2,2024,poster,SecuReFET: Secure Circuits through Inherent Reconfigurable FET,Akash Kumar; Thomas Mikolajick,Poster session,,nanosec2024.txt
+2,2024,poster,SSIMA: Scalable Side-Channel Immune Micro-Architecture,Amir Moradi,Poster session,,nanosec2024.txt
+2,2024,poster,SeMSiNN: Secure Mixed-SIgnal Neural Networks,Maurits Ortmanns; Ilia Polian,Poster session,,nanosec2024.txt
+2,2024,session,Session 2: Physical Aspects of Secure Computing in the Nano Regime,Francesco Regazzoni,,,nanosec2024.txt
+2,2024,paper,Hardware Trojan Detection Using Optical Probing,Sajjad Parvin; Frank Sill Torres; Rolf Drechsler,Session 2: Physical Aspects of Secure Computing in the Nano Regime,,nanosec2024.txt
+2,2024,paper,A Cautionary Note about Bit Flips in ReRAM,Felix Staudigl; Jan Philipp Thoma; Christian Niesler; Karl J. X. Sturm; Rebecca Pelke; Dominik Sisejkovic; Jan Moritz Joseph; Tim Güneysu; Lucas Davi; Rainer Leupers,Session 2: Physical Aspects of Secure Computing in the Nano Regime,,nanosec2024.txt
+2,2024,paper,An Analysis of the Effects of Temperature on the Performance of ReRAM-Based TRNGs,Nico Mexis; Nikolaos Athanasios Anagnostopoulos; Stefan Katzenbeisser; Tolga Arul,Session 2: Physical Aspects of Secure Computing in the Nano Regime,,nanosec2024.txt
+2,2024,session,Session 3: Emerging Technologies for Security,Haralampos-G. Stratigopoulos,,,nanosec2024.txt
+2,2024,paper,A Guide to Assessing Emerging Reconfigurable Nanotechnologies for Robust IP Protection,Armin Darjani; Nima Kavand; Akash Kumar,Session 3: Emerging Technologies for Security,,nanosec2024.txt
+2,2024,paper,Fingerprinting and Identification of Hall Sensors,Christoph Frisch; Tobias Chlan; Carl Riehm; Markus Sand; Markus Stahl-Offergeld; Michael Pehl; Ralf Brederlow,Session 3: Emerging Technologies for Security,,nanosec2024.txt
+2,2024,paper,Memristors in the Context of Security and AI,Alexander Tekles; Tolga Arul; Nico Mexis; Stefan Katzenbeisser; Nikolaos Athanasios Anagnostopoulos,Session 3: Emerging Technologies for Security,,nanosec2024.txt
+3,2025,session,Keynote,Ilia Polian,,,nanosec2025.txt
+3,2025,keynote,MemComputing and Implications for Security,Massimiliano Di Ventra,Keynote,,nanosec2025.txt
+3,2025,session,Session 1: Secure Emerging Architectures and Technologies,Francesco Regazzoni,,,nanosec2025.txt
+3,2025,paper,An Obfuscated 2-bit Adder/Half-Subtract Circuit with Reconfigurable Field Effect Transistors,Giulio Galderisi; Niladri Bhattacharjee; Mark Wijtvliet; Shubham Rai; Akash Kumar; Thomas Mikolajick; Jens Trommer,Session 1: Secure Emerging Architectures and Technologies,,nanosec2025.txt
+3,2025,paper,Designing Memory Protection for a RISC-V Nano-VP,Spandan Das; Christoph Lüth; Rolf Drechsler,Session 1: Secure Emerging Architectures and Technologies,,nanosec2025.txt
+3,2025,paper,In-and-Beyond Boundaries: GPIO Signaling Research and Use-Cases with TrustZone,Christian Niesler; Markus Ströhnisch; Moritz Peters; Tim Güneysu; Lucas Davi,Session 1: Secure Emerging Architectures and Technologies,,nanosec2025.txt
+3,2025,session,Poster session,,,,nanosec2025.txt
+3,2025,poster,OnE-Secure: Securing State-of-the-Art Chips Against High-Resolution Contactless Optical and Electron-Beam Probing Attacks,Sebastian Brand; Rolf Drechsler; Jean-Pierre Seifert; Frank Sill Torres,Poster session,,nanosec2025.txt
+3,2025,poster,STAMPS-PLUS: Exploration of an integrated Strain-based TAMPer Sensor for PUF and TRNG concepts with best-in-class Leakage resilience and robUStness,Ralf Brederlow; Matthias Hiller; Michael Pehl,Poster session,,nanosec2025.txt
+3,2025,poster,RAINCOAT: Randomization in Secure Nano-Scale Microarchitectures 2,Lucas Davi; Tim Güneysu,Poster session,,nanosec2025.txt
+3,2025,poster,EMBOSOM: Embedded Software Security into Modern Emerging Hardware Paradigms,Rolf Drechsler; Tim Güneysu; Pascal Sasdrich; Christoph Lüth,Poster session,,nanosec2025.txt
+3,2025,poster,MemCrypto: Towards Secure Electroforming-free Memristive Cryptographic Implementations,Nan Du; Ilia Polian,Poster session,,nanosec2025.txt
+3,2025,poster,HaSPro: Verifiable Hardware Security for Out-of-Order Processors,Thomas Eisenbarth; Wolfgang Kunz,Poster session,,nanosec2025.txt
+3,2025,poster,NanoSec2: Nanomaterial-based platform electronics for PUF circuits with extended entropy sources,Sascha Hermann; Stefan Katzenbeisser; Elif Bilge Kavun,Poster session,,nanosec2025.txt
+3,2025,poster,SecuReFET: Secure Circuits through Inherent Reconfigurable FET,Akash Kumar; Thomas Mikolajick,Poster session,,nanosec2025.txt
+3,2025,poster,SSIMA: Scalable Side-Channel Immune Micro-Architecture,Amir Moradi,Poster session,,nanosec2025.txt
+3,2025,poster,SeMSiNN: Secure Mixed-SIgnal Neural Networks,Maurits Ortmanns; Ilia Polian,Poster session,,nanosec2025.txt
+3,2025,session,Invited Talk,Jens Trommer,,,nanosec2025.txt
+3,2025,invited,A shallow view on hardware locking systems beyond digital. From research perspective to methods and practical tools,Damian Dudek,Invited Talk,,nanosec2025.txt
+3,2025,session,Session 2: Physical Attacks,Nan Du,,,nanosec2025.txt
+3,2025,paper,Distinguishability between Multiplication and Squaring Operations: a New Marker,Alkistis Aikaterini Sigourou; Zoya Dyka; Peter Langendörfer; Ievgen Kabin,Session 2: Physical Attacks,,nanosec2025.txt
+3,2025,paper,SCA Test Results Depend on the Measurement Equipment: Riscure vs. Teledyne LeCroy,Dmytro Petryk; Zoya Dyka; Peter Langendörfer; Ievgen Kabin,Session 2: Physical Attacks,,nanosec2025.txt
+4,2026,session,Keynote,Ilia Polian,,,nanosec2026.txt
+4,2026,keynote,(Re-)Thinking Hardware Security in the Nanoscale Age,Francesco Regazzoni,Keynote,,nanosec2026.txt
+4,2026,session,Session 1: Modeling and Simulation of Hardware Security Threats,Nan Du,,,nanosec2026.txt
+4,2026,paper,Integrating Optical Probing Security Evaluation Framework Into ASIC Design Flow,Sajjad Parvin; Frank Sill Torres; Rolf Drechsler,Session 1: Modeling and Simulation of Hardware Security Threats,,nanosec2026.txt
+4,2026,paper,Limitations of Architectural Simulation for Security: Why Transient-Execution Countermeasures Must Be Designed and Evaluated on the RTL,Tobias Jauch; Philipp Schmitz; Alex Wezel; Simón Blanko Ortiz; Mohammad Rahmani Fadiheh; Dominik Stoffel; Wolfgang Kunz,Session 1: Modeling and Simulation of Hardware Security Threats,,nanosec2026.txt
+4,2026,paper,Modeling of Tamper Resistance to Correlative Electromagnetic Analysis for Voltage-scaled Circuits,Yusuke Matsubayashi; Kazuki Minamiguchi; Hiroki Nishikawa; Yoshihiro Midoh; Noriyuki Miura; Jun Shiomi,Session 1: Modeling and Simulation of Hardware Security Threats,,nanosec2026.txt
+4,2026,session,Poster session,,,,nanosec2026.txt
+4,2026,poster,OnE-Secure: Securing State-of-the-Art Chips Against High-Resolution Contactless Optical and Electron-Beam Probing Attacks,Sebastian Brand; Rolf Drechsler; Jean-Pierre Seifert; Frank Sill Torres,Poster session,,nanosec2026.txt
+4,2026,poster,STAMPS-PLUS: Exploration of an integrated Strain-based TAMPer Sensor for PUF and TRNG concepts with best-in-class Leakage resilience and robUStness,Ralf Brederlow; Matthias Hiller; Michael Pehl,Poster session,,nanosec2026.txt
+4,2026,poster,RAINCOAT: Randomization in Secure Nano-Scale Microarchitectures 2,Lucas Davi; Tim Güneysu,Poster session,,nanosec2026.txt
+4,2026,poster,EMBOSOM: Embedded Software Security into Modern Emerging Hardware Paradigms,Rolf Drechsler; Tim Güneysu; Pascal Sasdrich; Christoph Lüth,Poster session,,nanosec2026.txt
+4,2026,poster,MemCrypto: Towards Secure Electroforming-free Memristive Cryptographic Implementations,Nan Du; Ilia Polian,Poster session,,nanosec2026.txt
+4,2026,poster,HaSPro: Verifiable Hardware Security for Out-of-Order Processors,Thomas Eisenbarth; Wolfgang Kunz,Poster session,,nanosec2026.txt
+4,2026,poster,NanoSec2: Nanomaterial-based platform electronics for PUF circuits with extended entropy sources,Sascha Hermann; Stefan Katzenbeisser; Elif Bilge Kavun,Poster session,,nanosec2026.txt
+4,2026,poster,SecuReFET: Secure Circuits through Inherent Reconfigurable FET,Akash Kumar; Thomas Mikolajick,Poster session,,nanosec2026.txt
+4,2026,poster,SSIMA: Scalable Side-Channel Immune Micro-Architecture,Amir Moradi,Poster session,,nanosec2026.txt
+4,2026,poster,SeMSiNN: Secure Mixed-SIgnal Neural Networks,Maurits Ortmanns; Ilia Polian,Poster session,,nanosec2026.txt
+4,2026,session,Special Session on Secure Compute-in-Memory Architectures,Mahdi Fazeli,,,nanosec2026.txt
+4,2026,paper,Security Aspects of Computing-in-Memory Architectures in AI Era,Ahmad Patooghy; Mahdi Fazeli,Special Session on Secure Compute-in-Memory Architectures,,nanosec2026.txt
+4,2026,paper,A Case Study: Secure Reconfigurable FET-Based SRAM Architecture for In-Memory Computing,Farah Naz Syed; Peng Chong; Juan Martinez; Stefan Slesazeck; Jens Trommer; Thomas Mikolajick; Akash Kumar,Special Session on Secure Compute-in-Memory Architectures,,nanosec2026.txt
+4,2026,session,Session 2: Physical Attack Protections,Francesco Regazzoni,,,nanosec2026.txt
+4,2026,paper,Preventing Distinguishability between Multiplication and Squaring Operations,Alkistis Aikaterini Sigourou; Zoya Dyka; Peter Langendörfer; Ievgen Kabin,Session 2: Physical Attack Protections,,nanosec2026.txt
+4,2026,paper,Logic Locking with Lightweight Cryptography,Levent Aksoy; Muhammad Sohaib Munir; Sedat Akleylek,Session 2: Physical Attack Protections,,nanosec2026.txt
+4,2026,paper,Lifecycle Protecting Integrated Circuits Using Physical Unclonable Functions,Michael Pehl; Carl Riehm; Tim Music; Valentin Huber; Matthias Hiller; Ralf Brederlow,Session 2: Physical Attack Protections,,nanosec2026.txt
+4,2026,session,Session 3: Emerging Technologies and Security,Paolo Palmieri,,,nanosec2026.txt
+4,2026,paper,Exploiting Ultra-Low Voltage RFETs for Dynamic Circuit Obfuscation in Embedded Security,Giulio Galderisi; Yuxuan He; Aniruddh Holemadlu; Juan Martinez; Thomas Mikolajick; Akash Kumar; Jens Trommer,Session 3: Emerging Technologies and Security,,nanosec2026.txt
+4,2026,paper,Dynamic Key Change Scheme for Protecting Arbitrary Data Communication in a Multi-Die IC,Zheng-Hao Wang; Shi-Yu Huang; Chi-Kang Chen,Session 3: Emerging Technologies and Security,,nanosec2026.txt
+4,2026,paper,Evaluation of Carbon Nanotube-based Integrated Crossbar PUFs,Martin Schmid; Simon Böttger; Martin Ernst; Martin Hartmann; Sascha Hermann; Elif Bilge Kavun; Stefan Katzenbeisser,Session 3: Emerging Technologies and Security,,nanosec2026.txt

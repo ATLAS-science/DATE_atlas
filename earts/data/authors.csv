@@ -1,0 +1,35 @@
+person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:lee-harrison-dblpccexjdci,Lee Harrison,,1,0,0,0,0,1,0,2022,2022,2022,0,3,high,one spelling of the name
+name:paolo-bernardi-dblpgbxhiyc,Paolo Bernardi,,1,0,0,0,0,0,1,2022,2022,2022,0,7,high,one spelling of the name
+name:fabien-bouquillon-dblpcdixabjd,Fabien Bouquillon,,1,0,0,0,0,0,0,2022,2022,2022,0,0,high,one spelling of the name
+name:giovanni-corrente-dblpddaxdhie,Giovanni Corrente,,1,0,0,0,0,0,0,2022,2022,2022,0,1,high,one spelling of the name
+name:haolan-liu-dblpcedxhcdg,Haolan Liu,,1,0,0,0,0,0,0,2022,2022,2022,0,2,high,one spelling of the name
+name:lieyi-sheng-dblpcjbxgcci,Lieyi Sheng,,1,0,0,0,0,0,0,2022,2022,2022,0,4,high,one spelling of the name
+name:marc-hutner-dblpccaxeeci,Marc Hutner,,1,0,0,0,0,0,0,2022,2022,2022,0,5,high,one spelling of the name
+name:mayukh-bhattacharya-dblpefxbhgh,Mayukh Bhattacharya,,1,0,0,0,0,0,0,2022,2022,2022,0,6,high,one spelling of the name
+name:sarah-seifi-dblpdejxhghc,Sarah Seifi,,1,0,0,0,0,0,0,2022,2022,2022,0,8,high,one spelling of the name
+name:shivakumar-chonnad-dblpcdexacaa,Shivakumar Chonnad,,1,0,0,0,0,0,0,2022,2022,2022,0,9,high,one spelling of the name
+name:tobias-kilian-dblpcidxgffg,Tobias Kilian,,1,0,0,0,0,0,0,2022,2022,2022,0,10,high,one spelling of the name
+name:yousef-abdulhammed,Yousef Abdulhammed,,1,0,0,0,0,0,0,2022,2022,2022,0,11,high,one spelling of the name
+name:haralampos-g-stratigopoulos-dblpbbxeab,Haralampos-G. Stratigopoulos,,0,0,0,0,0,1,1,2022,2022,2022,0,-1,medium,"speaker or session chair only, known by name"
+name:wim-dobbelaere-dblpbeixbigd,Wim Dobbelaere,,0,0,0,0,0,0,2,2022,2022,2022,0,-1,medium,"speaker or session chair only, known by name"
+name:adrian-evans-dblpbfxeibh,Adrian Evans,,0,0,0,0,0,1,0,2022,2022,2022,0,-1,medium,"speaker or session chair only, known by name"
+name:alberto-bosio-dblpgcxbead,Alberto Bosio,,0,0,0,0,0,1,0,2022,2022,2022,0,-1,medium,"speaker or session chair only, known by name"
+name:alessandra-nardi-dblpdgxdbda,Alessandra Nardi,,0,0,0,0,0,1,0,2022,2022,2022,0,-1,medium,"speaker or session chair only, known by name"
+name:antonio-priore,Antonio Priore,,0,0,0,0,0,1,0,2022,2022,2022,0,-1,medium,"speaker or session chair only, known by name"
+name:bernhard-bauer-dblpebaxchheyd,Bernhard Bauer,,0,0,0,0,0,1,0,2022,2022,2022,0,-1,medium,"speaker or session chair only, known by name"
+name:chen-he,Chen He,,0,0,0,0,0,1,0,2022,2022,2022,0,-1,medium,"speaker or session chair only, known by name"
+name:daniel-tille-dblpgexfchj,Daniel Tille,,0,0,0,0,0,0,1,2022,2022,2022,0,-1,medium,"speaker or session chair only, known by name"
+name:davide-appello-dblpghxbcfa,Davide Appello,,0,0,0,0,0,1,0,2022,2022,2022,0,-1,medium,"speaker or session chair only, known by name"
+name:georges-gielen-dblphbxdbij,Georges Gielen,,0,0,0,0,0,1,0,2022,2022,2022,0,-1,medium,"speaker or session chair only, known by name"
+name:mauro-pipponzi-dblpgjxgbbb,Mauro Pipponzi,,0,0,0,0,0,1,0,2022,2022,2022,0,-1,medium,"speaker or session chair only, known by name"
+name:meirav-nitzan-dblpdcixecef,Meirav Nitzan,,0,0,0,0,0,1,0,2022,2022,2022,0,-1,medium,"speaker or session chair only, known by name"
+name:melanie-schillinsky,Melanie Schillinsky,,0,0,0,0,0,0,1,2022,2022,2022,0,-1,medium,"speaker or session chair only, known by name"
+name:michelangelo-grosso-dblpigxgcia,Michelangelo Grosso,,0,0,0,0,0,0,1,2022,2022,2022,0,-1,medium,"speaker or session chair only, known by name"
+name:om-ranjan-dblpbdhxhiih,Om Ranjan,,0,0,0,0,0,1,0,2022,2022,2022,0,-1,medium,"speaker or session chair only, known by name"
+name:oscar-ballan-dblpfcxbaafd,Oscar Ballan,,0,0,0,0,0,0,1,2022,2022,2022,0,-1,medium,"speaker or session chair only, known by name"
+name:riccardo-cantoro-dblpbfdxaace,Riccardo Cantoro,,0,0,0,0,0,0,1,2022,2022,2022,0,-1,medium,"speaker or session chair only, known by name"
+name:riccardo-groppo-dblpcjexefga,Riccardo Groppo,,0,0,0,0,0,1,0,2022,2022,2022,0,-1,medium,"speaker or session chair only, known by name"
+name:teo-cupaiuolo-dblpdjxibja,Teo Cupaiuolo,,0,0,0,0,0,1,0,2022,2022,2022,0,-1,medium,"speaker or session chair only, known by name"
+name:vladimir-zivkovic-dblpcehxfcha,Vladimir Zivkovic,,0,0,0,0,0,1,0,2022,2022,2022,0,-1,medium,"speaker or session chair only, known by name"
+name:yervant-zorian-dblpaixdjhc,Yervant Zorian,,0,0,0,0,0,0,1,2022,2022,2022,0,-1,medium,"speaker or session chair only, known by name"

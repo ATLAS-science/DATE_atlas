@@ -1,0 +1,11 @@
+# ES4CPS 2014, held with DATE 2014
+# source: https://doi.org/10.1145/2589650 (read 2026-12-22)
+# not found yet: the sessions, their chairs and the keynotes
+Combining Fault-Injection with Property-Based Testing | Benjamin Vedder {Benjamin Vedder Dblpbcexcica}; Thomas Arts {Thomas Arts Dblpaxtarts}; Jonny Vinter {Jonny Vinter Dblphhxbddf}; Magnus Jonsson {Magnus Jonsson Dblpgcxggfc}
+Home Energy Simulation for Non-Intrusive Load Monitoring Applications | Krishnan Srinivasarengan {Krishnan Srinivasarengan Dblpbdfxaffb}; Y. G. Goutam {Y. G. Goutam Dblpbdfxacgb}; M. Girish Chandra {M. Girish Chandra Dblpjbxfdid}
+Physical Security Evaluation at an Early Design-Phase: A Side-Channel Aware Simulation Methodology | Shivam Bhasin {Shivam Bhasin Dblpjexhidh}; Jean-Luc Danger {Jean-Luc Danger Dblpfcxegij}; Tarik Graba {Tarik Graba Dblpedxgdce}; Yves Mathieu {Yves Mathieu Dblpgexbjbc}; Daisuke Fujimoto {Daisuke Fujimoto Dblpigxcdgc}; Makoto Nagata {Makoto Nagata Dblpjfxcacj}
+ArchOn: Architecture-open Resource-driven Cross-layer Modelling Framework | Ashur Rafiev {Ashur Rafiev Dblpfcxdfa}; Alexei Iliasov {Alexei Iliasov Dblpbbxefhj}; Alexander B. Romanovsky {Alexander B. Romanovsky Dblprxalexanderbromanovsky}; Andrey Mokhov {Andrey Mokhov Dblpfixdbff}; Fei Xia {Fei Xia Dblphjxbaibyb}; Alexandre Yakovlev {Alexandre Yakovlev Dblpidxeidh}
+DSL methods for CPS simulation in the cloud: Experience report | Peter Kourzanov {Peter Kourzanov Dblphixdje}
+Reducing Simulation Testing Time by Parallel Execution of Loosely Coupled Segments of a Test Scenario | Md. Abdullah Al Mamun {Md. Abdullah Al Mamun Dblpbedxehbcyb}; Jörgen Hansson {Jörgen Hansson Dblphxjorgenhansson}
+Simulations on Consumer Tests: A Perspective for Driver Assistance Systems | Delf Block {Delf Block Dblpbedxehgc}; Sönke Heeren {Sönke Heeren Dblpbedxehhf}; Stefan Kühnel {Stefan Kühnel Dblpbedxehdc}; André Leschke {André Leschke Dblpbccxfadh}; Bernhard Rumpe {Bernhard Rumpe Dblprxbernhardrumpe}; Vladislavs Serebro {Vladislavs Serebro Dblpbedxegje}
+Modeling and Simulation of Energy-Aware Adaptive Policies for Automatic Weather Stations | Daniel Cesarini {Daniel Cesarini Dblpbbhxfche}; Luca Cassano {Luca Cassano Dblpedxbadbd}; Alessio Fagioli {Alessio Fagioli Dblpbedxeiahyc}; Marco Avvenuti {Marco Avvenuti Dblpigxdcfc}

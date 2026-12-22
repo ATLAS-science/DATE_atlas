@@ -1,0 +1,20 @@
+# DUHDe 2015 (2nd DUHDe), held with DATE 2015
+# source: https://past.date-conference.com/date15/conference/workshop-w04 (read 2026-12-22)
+@invited Practical applications of hardware design understanding using formal methods | Eli Arbel {Eli Arbel Dblpdcxbhji}
+@session Technical session 1 |
+SystemC-Based Loose Models: RTL Abstraction for Design Understanding | Syed Saif Abrar {Syed Saif Abrar Dblpbjxfijg}; Maksim Jenihhin {Maksim Jenihhin Dblpdixggii}; Jaan Raik {Jaan Raik Dblpffxgcid}
+Ecore Model Generation from SystemC/C++ Implementations | Jannis Stoppe {Jannis Stoppe Dblpdbxifhd}; Rolf Drechsler {Rolf Drechsler Dblpdxrolfdrechsler}
+Towards analysing feature locations through testing traces with BUT4Reuse | Jabier Martinez {Jabier Martinez Dblpigxdhgh}; Jan Malburg {Jan Malburg Dblpgdxhehg}; Tewfik Ziadi {Tewfik Ziadi Dblpfexeebf}; Görschwin Fey {Görschwin Fey Dblpcaxehhg}
+@session Technical session 2 |
+@invited Assertion Mining | Shobha Vasudevan {Shobha Vasudevan Dblphaxfhbi}
+Learning Grammars for Assertion Creation from Natural Language | Christopher B. Harris {Christopher B. Harris Dblpbgdxgjbb}; Ian G. Harris {Ian G. Harris Dblpjjxecae}
+A Binding Method for Hierarchical Testability Using Results of Test Environment Generation | Jun Nishimaki {Jun Nishimaki Dblpbhhxbbdc}; Toshinori Hosokawa {Toshinori Hosokawa Dblpefxidj}; Hideo Fujiwara {Hideo Fujiwara Dblpgexbbeg}
+@session Poster session |
+@poster Is there a chance that computers understand analog design? | Ramy Iskander {Ramy Iskander Dblpfixcdge}; Farakh Javid {Farakh Javid Dblpcixbadfd}; Marie-Minerve Louërat {Marie-Minerve Louërat Dblpagxdgae}
+@poster Understanding the Heterogeneous Hardware: Do not forget the interconnection! | Liliana Andrade {Liliana Andrade Dblpbfjxebca}; Cédric Ben Aoun {Cédric Ben Aoun Dblpbfjxecga}; Benoît Vernay {Benoît Vernay Dblpbfjxeajb}; Torsten Maehne {Torsten Maehne Dblphjxgfbj}; François Pêcheux {François Pêcheux Dblpbjxdifc}; Marie-Minerve Louërat {Marie-Minerve Louërat Dblpagxdgae}
+@poster AMS System-level exploration and verification using UVM in SystemC and SystemC AMS | Yao Li {Yao Li Dblpjgxbdyj}; Zhi Wang {Zhi Wang Dblpjfxgfedyf}; François Pêcheux {François Pêcheux Dblpbjxdifc}; Marie-Minerve Louërat {Marie-Minerve Louërat Dblpagxdgae}; Martin Barnasconi {Martin Barnasconi Dblpggxhjbe}; Thilo Vörtler {Thilo Vörtler Dblpbbfxibce}; Karsten Einwich {Karsten Einwich Dblpahxehaa}
+@poster Debugging Hardware Designs Using Dynamic Dependency Graphs | Jan Malburg {Jan Malburg Dblpgdxhehg}; Alexander Finder {Alexander Finder Dblpiexibig}; Görschwin Fey {Görschwin Fey Dblpcaxehhg}
+@session Technical session 3 |
+@invited Parallelization of SystemC-TLM simulations, and modelling of time and power consumption | Matthieu Moy {Matthieu Moy Dblpaaxfjdd}
+A simulator to understand the effects of fault injection attacks on a microcontroller | Nicolas Moro {Nicolas Moro Dblpbdcxcjhe}; Karine Heydemann {Karine Heydemann Dblpbcxcjg}; Bruno Robisson {Bruno Robisson Dblpjhxdebe}; Emmanuelle Encrenaz-Tiphène {Emmanuelle Encrenaz-Tiphène Dblpexeencrenaz}
+@panel Panel | Lyes Benalycherif {Lyes Benalycherif Dblpdgxegab}; Dominique Borrione {Dominique Borrione Dblpajxggie}; Franco Fummi {Franco Fummi Dblpfaxcaij}; Jaan Raik {Jaan Raik Dblpffxgcid}

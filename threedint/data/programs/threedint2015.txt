@@ -1,0 +1,28 @@
+# 3D Integration 2015, held with DATE 2015
+# source: https://past.date-conference.com/date15/conference/workshop-w05 (read 2026-12-22)
+@session Session 1 | Pascal Vivet {Pascal Vivet Dblpbdxgjde}
+@keynote Computing in 3D | Paul D. Franzon {Paul D. Franzon Dblpfxpauldfranzon}
+@session 3D Memories | Christian Weis {Christian Weis Dblpfbxbaafc}
+@talk TSV stacking design and packaging for high bandwidth memories with 1GHz sampling digitized noize monitor | Kazuki Fukuoka {Kazuki Fukuoka Dblpagxibe}
+@talk How 3D Memory is Changing Computing | Robert Patti {Robert Patti Dblpiixjffd}
+@talk 3D Memories: Facts and Fiction | Andreas Hansson {Andreas Hansson Dblpacxdgbg}
+@session Session 2 |
+@invited Invited talk | Krishnendu Chakrabarty {Krishnendu Chakrabarty Dblpcxkrishnenduchakrabarty}
+@panel Panel | Françoise Von Trapp [moderator]; Brendan Farley {Brendan Farley Dblpbcjxhhbe}; Denis Dutoit {Denis Dutoit Dblpifxjjee}; Hsien-Hsin S. Lee {Hsien-Hsin S. Lee Dblpbgixfjjc}; Geert Van der Plas {Geert Van der Plas Dblpcexfbab}; Mustafa Badaroglu {Mustafa Badaroglu Dblpacxegjf}
+@session Die-package co-design | Herb Reiter
+@talk The 3D-IC EcoSystem today and how to strengthen it further | Herb Reiter
+@talk Data Handling for Chip-Package-Board Co-Design and Design Rule Check | Andy Heinig {Andy Heinig Dblpgfxbaabc}
+@talk Silicon-Package Co-Design Challenges from 2D to 3D | Georg Kimmich {Georg Kimmich Dblpgbxbedf}
+@talk IC design aspects of die-package co-design | John Ferguson {John Ferguson Dblpbexicb}
+@session Session 3 | Makoto Nagata {Makoto Nagata Dblpjfxcacj}
+Impact of Multi-Vt technique in Eliminating Thermal Runaway during Testing of 3D chips | Seetal Potluri {Seetal Potluri Dblpjdxjjhi}; Satya Trinadh Adireddy {Satya Trinadh Adireddy Dblpbddxdgdb}; Shiv Govind Singh {Shiv Govind Singh Dblphbxhjgb}; Sobhan Babu Chintapalli {Sobhan Babu Chintapalli Dblpcddxdefg}; Kamakoti Veezhinathan {Kamakoti Veezhinathan Dblpcfxdddg}
+3D-IC Session-based vs Session-less Test Scheduling: a case study | Marie-Lise Flottes {Marie-Lise Flottes Dblpcdxgbfg}; João Azevedo {João Azevedo Dblpbfdxagca}; Giorgio Di Natale {Giorgio Di Natale Dblphbxfieh}; Bruno Rouzeyre {Bruno Rouzeyre Dblphfxbbda}
+3D IC Test through Low Noise Power Line Methodology | Alberto Pagani {Alberto Pagani Dblpcbhxaedh}; Alessandro Motta {Alessandro Motta Dblpbiaxggda}
+Broadband Metal-Insulator-Metal Capacitors on Silicon Interposer for Low Impedance Power Distribution Network | Nao Ueda {Nao Ueda Dblpafxccef}; Cesar Roda Neve {Cesar Roda Neve Dblpddjxgbig}; Mikael Detalle {Mikael Detalle Dblpbbixbgfh}; Eric Beyne {Eric Beyne Dblpbexejih}; Geert Van der Plas {Geert Van der Plas Dblpcexfbab}; Makoto Nagata {Makoto Nagata Dblpjfxcacj}
+A TSV to TSV, A TSV to Metal Interconnects, and A TSV to Active Device Coupling Capacitance: Analysis and Recommendations | Khaled Salah {Khaled Salah Dblpsxkhaledsalah}
+@session Poster List |
+@poster A New Contactless Substrate Shipper for ultrathin, 3D, lensed or bumbed Wafers | Jorgen Lundgren
+@poster Test and reconfiguration of TSV defect in 3D-IC | Mohamed Benabdeladhim
+@poster MEMS Sensor and IC Developement: Innovative Tools, Methods, Design Practive | Grzegorz Janczyk {Grzegorz Janczyk Dblpicxdjge}; Tomasz Bieniek {Tomasz Bieniek Dblpgdxfjia}
+@poster Pathfinding for 3D Designs Based on Interposer | Vladimir Pasca {Vladimir Pasca Dblpgaxbbhh}; Claudia Rusu {Claudia Rusu Dblpiaxchij}; Meycène Toumi; Pascal Vivet {Pascal Vivet Dblpbdxgjde}
+@poster Modeling of Rentention Time Errors of 3D-stacked DRAMs based on Real Chip Measurements | Christian Weis {Christian Weis Dblpfbxbaafc}; Matthias Jung {Matthias Jung Dblphgxbgegyb}; Pascal Vivet {Pascal Vivet Dblpbdxgjde}; Cristiano Santos {Cristiano Santos Dblpiexdhdc}; Norbert Wehn {Norbert Wehn Dblpeixgjia}

@@ -1,0 +1,16 @@
+# DUHDe 2017 (4th DUHDe), held with DATE 2017
+# source: https://past.date-conference.com/date17/conference/workshop-w03 (read 2026-12-22)
+@invited Reactive Program Synthesis and Repair | Barbara Jobstmann {Barbara Jobstmann Dblpffxfagc}
+@session Research Session 1 |
+ELVE: An Interactive and Extensible Visualisation Tool for Logic Circuits | Grégoire Hirt {Grégoire Hirt Dblpdbcxaeea}; Ana Petkovska {Ana Petkovska Dblpbfexdabh}; Paolo Ienne {Paolo Ienne Dblpixpienne}
+@invited When and how to automatically repair bugs? | Martin Monperrus {Martin Monperrus Dblpgcxfcjc}
+@session Research Session 2 |
+Mining Latency Guarantees for RT-level Designs | Jan Malburg {Jan Malburg Dblpgdxhehg}; Heinz Riener {Heinz Riener Dblpbbhxcfhh}; Görschwin Fey {Görschwin Fey Dblpcaxehhg}
+@session Research Session 3 |
+Verilog2GEXF Dynamic Large Scale Circuit Visualization | Kenneth Schmitz {Kenneth Schmitz Dblpbeixbiaf}; Jannis Stoppe {Jannis Stoppe Dblpdbxifhd}; Rolf Drechsler {Rolf Drechsler Dblpdxrolfdrechsler}
+Computing Exact Fault Candidates Incrementally | Heinz Riener {Heinz Riener Dblpbbhxcfhh}; Görschwin Fey {Görschwin Fey Dblpcaxehhg}
+A Human-Centered Approach to Routing for Digital Microfluidic Biochip | Oliver Keszöcze {Oliver Keszöcze Dblpfixbaafc}; Andre Pols; Rolf Drechsler {Rolf Drechsler Dblpdxrolfdrechsler}
+Making Waveforms Great Again | Jannis Stoppe {Jannis Stoppe Dblpdbxifhd}; Rolf Drechsler {Rolf Drechsler Dblpdxrolfdrechsler}
+@session Research Session 4 |
+A Natural Language Interface to Design Cyber-Physical Systems | Sophia Balkovski {Sophia Balkovski Dblpcbaxfijb}; Ian G. Harris {Ian G. Harris Dblpjjxecae}
+On Identifying Functional Primitives in Hardware Description Language (HDL) Specifications | Christian Krieg {Christian Krieg Dblpbcexcejg}; Martin Mosbeck {Martin Mosbeck Dblpcdcxacjj}; Clifford Wolf {Clifford Wolf Dblpbcbxbegj}; Axel Jantsch {Axel Jantsch Dblpdixfhee}

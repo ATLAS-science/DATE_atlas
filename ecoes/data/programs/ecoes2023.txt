@@ -1,0 +1,14 @@
+# Eco-ES 2023 (1st Eco-ES), held with DATE 2023
+# source: https://date23.date-conference.com/workshop/w01 (read 2026-12-22)
+# not found yet: the authors of the posters
+@keynote Transitioning to a Circular Economy for Greener Electronic Systems | Manuel Rei
+@session Circular economy for Electronic Systems | Jonas Gustafsson {Jonas Gustafsson Dblpbcdxfdec}
+@talk The environmental footprint of semiconductor manufacturing | Cédric Rolin {Cédric Rolin Dblpebexdhbd}
+@talk Ecodesign engineering sticking to actual end-of-life operations | Marc Heude
+@talk A circular economy approach for strategic metals in electronics | Serge Kimbel
+@session Open call talks | Jonas Gustafsson {Jonas Gustafsson Dblpbcdxfdec}
+Sustainability analysis of indium phosphide technologies for RF applications | Benjamin Vanhouche
+Eco-design and optimization of the edge cloud | Jonas Gustafsson {Jonas Gustafsson Dblpbcdxfdec}
+Twinning digital ICT products: the digital product passport | Leandro Navarro {Leandro Navarro Dblpnxlnavarrom}
+@session Debate panel | David Bol {David Bol Dblpiixghh}; Chiara Sandionigi {Chiara Sandionigi Dblpfbxcghc}
+@panel Debate panel | Manuel Rei; Cédric Rolin {Cédric Rolin Dblpebexdhbd}; Marc Heude; Serge Kimbel

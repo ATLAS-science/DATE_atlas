@@ -1,0 +1,25 @@
+# DUHDe 2014 (1st DUHDe), held with DATE 2014
+# source: https://past.date-conference.com/date14/conference/workshop-w4 (read 2026-12-22)
+@session Opening Session | Görschwin Fey {Görschwin Fey Dblpcaxehhg}; Emmanuelle Encrenaz-Tiphène {Emmanuelle Encrenaz-Tiphène Dblpexeencrenaz}
+@invited Managing Design Knowledge for IP Cores - State-of-the-art and Open Questions | Alexander Rath {Alexander Rath Dblpbcjxedfc}
+@session Formal and semi-formal |
+Automatic identification of logical relationships among internal signals with small numbers of test vectors | Masahiro Fujita {Masahiro Fujita Dblpfgxbhgiye}; Takeshi Matsumoto {Takeshi Matsumoto Dblpagxehdb}; Satoshi Jo {Satoshi Jo Dblpbcdxigbc}
+Using Natural Language Documentation in the Formal Verification of Hardware Designs | Christopher B. Harris {Christopher B. Harris Dblpbgdxgjbb}; Ian G. Harris {Ian G. Harris Dblpjjxecae}
+Understanding Compound Systems from their Components' Properties | Syed-Hussein Syed-Alwi {Syed-Hussein Syed-Alwi Dblpbcbxbfce}; Emmanuelle Encrenaz-Tiphène {Emmanuelle Encrenaz-Tiphène Dblpexeencrenaz}
+Design Understanding with Fast Prototyping from Assertions | Katell Morin-Allory {Katell Morin-Allory Dblpgcxdgfj}; Fatemeh Javaheri {Fatemeh Javaheri Dblpdgxjafg}; Dominique Borrione {Dominique Borrione Dblpajxggie}
+@session Posters |
+@poster Detecting Concurrency Problems in System Level Designs | Alper Sen {Alper Sen Dblpfjxdgacyb}; Onder Kalaci {Onder Kalaci Dblpbgdxgieh}
+@poster Automatically connecting hardware blocks via light-weight matching techniques | Jan Malburg {Jan Malburg Dblpgdxhehg}; Niklas Krafczyk {Niklas Krafczyk Dblpbffxgaaj}; Görschwin Fey {Görschwin Fey Dblpcaxehhg}
+@poster Exact Solution for Trace Signal Selection with Pseudo Boolean Optimization (PBO) | Shridhar Choudhary {Shridhar Choudhary Dblpbeaxcadg}; Kousuke Oshima; Amir Masoud Gharehbaghi {Amir Masoud Gharehbaghi Dblpfixcfig}; Takeshi Matsumoto {Takeshi Matsumoto Dblpagxehdb}; Masahiro Fujita {Masahiro Fujita Dblpfgxbhgiye}
+@session Invited talks |
+@invited Capturing and Validating Design Understanding using Formal Properties | Raik Brinkmann {Raik Brinkmann Dblpjixggaa}
+@invited Design Understanding in SOC Development - Recent Advances and New Challenges | Lyes Benalycherif {Lyes Benalycherif Dblpdgxegab}
+@session System level productivity |
+DiplodocusDF: Analyzing Hardware/Software Interactions with a Dinosaur | Andrea Enrici {Andrea Enrici Dblpbfbxbeai}; Ludovic Apvrille {Ludovic Apvrille Dblpefxbdgh}; Renaud Pacalet {Renaud Pacalet Dblpcixhei}
+Towards a Multi-dimensional and Dynamic Visualization for ESL Designs | Jannis Stoppe {Jannis Stoppe Dblpdbxifhd}; Marc Michael {Marc Michael Dblpgixbaefj}; Mathias Soeken {Mathias Soeken Dblpcaxdegg}; Robert Wille {Robert Wille Dblpjixbhee}; Rolf Drechsler {Rolf Drechsler Dblpdxrolfdrechsler}
+@session Reverse and automatic engineering |
+@invited Software Reverse Engineering | Rainer Koschke {Rainer Koschke Dblpiexgijj}
+Increasing Verilog's Generative Power | Cherif R. Salama {Cherif R. Salama Dblpigxbfj}; Walid Taha {Walid Taha Dblpfdxffcf}
+zamiaCAD: Understand, Develop and Debug Hardware Designs | Maksim Jenihhin {Maksim Jenihhin Dblpdixggii}; Valentin Tihhomirov {Valentin Tihhomirov Dblpcbxfbb}; Syed Saif Abrar {Syed Saif Abrar Dblpbjxfijg}; Jaan Raik {Jaan Raik Dblpffxgcid}; Günter Bartsch {Günter Bartsch Dblpjfxddgi}
+Mutation based Feature Localization | Jan Malburg {Jan Malburg Dblpgdxhehg}; Emmanuelle Encrenaz-Tiphène {Emmanuelle Encrenaz-Tiphène Dblpexeencrenaz}; Görschwin Fey {Görschwin Fey Dblpcaxehhg}
+@panel Design understanding - where do industry and academia team up? | Ian G. Harris {Ian G. Harris Dblpjjxecae}; Lyes Benalycherif {Lyes Benalycherif Dblpdgxegab}; Raik Brinkmann {Raik Brinkmann Dblpjixggaa}

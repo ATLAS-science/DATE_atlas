@@ -1,0 +1,23 @@
+edition,year,kind,title,people,session,track,programme
+1,2021,session,"Reliability, Security, and Quality",Matteo Sonza Reorda; Marcelo Brandalero,,,rescuews2021.txt
+1,2021,invited,Design Optimisation by Exploiting Workload Dependence of Aging,Pieter Weckx,"Reliability, Security, and Quality",,rescuews2021.txt
+1,2021,paper,Performance and Security Analysis using a Flexible Design Obfuscation Method,Zain Ul Abideen; Samuel Pagliarini,"Reliability, Security, and Quality",,rescuews2021.txt
+1,2021,paper,Towards Formalization of Enhanced Privacy ID (EPID)-based Remote Attestation in Intel SGX,Muhammad Usama Sardar; Christof Fetzer,"Reliability, Security, and Quality",,rescuews2021.txt
+1,2021,paper,A Novel Side-Channel Trojan Insertion via ECO,Tiago Diadami Perez; Samuel Pagliarini,"Reliability, Security, and Quality",,rescuews2021.txt
+1,2021,paper,Methods for Calculating Non-Homogeneous Continuous Time Markov Chains,Jan Řezníček; Martin Kohlík; Hana Kubátová,"Reliability, Security, and Quality",,rescuews2021.txt
+1,2021,paper,A Memory-Upscaled Boolean Satisfiability Solver for Complex On-Chip Self-Verification Tasks,Buse Ustaoglu; Sebastian Huhn; Rolf Drechsler,"Reliability, Security, and Quality",,rescuews2021.txt
+1,2021,paper,Efficient Techniques to Boost RISC-V Compliance Testing,Vladimir Herdt; Rolf Drechsler,"Reliability, Security, and Quality",,rescuews2021.txt
+1,2021,session,Invited talk,Luca Sterpone,,,rescuews2021.txt
+1,2021,invited,Automating Safety and Security from Chip to Cloud: Challenges and Opportunities,Paul Duplys,Invited talk,,rescuews2021.txt
+1,2021,session,Keynote,Peter Langendörfer,,,rescuews2021.txt
+1,2021,keynote,Re-Engineering Test and Reliability for Emerging Computing Technologies,Said Hamdioui,Keynote,,rescuews2021.txt
+1,2021,session,RESCUE Research Highlights,Maksim Jenihhin,,,rescuews2021.txt
+1,2021,paper,Processor Behavior Under Faults,Troya Çağıl Köylü; Cezar Reinbrecht; Marcelo Brandalero; Said Hamdioui; Mottaqiallah Taouil,RESCUE Research Highlights,,rescuews2021.txt
+1,2021,paper,Run-time Dynamic Configuration of Functional Units Redundancy for Mixed-Critical Scenarios,Raphael Segabinazzi Ferreira; Jörg Nolte,RESCUE Research Highlights,,rescuews2021.txt
+1,2021,paper,Radiation Hardness Does Not Mean Tamper Resistance,Dmytro Petryk; Zoya Dyka; Milos Krstic; Peter Langendörfer,RESCUE Research Highlights,,rescuews2021.txt
+1,2021,paper,AutoSoC: A Suite of Open-Source Automotive SoC Benchmarks,Felipe Augusto da Silva; Ahmet Cagri Bagbaba; Said Hamdioui; Christian Sauer,RESCUE Research Highlights,,rescuews2021.txt
+1,2021,paper,IEEE 1687 IJTAG - Interdependent Aspects of Quality and Reliability,Aleksa Damljanovic; Giovanni Squillero,RESCUE Research Highlights,,rescuews2021.txt
+1,2021,paper,Machine Learning to Tackle the Challenges of Soft Errors in Complex Circuits,Thomas Lange; Aneesh Balakrishnan; Dan Alexandrescu; Luca Sterpone,RESCUE Research Highlights,,rescuews2021.txt
+1,2021,session,Invited talk,Milos Krstic,,,rescuews2021.txt
+1,2021,invited,"PPA, Reliability, Security, and Quality: They Have to Integrate!",Steve Carlson,Invited talk,,rescuews2021.txt
+1,2021,panel,"Reliability, Security, and Quality: Will They Really Integrate?",Giorgio Di Natale (moderator); Dan Alexandrescu; Davide Appello; Francky Catthoor; Georgios Selimis; Jürgen Alt; Marc Witteman; Paul Duplys; Steve Carlson,Invited talk,,rescuews2021.txt

@@ -1,0 +1,13 @@
+# ERMAVSS 2016, held with DATE 2016
+# source: https://ceur-ws.org/Vol-1566 (read 2026-12-22)
+Design-Reliability Flow and Advanced Models Address IC-Reliability Issues | Mohamed Selim {Mohamed Selim Dblpbgcxbaeh}; Eric Jeandeau {Eric Jeandeau Dblpbiexfdjg}; Cyril Desclèves {Cyril Desclèves Dblpbiexfdjj}
+Cross-Layer Approaches for an Aging-Aware Design Space Exploration for Microprocessors | Fabian Oboril {Fabian Oboril Dblphexbaiab}; Mehdi Baradaran Tahoori {Mehdi Baradaran Tahoori Dblpffxdfij}
+NBTI Lifetime Evaluation and Extension in Instruction Caches | Shengyu Duan {Shengyu Duan Dblpbiexfdjb}; Basel Halak {Basel Halak Dblpdcxdgje}; Rick Wong {Rick Wong Dblpaexhcga}; Mark Zwolinski {Mark Zwolinski Dblpjjxcdha}
+Approximating Standard Cell Delay Distributions by Reformulating the Most Probable Failure Point | Dimitrios Rodopoulos {Dimitrios Rodopoulos Dblpddxbafdi}; Philippe Roussel {Philippe Roussel Dblpfgxdiaa}; Francky Catthoor {Francky Catthoor Dblpgbxddac}; Yiannakis Sazeides {Yiannakis Sazeides Dblpdixbbda}; Dimitrios Soudris {Dimitrios Soudris Dblpsxdimitriossoudris}
+Reliability-aware design method for CMOS circuits | Theodor Hillebrand {Theodor Hillebrand Dblpbiexfdia}; Nico Hellwege {Nico Hellwege Dblpbcjxhffi}; Steffen Paul {Steffen Paul Dblpfhxdej}; Dagmar Peters-Drolshagen {Dagmar Peters-Drolshagen Dblpbcjxhffd}
+Early failure prediction by using in-situ monitors: Implementation and application results | Ahmed Benhassain {Ahmed Benhassain Dblpbhjxdaej}; Florian Cacho {Florian Cacho Dblpeaxbbceh}; Vincent Huard {Vincent Huard Dblphaxfgch}; Lorena Anghel {Lorena Anghel Dblpbcxbadei}
+Ageing Impact on a High Speed Voltage Comparator with Hysteresis | Illani Mohd Nawi {Illani Mohd Nawi Dblpbidxfccc}; Basel Halak {Basel Halak Dblpdcxdgje}; Mark Zwolinski {Mark Zwolinski Dblpjjxcdha}
+Overview of Health Monitoring Techniques for Reliability | Abhijit K. Deb {Abhijit K. Deb Dblpaixdhca}; Bart Vermeulen {Bart Vermeulen Dblpahxfchc}; Luc van Dijk {Luc van Dijk Dblpbiexfdja}
+Static Aging Analysis Using 3-Dimensional Delay Library | Haider Abbas {Haider Abbas Dblpaexhedg}; Mark Zwolinski {Mark Zwolinski Dblpjjxcdha}; Basel Halak {Basel Halak Dblpdcxdgje}
+Workload Impact on BTI HCI Induced Aging of Digital Circuits: A System level Analysis | Ajith Sivadasan {Ajith Sivadasan Dblpbhjxdbgh}; Florian Cacho {Florian Cacho Dblpeaxbbceh}; Sidi Ahmed Benhassain {Ahmed Benhassain Dblpbhjxdaej}; Vincent Huard {Vincent Huard Dblphaxfgch}; Lorena Anghel {Lorena Anghel Dblpbcxbadei}
+LPVM: Low-Power Variation-Mitigant Adder Architecture Using Carry Expedition | Alireza Namazi {Alireza Namazi Dblpfixhffe}; Meisam Abdollahi {Meisam Abdollahi Dblpgcxjjee}

@@ -1,0 +1,21 @@
+# ReCPS 2026, held with DATE 2026
+# source: https://date26.date-conference.com/workshop/w01 (read 2026-12-22)
+# not found yet: the session chairs
+@session Keynote |
+@keynote Maxwait: A Generalized Mechanism for Distributed Time-Sensitive Systems | Edward A. Lee {Edward A. Lee Dblpidxieg}
+@session Research Paper Session 1 |
+Modeling and Simulation of Transformer-based Embodied Agentic AI Tasks on Heterogeneous Edge | Byeonggil Jun {Byeonggil Jun Dblpedixfgdj}; Deeksha Prahlad {Deeksha Prahlad Dblpeafxjcjc}; Mehdi Ghasemi {Mehdi Ghasemi Dblpdaxbaicgyd}; Hokeun Kim {Hokeun Kim Dblpcexddhh}
+Ensuring Deterministic Timing in a Federated GNSS Correction Pipeline with Lingua Franca | Tejeswini Jayaramareddy {Tejeswini Jayaramareddy Dblpeeaxedji}; Hokeun Kim {Hokeun Kim Dblpcexddhh}; Hoeseok Yang {Hoeseok Yang Dblpdfxfdej}
+A Greenhouse as a Cyber Physical Production System: Automatic Controller Synthesis with Integrated Crop Growth Models | Elia Brentarolli {Elia Brentarolli Dblpeebxgage}; Davide Quaglia {Davide Quaglia Dblpiaxegic}; Tiziano Villa {Tiziano Villa Dblpfcxfebd}; Luca Benvenuti {Luca Benvenuti Dblpigxfjai}; Michel A. Reniers {Michel A. Reniers Dblprxmichelareniers}
+Hybrid Proactive-Reactive DAG Scheduling in Cyber-Physical Systems Under Uncertainty | Georgios L. Stavrinides {Georgios L. Stavrinides Dblpjexhdjc}; Maria K. Michael {Maria K. Michael Dblpbaxcgdd}; Theocharis Theocharides {Theocharis Theocharides Dblpfjxdjdd}
+@session Research Paper Session 2 |
+Deterministic Reactive Co-Simulation of a Regenerative Active Suspension | Ruicong Ni {Ruicong Ni Dblpeeaxjcea}; Giovanni Pollo {Giovanni Pollo Dblpdfhxdfci}; Sara Vinco {Sara Vinco Dblpcfxhdff}
+Macros as Abstractions: Simplifying Code Generation for Lingua Franca | Tassilo Tanneberger {Tassilo Tanneberger Dblpddhxcgfa}; Erling Jellum {Erling Jellum Dblpdcjxdgfi}; Jeronimo Castrillon {Jeronimo Castrillon Dblpaexfdch}; Edward A. Lee {Edward A. Lee Dblpidxieg}
+Distributed Control Logic Validation through Lingua Franca | Pietro Turco {Pietro Turco Dblpeagxahgg}; Sebastiano Gaiardelli {Sebastiano Gaiardelli Dblpdaexjcij}; Enrico Fraccaroli {Enrico Fraccaroli Dblpbhaxachf}; Franco Fummi {Franco Fummi Dblpfaxcaij}
+xPPU-Frost: A Testbed for Evaluating Deterministic Industrial Automation Strategies | Samuele Santacà; Sebastiano Gaiardelli {Sebastiano Gaiardelli Dblpdaexjcij}; Franco Fummi {Franco Fummi Dblpfaxcaij}
+@session Demo Lightning Talks |
+@demo Drone Simulation using Operational Sensor Data with Lingua Franca | Pawan Kumar {Pawan Kumar Dblpfdxhhd}; Hokeun Kim {Hokeun Kim Dblpcexddhh}
+@demo Configurable Modeling and Simulation of Resilient Real-Time Scheduling | Hwisoo So {Hwisoo So Dblpbdcxibfc}; Hokeun Kim {Hokeun Kim Dblpcexddhh}
+@demo Time Bounded Integrity Enforcement for Trusted LLM Execution Using OP-TEE and Lingua Franca | Toluwalope Elugbaju; Matthew J. Pinnock; Chanhee Lee {Chanhee Lee Dblpjjxiiidyc}
+@demo Lingua Franca on the Patmos Processor | Ehsan Khodadad {Ehsan Khodadad Dblpcdaxfbfj}; Luca Pezzarossa {Luca Pezzarossa Dblpbiexfcei}; Martin Schoeberl {Martin Schoeberl Dblpcjxdaag}
+@demo Runtime Autonomous Driving Context Analysis using Vision Language Model and Lingua Franca | Manuel Branco Nardi; Daniel Avalos; George Zhao {George Zhao Dblpbeexedib}; Martina Ibanez Peredo; Chanhee Lee {Chanhee Lee Dblpjjxiiidyc}
