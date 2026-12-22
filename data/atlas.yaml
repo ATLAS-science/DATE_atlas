@@ -4,8 +4,8 @@ id: date                       # short id, lower case; ids of papers start with 
 short: DATE                    # short name shown on the page
 name: Design, Automation and Test in Europe
 edition_word: conference       # "workshop" or "symposium" or "conference"
-repo: https://github.com/ZeboZebo702/DATE_atlas
-site: https://zebozebo702.github.io/DATE_atlas/
+repo: https://github.com/ATLAS-science/DATE_atlas
+site: https://atlas-science.github.io/DATE_atlas/
 intro: >-
   Every circle is a person who wrote at least one paper at DATE (Design, Automation and Test in
   Europe), the large European conference on electronic design automation, held every year since 1998,

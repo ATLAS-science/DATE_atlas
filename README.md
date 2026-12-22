@@ -1,6 +1,6 @@
 # DATE Authors Atlas
 
-**Open the atlas: https://zebozebo702.github.io/DATE_atlas/**
+**Open the atlas: https://atlas-science.github.io/DATE_atlas/**
 
 A map of the people of **DATE (Design, Automation and Test in Europe)**, the large European
 conference on electronic design automation, held every year since 1998.
@@ -73,7 +73,7 @@ If dblp is wrong (one person split in two, or two people joined), the fix is a l
 ## One of several conference atlases
 
 This atlas is built with the same tools and the same data format as the other conference atlases
-(for example the [IWLS Authors Atlas](https://github.com/ZeboZebo702/IWLS_ATLAS)). Every build also writes
+(for example the [IWLS Authors Atlas](https://github.com/ATLAS-science/IWLS_ATLAS)). Every build also writes
 [`docs/exchange.json`](docs/exchange.json) in the shared format described in
 [`CONFERENCE-ATLAS.md`](CONFERENCE-ATLAS.md), so that a combined atlas can follow one person
 across conferences.
