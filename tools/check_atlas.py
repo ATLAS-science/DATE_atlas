@@ -9,9 +9,10 @@ It stops with a clear message at the first kind of problem it finds:
   no paper without authors, no empty name, no name with a stray comma;
 - data/people.yaml: every decision has ids, confidence and evidence.
 """
+import re
 import sys
 
-from atlas_lib import CONFIDENCE, DATA, PROGRAMS, config, load_yaml, name_key, parse_program, workshops
+from atlas_lib import CONFIDENCE, DATA, PROGRAMS, WORK_KINDS, config, load_yaml, name_key, parse_program, workshops
 
 problems = []
 
@@ -31,8 +32,12 @@ def check_workshops():
                 bad(f"workshops.yaml: no. {w.get('n')} has no field '{f}'")
         if w.get("n") != k:
             bad(f"workshops.yaml: entry {k} has n={w.get('n')} (expected {k})")
-        if k > 1 and w.get("year", 0) <= ws[k - 2].get("year", 0):
-            bad(f"workshops.yaml: year {w.get('year')} is not after {ws[k - 2].get('year')}")
+        if k > 1 and w.get("year", 0) < ws[k - 2].get("year", 0):
+            bad(f"workshops.yaml: year {w.get('year')} is before {ws[k - 2].get('year')}")
+        # host: the conference the edition was held inside (e.g. ismvl), or two conferences held together
+        # that share the event (e.g. "dsd seaa")
+        if "host" in w and not re.fullmatch(r"[a-z][a-z0-9-]*( [a-z][a-z0-9-]*)?", str(w["host"] or "")):
+            bad(f"workshops.yaml: {w.get('year')} has host '{w['host']}' (expected the short id of a conference atlas, e.g. ismvl, or two of them, e.g. 'dsd seaa')")
         if w.get("program"):
             named.add(w["program"])
             if not (PROGRAMS / w["program"]).exists():
@@ -51,8 +56,11 @@ def check_programs(named):
         except ValueError as e:
             bad(str(e))
             continue
-        if not any(it["kind"] in ("paper", "poster") for it in items):
-            bad(f"{name}: no papers")
+        if not any(it["kind"] in WORK_KINDS for it in items):
+            # a year whose papers are lost may keep only its talks, if the file says so in a "# GAP:" line
+            known_gap = "# GAP:" in path.read_text(encoding="utf-8")
+            if not (known_gap and any(it["kind"] != "session" for it in items)):
+                bad(f"{name}: no papers")
         head = path.read_text(encoding="utf-8").splitlines()[:3]
         if not any(line.startswith("# source:") for line in head):
             bad(f"{name}: the first lines must say '# source: <url> (fetched <date>)'")
