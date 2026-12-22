@@ -1,0 +1,44 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Most people here are dblp people (tools/import_workshops.py writes their dblp ids),
+# so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:alessio-fagioli-dblpbedxeiahyc, dblp: "143/4807-2"}
+  - {id: name:alexander-b-romanovsky-dblprxalexanderbromanovsky, dblp: "r/AlexanderBRomanovsky"}
+  - {id: name:alexandre-yakovlev-dblpidxeidh, dblp: "83/4837"}
+  - {id: name:alexei-iliasov-dblpbbxefhj, dblp: "11/4579"}
+  - {id: name:andre-leschke-dblpbccxfadh, dblp: "122/5037"}
+  - {id: name:andrey-mokhov-dblpfixdbff, dblp: "58/3155"}
+  - {id: name:ashur-rafiev-dblpfcxdfa, dblp: "52/350"}
+  - {id: name:benjamin-vedder-dblpbcexcica, dblp: "124/2820"}
+  - {id: name:bernhard-rumpe-dblprxbernhardrumpe, dblp: "r/BernhardRumpe"}
+  - {id: name:daisuke-fujimoto-dblpigxcdgc, dblp: "86/2362"}
+  - {id: name:daniel-cesarini-dblpbbhxfche, dblp: "117/5274"}
+  - {id: name:delf-block-dblpbedxehgc, dblp: "143/4762"}
+  - {id: name:fei-xia-dblphjxbaibyb, dblp: "79/1081-1"}
+  - {id: name:jean-luc-danger-dblpfcxegij, dblp: "52/4689"}
+  - {id: name:jonny-vinter-dblphhxbddf, dblp: "77/1335"}
+  - {id: name:jorgen-hansson-dblphxjorgenhansson, dblp: "h/JorgenHansson"}
+  - {id: name:krishnan-srinivasarengan-dblpbdfxaffb, dblp: "135/0551"}
+  - {id: name:luca-cassano-dblpedxbadbd, dblp: "43/10313"}
+  - {id: name:m-girish-chandra-dblpjbxfdid, dblp: "91/5383"}
+  - {id: name:magnus-jonsson-dblpgcxggfc, dblp: "62/6652"}
+  - {id: name:makoto-nagata-dblpjfxcacj, dblp: "95/2029"}
+  - {id: name:marco-avvenuti-dblpigxdcfc, dblp: "86/3252"}
+  - {id: name:md-abdullah-al-mamun-dblpbedxehbcyb, dblp: "143/4712-1"}
+  - {id: name:peter-kourzanov-dblphixdje, dblp: "78/394"}
+  - {id: name:shivam-bhasin-dblpjexhidh, dblp: "94/7837"}
+  - {id: name:sonke-heeren-dblpbedxehhf, dblp: "143/4775"}
+  - {id: name:stefan-kuhnel-dblpbedxehdc, dblp: "143/4732"}
+  - {id: name:tarik-graba-dblpedxgdce, dblp: "43/6324"}
+  - {id: name:thomas-arts-dblpaxtarts, dblp: "a/TArts"}
+  - {id: name:vladislavs-serebro-dblpbedxegje, dblp: "143/4694"}
+  - {id: name:y-g-goutam-dblpbdfxacgb, dblp: "135/0261"}
+  - {id: name:yves-mathieu-dblpgexbjbc, dblp: "64/1912"}

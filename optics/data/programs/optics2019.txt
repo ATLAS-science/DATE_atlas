@@ -1,0 +1,39 @@
+# OPTICS 2019 (5th OPTICS), held with DATE 2019
+# source: https://date19.date-conference.com/conference/workshop-w01 (read 2026-12-22)
+# not found yet: the session chairs, and the last authors of the posters with more than three authors
+@session From system level simulations to silicon photonic circuit fabrication |
+@keynote EPDA for EPSoC design: From co-simulation to photonic circuit generators | Vladimir Stojanovic {Vladimir Stojanovic Dblpbhxgjdh}
+@invited MPW services for Photonics & ICs prototyping | Jean-Christophe Crébier {Jean-Christophe Crébier Dblpibxcc}
+@session Silicon Photonics for on-chip interconnects, IO and computing |
+@invited 3 µm and 12 µm SOI platforms for optical interconnects and I/O coupling | Timo Aalto {Timo Aalto Dblpfixcjde}
+@invited Electronics-photonics integration in advanced CMOS platforms using a photonics module: a transceiver application in 65 nm bulk CMOS | Fabio Pavanello {Fabio Pavanello Dblpbhhxeahd}
+@invited Advancing silicon photonics for traditional and novel computing paradigms | Bert Jan Offrein {Bert Jan Offrein Dblpacxccdj}
+@invited Integrated Optical Neural Networks Exploiting Light Speed Approximate Parallel Multipliers | Jun Shiomi {Jun Shiomi Dblpbgaxbfif}
+@session Poster Presentation (session 1) |
+@poster Design Automation for Wavelength-Routed Optical NoCs | Tsun-Ming Tseng {Tsun-Ming Tseng Dblpgfxidfi}; Ulf Schlichtmann {Ulf Schlichtmann Dblpahxgieb}
+@poster High-Radix Nonblocking Integrated Optical Switching Fabric for Data Center | Zhifei Wang {Zhifei Wang Dblphfxhadc}; Jiang Xu {Jiang Xu Dblpcaxedjgyb}; Peng Yang {Peng Yang Dblpfhxfeedyd}
+@poster Integrated spiking nanolaser | Maxime Delmulle; Sylvain Combrié {Sylvain Combrié Dblpddcxajde}; Fabrice Raineri {Fabrice Raineri Dblpciexicii}; Alfredo De Rossi {Alfredo De Rossi Dblpciexibgc}
+@poster RSON: an Inter/Intra-Chip Silicon Photonic Network for Rack-Scale Computing Systems | Peng Yang {Peng Yang Dblpfhxfeedyd}; Zhifei Wang {Zhifei Wang Dblphfxhadc}; Zhehui Wang {Zhehui Wang Dblpagxjjib}; Jiang Xu {Jiang Xu Dblpcaxedjgyb}
+@poster Hardware Emulation Platform of Optical Network-on-Chip | Lucien Del Bosque; Ian O'Connor {Ian O'Connor Dblpaexbcji}; Sébastien Le Beux {Sébastien Le Beux Dblpeexbcdi}
+@poster BOSIM: Holistic Optical Switch Models for Silicon Photonic Networks | Xuanqi Chen {Xuanqi Chen Dblpbihxaihg}; Zhifei Wang {Zhifei Wang Dblphfxhadc}; Yi-Shing Chang {Yi-Shing Chang Dblpddxdgif}
+@poster Stochastic Computing with Integrated Optics | Hassnaa El-Derhalli {Hassnaa El-Derhalli Dblpcdixbefa}; Sébastien Le Beux {Sébastien Le Beux Dblpeexbcdi}; Sofiène Tahar {Sofiène Tahar Dblpjixcafj}
+@session New Devices for New Architectures |
+@invited Recent advances in silicon photonics | Laurent Vivien {Laurent Vivien Dblpbjgxebai}
+@invited Mode division multiplexing for optical networks on chip - potential and limitations | Christophe Peucheret {Christophe Peucheret Dblpafxegfh}
+@invited III-V semiconductor on silicon nanodevices for high performance computing | Fabrice Raineri {Fabrice Raineri Dblpciexicii}
+@invited Hardware-software Co-design of Optical Neural Networks | Zheng Zhao {Zheng Zhao Dblphfxggiayd}; Zhoufeng Ying {Zhoufeng Ying Dblpcbcxhehd}; Ray T. Chen {Ray T. Chen Dblpfdxedbi}; David Z. Pan {David Z. Pan Dblppxdavidzhigangpan}
+@session Poster presentation (session 2) |
+@poster FODON: Ultra-High-Radix Low-Loss Optical Switching Fabric | Zhifei Wang {Zhifei Wang Dblphfxhadc}; Zhehui Wang {Zhehui Wang Dblpagxjjib}; Jiang Xu {Jiang Xu Dblpcaxedjgyb}
+@poster All-optical sampling with hybrid III-V on Silicon nano-resonators for photonic computing | Léa Constans {Léa Constans Dblpciexibgb}; Sylvain Combrié {Sylvain Combrié Dblpddcxajde}; Fabrice Raineri {Fabrice Raineri Dblpciexicii}; Alfredo De Rossi {Alfredo De Rossi Dblpciexibgc}
+@poster MOCA: an Inter/Intra-Chip Optical Network for Memory | Zhehui Wang {Zhehui Wang Dblpagxjjib}; Jiang Xu {Jiang Xu Dblpcaxedjgyb}; Zhifei Wang {Zhifei Wang Dblphfxhadc}
+@poster Enabling System-Level Design with Optical Networks-On-Chip Through Architecture Integration and Topology Synthesis | Zhehui Wang {Zhehui Wang Dblpagxjjib}; Jiang Xu {Jiang Xu Dblpcaxedjgyb}; Zhifei Wang {Zhifei Wang Dblphfxhadc}
+@poster Quantitative Analysis of Optical/Electrical Interconnects and Optical-Electrical Interfaces | Mahdi Tala {Mahdi Tala Dblpbihxaihc}; Maddalena Nonato {Maddalena Nonato Dblpjdxjdf}; Oliver Schrape {Oliver Schrape Dblpfaxjabg}
+@poster Light Up your Many Core | Zhehui Wang {Zhehui Wang Dblpagxjjib}; Jiang Xu {Jiang Xu Dblpcaxedjgyb}; Zhifei Wang {Zhifei Wang Dblphfxhadc}
+@poster Crosstalk Noise Reduction through Adaptive Power Control in Inter/Intra-Chip Optical Networks | Clément Zrounba {Clément Zrounba Dblpdcexfbca}; Sébastien Le Beux {Sébastien Le Beux Dblpeexbcdi}; Ian O'Connor {Ian O'Connor Dblpaexbcji}
+@session Toward large scale on-chip optical interconnects |
+@invited Designing large-scale photonic integrated circuits | Umar Khan {Umar Khan Dblpdjxja}
+@invited EDA for WRONoCs: From Topology to Physical Design, and Breaking Down Barriers | Ulf Schlichtmann {Ulf Schlichtmann Dblpahxgieb}
+@invited A System-Level Perspective on Silicon Photonic Network-on-Chips | Aditya Narayan {Aditya Narayan Dblpccexajge}
+@invited ONoCs: from offline optimization to run time adaptability | Cédric Killian {Cédric Killian Dblpajxjadc}
+@session Panel | Davide Bertozzi {Davide Bertozzi Dblpeixfdja}
+@panel Bringing on-chip optical interconnects into the real world | Davide Bertozzi {Davide Bertozzi Dblpeixfdja} [moderator]; Ian O'Connor {Ian O'Connor Dblpaexbcji}; Yvain Thonnart {Yvain Thonnart Dblpafxbbhh}; Laurent Vivien {Laurent Vivien Dblpbjgxebai}; Vladimir Stojanovic {Vladimir Stojanovic Dblpbhxgjdh}

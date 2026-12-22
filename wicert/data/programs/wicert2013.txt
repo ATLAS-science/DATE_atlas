@@ -1,0 +1,23 @@
+# WICERT 2013 (1st WICERT), held with DATE 2013
+# source: https://past.date-conference.com/date13/conference/workshop-w8 (read 2026-12-22)
+@session Keynote 1 |
+@keynote MULCORS - The Use of MULticore proCessORs in airborne Systems. Project EASA.2011.OP.30 | Marc Gatti {Marc Gatti Dblpeexbbbfi}; Guy-Andre Berthon
+@session Mixed-criticality HW/SW platforms | Rolf Ernst {Rolf Ernst Dblpexrolfernst}
+Isolation of Cores | Claus Stellwag {Claus Stellwag Dblpbggxjcbf}; Swapnil Gandhi {Swapnil Gandhi Dblpcggxgbaj}; Thorsten Rosenthal
+Open platform for mixed-criticality applications | Miguel Méndez; José Luis Gutiérrez Rivas {José Luis Gutiérrez Rivas Dblpbdbxddfe}; David Fernández García-Valdecasas; Javier Díaz Alonso {Javier Díaz Alonso Dblphdxhjeg}
+Servosystem control for theatre stage equipment | Pavel Zemcik {Pavel Zemcik Dblpgjxddjc}; Jiri Sevcovic; Pavol Korcek {Pavol Korcek Dblpddxbadgj}; Michal Kajan {Michal Kajan Dblpjdxiifg}; Josef Strnadel {Josef Strnadel Dblpaixeiei}
+@session Certification on aerospace, automotive and automation industries with mixed-criticality | Uwe Kremer
+Hardware and Software Support for Mixed-Criticality Multicore Systems | Glenn Farrall {Glenn Farrall Dblpbccxggfc}; Claus Stellwag {Claus Stellwag Dblpbggxjcbf}; Jonas Diemer {Jonas Diemer Dblpijxhdfi}; Rolf Ernst {Rolf Ernst Dblpexrolfernst}
+IFCIMA - Incremental Functional Certification on Integrated Modular Avionics (IMA) | Franck Aimé {Franck Aimé Dblpbgixcgef}
+Impact of multicore platforms in hardware and software certification | Risto Nevalainen {Risto Nevalainen Dblpecxccie}; Uwe Kremer; Oscar Slotosch {Oscar Slotosch Dblpjgxhfh}; Dragos Truscan {Dragos Truscan Dblpifxdjhj}; Vicky Wong {Vicky Wong Dblphaxgach}
+@session Keynote 2 |
+@keynote Industrial practice on mixed-criticality engineering and certification in the aerospace industry | Ondrej Kotaba
+@session Methods and tools for cost-effective certification of safety critical systems | Huáscar Espinoza {Huáscar Espinoza Dblpaexejdb}
+Methods and tools for reducing certification costs of mixed-criticality applications on multi-core platforms: the RECOMP approach | Paul Pop {Paul Pop Dblpdcxcbaf}; Leonidas Tsiopoulos {Leonidas Tsiopoulos Dblpcfxgigf}; Sebastian Voss {Sebastian Voss Dblpjhxcfa}; Oscar Slotosch {Oscar Slotosch Dblpjgxhfh}; Christoph Ficek; Ulrik Nyman {Ulrik Nyman Dblpiaxeeb}; Alejandra Ruiz Lopez {Alejandra Ruiz Dblpcadxjjdb}
+Towards Model-Driven Engineering for Mixed-Criticality Systems: MultiPARTES Approach | Alejandro Alonso {Alejandro Alonso Dblpcbxcdgfyb}; Christophe Jouvray {Christophe Jouvray Dblphfxfedj}; Salvador Trujillo {Salvador Trujillo Dblpajxebea}; Miguel A. de Miguel {Miguel A. de Miguel Dblpifxhacd}; Cyril Grepet {Cyril Grepet Dblpddxedfa}; José E. Simó {José E. Simó Dblpgaxidhb}
+Multicore In Real-Time Systems - Temporal Isolation Challenges Due To Shared Resources | Ondrej Kotaba; Michael Paulitsch {Michael Paulitsch Dblphjxddif}; Stefan Petters {Stefan Petters Dblpbhxbbagc}; Henrik Theiling {Henrik Theiling Dblpbcxdbjd}; Jan Nowotsch {Jan Nowotsch Dblphfxbbfcd}
+@session Demonstrators and Posters | Simon Brewerton {Simon Brewerton Dblpceixdgdg}
+@poster Mixed-Critical Multi-Processor Motor Controller with Capabilities for Runtime Update of Software | Simon Holmbacka {Simon Holmbacka Dblpcdxbaded}; José Luis Gutiérrez Rivas {José Luis Gutiérrez Rivas Dblpbdbxddfe}; Miguel Méndez
+@poster RECOMP Demonstration of Mixed-Criticality Approach | Claus Stellwag {Claus Stellwag Dblpbggxjcbf}; Natalia Willey; Swapnil Gandhi {Swapnil Gandhi Dblpcggxgbaj}; Thorsten Rosenthal
+@poster Emergency Shutdown System Demonstrator | Anton Hattendorf {Anton Hattendorf Dblpiexifhe}; Sebastian Voss {Sebastian Voss Dblpjhxcfa}
+@poster Tools for Compliance Management and Compositional Safety Assurance | Alejandra Ruiz {Alejandra Ruiz Dblpcadxjjdb}; Huáscar Espinoza {Huáscar Espinoza Dblpaexejdb}

@@ -1,0 +1,32 @@
+# eARTS 2022, held with DATE 2022
+# source: https://date22.date-conference.com/workshop/w01 (read 2026-12-22)
+# not found yet: the co-authors of the papers (only the speakers are named)
+@session Opening | Paolo Bernardi {Paolo Bernardi Dblpgbxhiyc}; Yervant Zorian {Yervant Zorian Dblpaixdjhc}; Riccardo Cantoro {Riccardo Cantoro Dblpbfdxaace}; Wim Dobbelaere {Wim Dobbelaere Dblpbeixbigd}
+@keynote From combustion towards electrical cars | Riccardo Groppo {Riccardo Groppo Dblpcjexefga}
+@session Technical Session 1: Applications, Machine Learning, and System-level Test |
+Towards Fast and Efficient Scenario Generation for Autonomous Vehicles | Haolan Liu {Haolan Liu Dblpcedxhcdg}
+Deep Learning based Driver Model and Fault Detection for Automated Racecar System Testing | Yousef Abdulhammed
+Unsupervised Clustering of Acoustic Emission Signals for Semiconductor Thin Layer Crack Detection and Damage Event Interpretation | Sarah Seifi {Sarah Seifi Dblpdejxhghc}
+Online Scheduling of Memory BISTs Execution at Real-Time Operating-System Level | Paolo Bernardi {Paolo Bernardi Dblpgbxhiyc}
+@session Invited Session 1: Design-for-dependability for AI hardware accelerators in the edge | Haralampos-G. Stratigopoulos {Haralampos-G. Stratigopoulos Dblpbbxeab}
+@invited Fault Tolerance of Neural Network Hardware Accelerators for Autonomous Driving | Adrian Evans {Adrian Evans Dblpbfxeibh}
+@invited Exploiting Approximate Computing for Efficient and Reliable Convolutional Neural Networks | Alberto Bosio {Alberto Bosio Dblpgcxbead}
+@invited Reliability Assessment and Fault Tolerance of Spiking Neural Network Hardware Accelerators | Haralampos-G. Stratigopoulos {Haralampos-G. Stratigopoulos Dblpbbxeab}
+@session Technical Session 2: Testing | Melanie Schillinsky
+Perception and Reality Check into V-stress for Screening Defective Parts in Automotive Reliability | Lieyi Sheng {Lieyi Sheng Dblpcjbxgcci}
+Power Cycling Body Diode Current Flow on SiC MOSFET Device | Giovanni Corrente {Giovanni Corrente Dblpddaxdhie}
+Reducing Routing Overhead Using Natural Loops | Tobias Kilian {Tobias Kilian Dblpcidxgffg}
+A Novel Method for Discovering Electrically Equivalent Defects in Analog/Mixed-Signal Circuits | Mayukh Bhattacharya {Mayukh Bhattacharya Dblpefxbhgh}
+@session Technical Session 3: Reliability and Safety | Michelangelo Grosso {Michelangelo Grosso Dblpigxgcia}
+Improving Instruction Cache Memory Reliability under Real-Time Constraints | Fabien Bouquillon {Fabien Bouquillon Dblpcdixabjd}
+Common Data Language Connecting HTOL Testing to In-Field Use | Marc Hutner {Marc Hutner Dblpccaxeeci}
+Efficient Use of On-Line LogicBIST to Achieve ASIL B in a GPU IP | Lee Harrison {Lee Harrison Dblpccexjdci}
+Verification and Validation of Safety Element out of Context | Shivakumar Chonnad {Shivakumar Chonnad Dblpcdexacaa}
+@session Embedded Tutorial | Oscar Ballan {Oscar Ballan Dblpfcxbaafd}
+@talk IEEE P2851 advancements | Bernhard Bauer {Bernhard Bauer Dblpebaxchheyd}; Meirav Nitzan {Meirav Nitzan Dblpdcixecef}
+@session Invited Session 2: The challenges of reaching zero defect and functional safety - and how the EDA industry tackles them | Daniel Tille {Daniel Tille Dblpgexfchj}
+@invited Automated Solutions for Safety and Security Vulnerabilities | Teo Cupaiuolo {Teo Cupaiuolo Dblpdjxibja}
+@invited Functional Safety: An EDA Perspective | Alessandra Nardi {Alessandra Nardi Dblpdgxdbda}
+@invited The Zero Defect Goal for Automotive ICs | Lee Harrison {Lee Harrison Dblpccexjdci}
+@session Panel | Wim Dobbelaere {Wim Dobbelaere Dblpbeixbigd}
+@panel What are the limitations of EDA tools with respect to zero defects and FuSa? | Davide Appello {Davide Appello Dblpghxbcfa} [organizer]; Antonio Priore; Georges Gielen {Georges Gielen Dblphbxdbij}; Chen He; Mauro Pipponzi {Mauro Pipponzi Dblpgjxgbbb}; Vladimir Zivkovic {Vladimir Zivkovic Dblpcehxfcha}; Om Ranjan {Om Ranjan Dblpbdhxhiih}

@@ -1,0 +1,12 @@
+edition,year,kind,title,people,session,track,programme
+1,2016,paper,Design-Reliability Flow and Advanced Models Address IC-Reliability Issues,Mohamed Selim; Eric Jeandeau; Cyril Desclèves,,,ermavss2016.txt
+1,2016,paper,Cross-Layer Approaches for an Aging-Aware Design Space Exploration for Microprocessors,Fabian Oboril; Mehdi Baradaran Tahoori,,,ermavss2016.txt
+1,2016,paper,NBTI Lifetime Evaluation and Extension in Instruction Caches,Shengyu Duan; Basel Halak; Rick Wong; Mark Zwolinski,,,ermavss2016.txt
+1,2016,paper,Approximating Standard Cell Delay Distributions by Reformulating the Most Probable Failure Point,Dimitrios Rodopoulos; Philippe Roussel; Francky Catthoor; Yiannakis Sazeides; Dimitrios Soudris,,,ermavss2016.txt
+1,2016,paper,Reliability-aware design method for CMOS circuits,Theodor Hillebrand; Nico Hellwege; Steffen Paul; Dagmar Peters-Drolshagen,,,ermavss2016.txt
+1,2016,paper,Early failure prediction by using in-situ monitors: Implementation and application results,Sidi Ahmed Benhassain; Florian Cacho; Vincent Huard; Lorena Anghel,,,ermavss2016.txt
+1,2016,paper,Ageing Impact on a High Speed Voltage Comparator with Hysteresis,Illani Mohd Nawi; Basel Halak; Mark Zwolinski,,,ermavss2016.txt
+1,2016,paper,Overview of Health Monitoring Techniques for Reliability,Abhijit K. Deb; Bart Vermeulen; Luc van Dijk,,,ermavss2016.txt
+1,2016,paper,Static Aging Analysis Using 3-Dimensional Delay Library,Haider Abbas; Mark Zwolinski; Basel Halak,,,ermavss2016.txt
+1,2016,paper,Workload Impact on BTI HCI Induced Aging of Digital Circuits: A System level Analysis,Ajith Sivadasan; Florian Cacho; Sidi Ahmed Benhassain; Vincent Huard; Lorena Anghel,,,ermavss2016.txt
+1,2016,paper,LPVM: Low-Power Variation-Mitigant Adder Architecture Using Carry Expedition,Alireza Namazi; Meisam Abdollahi,,,ermavss2016.txt

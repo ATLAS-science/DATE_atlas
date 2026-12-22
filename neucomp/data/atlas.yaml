@@ -1,0 +1,24 @@
+# Settings of the NeuComp atlas. The workshop was held only together with DATE, so it has no
+# repository of its own: it lives in the folder neucomp/ of the DATE atlas, and its page is docs/neucomp/
+# (build: ATLAS_SUB=neucomp). Made by tools/import_workshops.py.
+id: neucomp
+short: "NeuComp"
+name: "International Workshop on Neuromorphic and Brain-Based Computing Systems"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/DATE_atlas
+site: https://atlas-science.github.io/DATE_atlas/neucomp/
+intro: >-
+  Every circle is a person who gave a paper, a poster or a talk at NeuComp, the International Workshop on Neuromorphic and Brain-Based Computing Systems:
+  a workshop on computers that work like a brain: many small and slow parts, joined by a very large number of links.
+  It was held together with DATE, the conference Design, Automation and Test in Europe,
+  in 2013, 2015, and had its own organizers and its own poster session.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The authors have the ids of dblp, the computer science bibliography, where dblp knows them.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: 2013: the session chairs; 2015: the posters and the session chairs.
+talks_note: >-
+  Keynotes, invited talks and panels are shown with a label and counted apart from the papers; turn them
+  off in the list “Show”.

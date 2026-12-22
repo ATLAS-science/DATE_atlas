@@ -1,0 +1,24 @@
+# Settings of the OPTICS atlas. The workshop was held only together with DATE, so it has no
+# repository of its own: it lives in the folder optics/ of the DATE atlas, and its page is docs/optics/
+# (build: ATLAS_SUB=optics). Made by tools/import_workshops.py.
+id: optics
+short: "OPTICS"
+name: "International Workshop on Optical/Photonic Interconnects for Computing Systems"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/DATE_atlas
+site: https://atlas-science.github.io/DATE_atlas/optics/
+intro: >-
+  Every circle is a person who gave a paper, a poster or a talk at OPTICS, the International Workshop on Optical/Photonic Interconnects for Computing Systems:
+  a workshop on computers whose parts talk to each other by light instead of electric current.
+  It was held together with DATE, the conference Design, Automation and Test in Europe,
+  in 2015-2019, and had its own organizers and its own call for posters.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The authors have the ids of dblp, the computer science bibliography, where dblp knows them.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: 2019: the session chairs, and the last authors of the posters with more than three authors.
+talks_note: >-
+  Keynotes, invited talks and panels are shown with a label and counted apart from the papers; turn them
+  off in the list “Show”.

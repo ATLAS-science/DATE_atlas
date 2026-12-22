@@ -1,0 +1,12 @@
+# MiFi 2015 (1st MiFi), held with DATE 2015
+# source: https://past.date-conference.com/date15/conference/workshop-w01 (read 2026-12-22)
+@session Session 1: Performance and power models of parallel systems | Kees Goossens {Kees Goossens Dblpgxkeesgoossens}
+@keynote Empowering mixed-critical system engineers in the dark silicon era: Towards power, temperature and aging analysis of heterogeneous MPSoCs at system-level | Kim Grüttner {Kim Grüttner Dblphgxbdcj}
+Power-proportional modelling fidelity | Ashur Rafiev {Ashur Rafiev Dblpfcxdfa}; Fei Xia {Fei Xia Dblphjxbaibyb}; Alexei Iliasov {Alexei Iliasov Dblpbbxefhj}; Rem Gensh {Rem Gensh Dblpbgbxiajc}; Ali Aalsaud {Ali Aalsaud Dblpbhexbbgd}; Alexander B. Romanovsky {Alexander B. Romanovsky Dblprxalexanderbromanovsky}; Alex Yakovlev {Alex Yakovlev Dblpidxeidh}
+Implementation-Aware Buffer-Throughput Tradeoff in Embedded Stream Applications | Kamyar Mirzazad Barijough {Kamyar Mirzazad Barijough Dblpbgdxaace}; Matin Hashemi {Matin Hashemi Dblpghxddga}; Volodymyr Khibin {Volodymyr Khibin Dblpbgbxbhag}; Soheil Ghiasi {Soheil Ghiasi Dblpggxcbjd}
+@session Session 2: SoC design-flows for fast platform prototyping | Eugenio Villar {Eugenio Villar Dblphixfgic}
+SimSoC: A Fast Proven Faithful Full System Virtual Prototyping Framework | Vania Joloboff {Vania Joloboff Dblpcixbjjj}; Jean-François Monin {Jean-François Monin Dblpjexbcbd}; Xiaomu Shi {Xiaomu Shi Dblpbexbacgc}
+A Composable and Predictable MPSoC Design Flow for Multiple Real-Time Applications | Seyed-Hosein Attarzadeh-Niaki {Seyed-Hosein Attarzadeh-Niaki Dblpeaxchjb}; Ekrem Altinel; Martijn Koedam {Martijn Koedam Dblpihxbaejb}; Anca Molnos {Anca Molnos Dblpfjxdbei}; Ingo Sander {Ingo Sander Dblpcbxbcfh}; Kees Goossens {Kees Goossens Dblpgxkeesgoossens}
+@session Session 3: Verification and implementation of embedded systems from high-level models | Vania Joloboff {Vania Joloboff Dblpcixbjjj}
+@keynote Building Faithful High-level Models and Performance Evaluation of Embedded System | Saddek Bensalem {Saddek Bensalem Dblpabxfgce}
+Analysis and Implementation of Embedded System Mode | Bojan Nokovic {Bojan Nokovic Dblpbfaxaica}; Emil Sekerinski {Emil Sekerinski Dblpcgxfebc}

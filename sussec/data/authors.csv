@@ -1,0 +1,17 @@
+person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:apostolos-p-fournaris-dblpidxegcc,Apostolos P. Fournaris,,1,0,0,0,0,0,1,2022,2022,2022,0,0,high,one spelling of the name
+name:harishma-boyapally-dblpbjfxibcf,Harishma Boyapally,,1,0,0,0,0,0,0,2022,2022,2022,0,1,high,one spelling of the name
+name:kanad-basu-dblpaixbdda,Kanad Basu,,1,0,0,0,0,0,0,2022,2022,2022,0,2,high,one spelling of the name
+name:md-masoom-rabbani-dblpcacxjaad,Md Masoom Rabbani,,1,0,0,0,0,0,0,2022,2022,2022,0,3,high,one spelling of the name
+name:nikolaos-athanasios-anagnostopoulos-dblpbhhxcchd,Nikolaos Athanasios Anagnostopoulos,,1,0,0,0,0,0,0,2022,2022,2022,0,4,high,one spelling of the name
+name:owen-millwood-dblpcidxdbai,Owen Millwood,,1,0,0,0,0,0,0,2022,2022,2022,0,5,high,one spelling of the name
+name:elif-bilge-kavun-dblpaaxifgj,Elif Bilge Kavun,,0,0,0,0,0,1,1,2022,2022,2022,0,-1,medium,"speaker or session chair only, known by name"
+name:francesco-regazzoni-dblpdbxbeijyb,Francesco Regazzoni,,0,0,0,0,0,1,1,2022,2022,2022,0,-1,medium,"speaker or session chair only, known by name"
+name:ilia-polian-dblpjexeffc,Ilia Polian,,0,0,0,0,0,1,1,2022,2022,2022,0,-1,medium,"speaker or session chair only, known by name"
+name:david-bol-dblpiixghh,David Bol,,0,0,0,0,0,1,0,2022,2022,2022,0,-1,medium,"speaker or session chair only, known by name"
+name:jan-tobias-muhlberg-dblpiexeaee,Jan Tobias Mühlberg,,0,0,0,0,0,1,0,2022,2022,2022,0,-1,medium,"speaker or session chair only, known by name"
+name:marc-stottinger-dblpggxhjbd,Marc Stöttinger,,0,0,0,0,0,1,0,2022,2022,2022,0,-1,medium,"speaker or session chair only, known by name"
+name:paola-grosso-dblpfaxdcbi,Paola Grosso,,0,0,0,0,0,1,0,2022,2022,2022,0,-1,medium,"speaker or session chair only, known by name"
+name:ruggero-susella-dblpahxibfb,Ruggero Susella,,0,0,0,0,0,1,0,2022,2022,2022,0,-1,medium,"speaker or session chair only, known by name"
+name:subhadeep-banik-dblpcaxdajd,Subhadeep Banik,,0,0,0,0,0,0,1,2022,2022,2022,0,-1,medium,"speaker or session chair only, known by name"
+name:yuri-demchenko-dblpjfxcaba,Yuri Demchenko,,0,0,0,0,0,1,0,2022,2022,2022,0,-1,medium,"speaker or session chair only, known by name"

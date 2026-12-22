@@ -1,0 +1,31 @@
+# 3D Integration 2014, held with DATE 2014
+# source: https://past.date-conference.com/date14/conference/workshop-w5 (read 2026-12-22)
+@session Special Session: Reliability and Thermal issues in 3D ICs |
+@talk Overview of 3D-Reliability Research in Imec | Kristof Croes {Kristof Croes Dblpbixbjff}
+@talk Advanced Failure Analysis Techniques for 3D Packages | Frank Altmann {Frank Altmann Dblpbbjxiedh}
+@talk Research Directions on Thermal Impact of 3D Assembly | M. Haykel Ben Jamaa {M. Haykel Ben Jamaa Dblpiixcaed}
+@session Opening | Paul D. Franzon {Paul D. Franzon Dblpfxpauldfranzon}
+@keynote 3D Technology – Key Enabler for 3D Heterogeneous Integration | M. Jürgen Wolf
+@session Invited Talk and Panel |
+@invited Heterogeneous Sensor Integration; Increased Technology Readiness Level | Maaike Visser {Maaike Visser Dblpcbaxdegc}
+@panel Are Slow Standardization and CAD-Tool Development Hindering the Progress of 3D IC Design and Integration? | Françoise Von Trapp [moderator]; Brandon Wang {Brandon Wang Dblpbccxehjf}; Jürgen Schlöffel {Jürgen Schlöffel Dblpcfxfheg}; Makoto Nagata {Makoto Nagata Dblpjfxcacj}; Mustafa Badaroglu {Mustafa Badaroglu Dblpacxegjf}
+@session Technology and Design Challenges for 3D ICs | Thomas Thärigen
+Integration of Through-Silicon Vias in a High Performance BiCMOS Technology for RF-Grounding and 3D-Integration | Matthias Wietstruck {Matthias Wietstruck Dblpcahxajef}; Mehmet Kaynak {Mehmet Kaynak Dblpbcixbgfd}; Steffen Marschmeyer {Steffen Marschmeyer Dblpdbxbahbb}; Kai Zoschke {Kai Zoschke Dblpbcxbaabd}; Bernd Tillack {Bernd Tillack Dblpgdxbacfe}
+2.5D & 3D Technologies require Innovative Lithography Solutions | Klaus Ruhmer; Philippe Cochet; Roger McCleary
+3D Wirebondless IGBT Module for High Power Applications | Z. Y. Gao; Y. X. Ren; Y. C. Lee; H. L. Yiu; X. Q. Shi
+Towards Trustworthy NoC-Based 3D-MPSoCs | Johanna Sepúlveda {Johanna Sepúlveda Dblpijxiiid}; Guy Gogniat {Guy Gogniat Dblpjgxhacj}; Marius Strum {Marius Strum Dblpjjxfhdc}
+A TSV-Property-aware Synthesis Method for Application Specific 3D-NoCs | Felix Miller {Felix Miller Dblpbcdxiaca}; Thomas Wild {Thomas Wild Dblpbfxehgg}; Andreas Herkersdorf {Andreas Herkersdorf Dblpgcxfjii}; Vladimir Todorov {Vladimir Todorov Dblpjdxdici}; Daniel Mueller-Gritschneder {Daniel Mueller-Gritschneder Dblpjgxibii}; Ulf Schlichtmann {Ulf Schlichtmann Dblpahxgieb}
+@session Test and Thermal Challenges for 3D ICs | Basel Halak {Basel Halak Dblpdcxdgje}
+Design, Test Generation, Processing, and Pre- and Post-Bond Measurement Results of a 3D-DfT Demonstrator Chip Stack | Erik Jan Marinissen {Erik Jan Marinissen Dblpbbxeedi}; Bart De Wachter {Bart De Wachter Dblpehxbache}; Stephen O'Loughlin {Stephen O'Loughlin Dblpbfjxbcih}; Sergej Deutsch {Sergej Deutsch Dblpehxbagjg}; Christos Papameletis {Christos Papameletis Dblpbfxjabh}; Tobias Burgherr {Tobias Burgherr Dblpbfjxbcff}
+Power and DFT Aware Partitioning for 3D-SOCs | Amit Kumar {Amit Kumar Dblpbebxecjdye}; Sudhakar M. Reddy {Sudhakar M. Reddy Dblprxsudhakarmreddy}
+System Level Thermal Modelling for 3D IC: A Memory-on-Logic 3D Test Case Study | Cristiano Santos {Cristiano Santos Dblpiexdhdc}; Pascal Vivet {Pascal Vivet Dblpbdxgjde}; Denis Dutoit {Denis Dutoit Dblpifxjjee}; Philippe Garrault {Philippe Garrault Dblpbdjxgdfh}; Nicolas Peltier {Nicolas Peltier Dblpiexfcib}; Ricardo Reis {Ricardo Reis Dblprxradaluzreis}
+Thermal Power Plane enabling Dual-Side Electrical Interconnects supporting High-Performance Chip Stacking | Thomas Brunschwiler {Thomas Brunschwiler Dblpbjxhjde}; Stefano Oggioni {Stefano Oggioni Dblpbfxhga}; Timo Tick; Gerd Schlottig {Gerd Schlottig Dblpbdjxgcif}; Hubert Harrer {Hubert Harrer Dblpedxejcg}
+Thermal Coupling in TSV-Based 3-D Integrated Circuits | Ioannis Savidis {Ioannis Savidis Dblpdhxddih}; Eby G. Friedman {Eby G. Friedman Dblpgfxbejh}
+@session Posters |
+@poster A Novel Low-Power TSV Interconnection Scheme Based On Adiabatic Energy-Recovery Logic | Khaled Salah {Khaled Salah Dblpsxkhaledsalah}
+@poster 3D IC Test through Power Line Methodology | Alberto Pagani {Alberto Pagani Dblpcbhxaedh}; Alessandro Motta {Alessandro Motta Dblpbiaxggda}
+@poster 2.5D Test Cost Optimization using 3D-COSTAR | Mottaqiallah Taouil {Mottaqiallah Taouil Dblphdxjafg}; Said Hamdioui {Said Hamdioui Dblphfxejea}; Erik Jan Marinissen {Erik Jan Marinissen Dblpbbxeedi}; Sudipta Bhawmik {Sudipta Bhawmik Dblpdixgchf}
+@poster Test Pattern Retargeting in 3D SICs Using an IEEE P1687 based 3DFT architecture | Yassine Fkih {Yassine Fkih Dblpbfbxefge}; Pascal Vivet {Pascal Vivet Dblpbdxgjde}; Bruno Rouzeyre {Bruno Rouzeyre Dblphfxbbda}; Marie-Lise Flottes {Marie-Lise Flottes Dblpcdxgbfg}; Giorgio Di Natale {Giorgio Di Natale Dblphbxfieh}; Jürgen Schlöffel {Jürgen Schlöffel Dblpcfxfheg}
+@poster Impact Analysis of Through-Silicon-Via Variation on Performance and Energy Consumption of 3D Networks-on-Chip Architectures | Michael Opoku Agyeman {Michael Opoku Agyeman Dblpicxjgaj}; Ali Ahmadinia {Ali Ahmadinia Dblphaxfai}
+@poster Processing and Microstructure of Solid-Liquid Interdiffusion Interconnects for 3D Integration | Iuliana Panchenko; Juergen Grafe; Maik Mueller {Maik Mueller Dblpdacxeahe}; Klaus-Jürgen Wolter {Klaus-Jürgen Wolter Dblpfdxgcaj}; M. Jürgen Wolf; Klaus-Dieter Lang {Klaus-Dieter Lang Dblpbdixjcdf}
+@poster TSV Interposer Platform for 3D Heterogeneous Integration | M. Jürgen Wolf; Klaus-Dieter Lang {Klaus-Dieter Lang Dblpbdixjcdf}

@@ -1,0 +1,45 @@
+edition,year,kind,title,people,session,track,programme
+1,2018,session,Opening keynote and invited talks,,,,esiit2018.txt
+1,2018,keynote,Rethinking Firmware Design,Wolfgang Ecker,Opening keynote and invited talks,,esiit2018.txt
+1,2018,invited,Connected Sensors as Sense Organs of the IIoT,Alexander Buhmann,Opening keynote and invited talks,,esiit2018.txt
+1,2018,invited,Ultra Low Power Solutions for IoT Devices,Lauri Koskinen,Opening keynote and invited talks,,esiit2018.txt
+1,2018,invited,Bridging the Gap between Hardware Description Languages and IP-XACT,Esko Pekkarinen; Timo D. Hämäläinen,Opening keynote and invited talks,,esiit2018.txt
+1,2018,session,Session I: Applications,,,,esiit2018.txt
+1,2018,paper,Towards Context-Dependent Robot Platform for Industrial Automation,Harumi Watanabe; Takeshi Ohkawa; Mikiko Sato; Nobuhiko Ogura; Makoto Imamura,Session I: Applications,,esiit2018.txt
+1,2018,paper,Virtual Prototype Based Analysis Framework in Model-Driven Development: A Use Case Study,Frederik Haxel; Leon Hielscher; Sebastian Reiter; Alexander Viehl; Oliver Bringmann; Wolfgang Rosenstiel,Session I: Applications,,esiit2018.txt
+1,2018,paper,Distributed Visual SLAM Processing in Robot-Cloud Cooperative System,Takeshi Ohkawa; A. Soya; Yutaro Sugata; Takuya Matsumoto; Kanemitsu Ootsu; Takashi Yokota,Session I: Applications,,esiit2018.txt
+1,2018,paper,Gesture Recognition for Embedded Interactions in Industrial Automation Applications,Johann-Peter Wolff; Christian Haubelt,Session I: Applications,,esiit2018.txt
+1,2018,session,Session II: Model-Driven Design and HW & SW Generation,,,,esiit2018.txt
+1,2018,paper,The Third Major Revolution in Embedded Development,P. Lieber; R. Bretz,Session II: Model-Driven Design and HW & SW Generation,,esiit2018.txt
+1,2018,paper,A Structured Approach for Generating Embedded Software,D. Keerthikumara; Wolfgang Ecker; Lorenzo Servadei; Michael Werner,Session II: Model-Driven Design and HW & SW Generation,,esiit2018.txt
+1,2018,paper,A Model for the Generation of Firmware and HW/SW Interfaces,Martin Dittrich; Rafael Stahl; Daniel Mueller-Gritschneder; Ulf Schlichtmann,Session II: Model-Driven Design and HW & SW Generation,,esiit2018.txt
+1,2018,paper,Automatic Generation of Sensor Hardware by a Declarative Distributed Stream Processing System,S. Coe; Andrey Mokhov; Paul Watson,Session II: Model-Driven Design and HW & SW Generation,,esiit2018.txt
+1,2018,session,Session III: Optimization & Analysis,,,,esiit2018.txt
+1,2018,paper,Model-Driven Analysis and Design of IoT Systems,Eugenio Villar,Session III: Optimization & Analysis,,esiit2018.txt
+1,2018,paper,Modeling and Generating Timing-Predictable Firmware for IoT Nodes Using Standard C++,J.-J. Benz; Oliver Bringmann,Session III: Optimization & Analysis,,esiit2018.txt
+1,2018,paper,Design-Time Optimization Techniques for Low-Power Embedded Memory Subsystems,Manuel Strobel; Martin Radetzki,Session III: Optimization & Analysis,,esiit2018.txt
+1,2018,paper,ESL Black Box Power Estimation: Automatic Calibration for IEEE UPF 3.0 Power Models,Gereon Onnebrink; Florian Walbroel; Rainer Leupers; Stefan Schürmans; X. Chen,Session III: Optimization & Analysis,,esiit2018.txt
+1,2018,paper,Evaluation of Power State Cross Coverage in Firmware-Based Power Management,Vladimir Herdt; Hoang Minh Le; Daniel Große; Rolf Drechsler,Session III: Optimization & Analysis,,esiit2018.txt
+1,2018,paper,HW/SW Co-Equivalence Checking for Firmware Optimization,Michael Schwarz; Dominik Stoffel; Wolfgang Kunz,Session III: Optimization & Analysis,,esiit2018.txt
+2,2019,session,Session I: Invited Industrial Session,,,,esiit2019.txt
+2,2019,invited,Proposals for IP-XACT Extensions from Embedded Controller Use Cases,Michael Velten; Wolfgang Ecker,Session I: Invited Industrial Session,,esiit2019.txt
+2,2019,invited,Automation of Embedded Software Development for Smart Sensor ASICs,Aljoscha Kirchner; Jan-Hendrik Oetjens; Oliver Bringmann,Session I: Invited Industrial Session,,esiit2019.txt
+2,2019,session,Session II: Applications for the IOT,,,,esiit2019.txt
+2,2019,paper,An Experimental Platform for Cooperative Work with Context-Oriented Programming and Hardware Reconfiguration for Industry IoT,Harumi Watanabe; Mikiko Sato; Ikuta Tanigawa; Mariya Kawamura; Nobuhiko Ogura; Takeshi Ohkawa,Session II: Applications for the IOT,,esiit2019.txt
+2,2019,paper,Inertial Sensor Based Robot Gesture Detection for Safe Human-Robot Interaction,Johann-Peter Wolff; Christian Haubelt; Rolf Schmedes; Kim Grüttner,Session II: Applications for the IOT,,esiit2019.txt
+2,2019,paper,"An Open-Source, IoT-Tailored Face Detection Software",Panagiotis Kalodimas; Antonis Nikitakis; Ioannis Papaefstathiou,Session II: Applications for the IOT,,esiit2019.txt
+2,2019,paper,Component-based FPGA Development of Intelligent Image Processing for Industrial IoT Devices,Kenta Arai; Takeshi Ohkawa; Kanemitsu Ootsu; Takashi Yokota,Session II: Applications for the IOT,,esiit2019.txt
+2,2019,session,Session III: Invited Industrial Presentations,,,,esiit2019.txt
+2,2019,invited,BaSys 4.0: An Open-Source Middleware for the Industrial Internet of Things,Frank Schnicke; Markus Damm; Thomas Kuhn,Session III: Invited Industrial Presentations,,esiit2019.txt
+2,2019,session,"Session IV: Safety, Security, Performance and Power Optimizations & Analysis for the IoT",,,,esiit2019.txt
+2,2019,paper,Firmware-Driven Optimization of the Hardware/Software Interface for IoT Nodes,Rafael Stahl; Daniel Mueller-Gritschneder; Ulf Schlichtmann,"Session IV: Safety, Security, Performance and Power Optimizations & Analysis for the IoT",,esiit2019.txt
+2,2019,paper,A Heuristic for Multi Objective Software Application Mappings on Heterogeneous MPSoCs,Gereon Onnebrink; Ahmed Hallawa; Rainer Leupers; Gerd Ascheid; Awaid-Ud-Din Shaheen,"Session IV: Safety, Security, Performance and Power Optimizations & Analysis for the IoT",,esiit2019.txt
+2,2019,paper,Source-level Power Simulation of IoT Firmware for Energy Evaluation,Michael Kuhn; Oliver Bringmann,"Session IV: Safety, Security, Performance and Power Optimizations & Analysis for the IoT",,esiit2019.txt
+2,2019,paper,Towards Distributed Runtime Monitoring with C++ Contracts,Rolf Schmedes; Philipp Ittershagen,"Session IV: Safety, Security, Performance and Power Optimizations & Analysis for the IoT",,esiit2019.txt
+2,2019,paper,Security Chain Tool for IoT Secure Applications,Christoph Schmittner; Abdelkader Magdy Shaaban,"Session IV: Safety, Security, Performance and Power Optimizations & Analysis for the IoT",,esiit2019.txt
+2,2019,paper,QEMU for Dynamic Memory Analysis of Security Sensitive Software,Peer Adelt; Bastian Koppelmann; Wolfgang Müller; Johann-Christoph Scheytt; Benedikt Driessen,"Session IV: Safety, Security, Performance and Power Optimizations & Analysis for the IoT",,esiit2019.txt
+2,2019,session,Session V: Model Based Frameworks for IoT Software Development,,,,esiit2019.txt
+2,2019,paper,A Syntax Oriented Code Generation Approach for SoC Design Automation,Michael Werner; Andreas Neumeier; Wolfgang Ecker,Session V: Model Based Frameworks for IoT Software Development,,esiit2019.txt
+2,2019,paper,Ecosystem for Agile Design of Future-Proof RISC-V Based IoT-Devices,Leon Hielscher; Frederik Haxel; Arthur Kühlwein; Sebastian Reiter; Alexander Viehl; Oliver Bringmann; Wolfgang Rosenstiel,Session V: Model Based Frameworks for IoT Software Development,,esiit2019.txt
+2,2019,paper,Towards Stateflow Model-Aware Debugging Using Model-to-Source Tags with LLDB,Bewoayia Kebianyor; Philipp Ittershagen; Kim Grüttner,Session V: Model Based Frameworks for IoT Software Development,,esiit2019.txt
+2,2019,paper,Tackling the Challenges of Internet-of-Things-Development Using Models,Rupert Schlick; Willibald Krenn,Session V: Model Based Frameworks for IoT Software Development,,esiit2019.txt

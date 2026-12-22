@@ -1,0 +1,86 @@
+edition,year,kind,title,people,session,track,programme
+1,2014,session,Opening Session,Görschwin Fey; Emmanuelle Encrenaz-Tiphène,,,duhde2014.txt
+1,2014,invited,Managing Design Knowledge for IP Cores - State-of-the-art and Open Questions,Alexander Rath,Opening Session,,duhde2014.txt
+1,2014,session,Formal and semi-formal,,,,duhde2014.txt
+1,2014,paper,Automatic identification of logical relationships among internal signals with small numbers of test vectors,Masahiro Fujita; Takeshi Matsumoto; Satoshi Jo,Formal and semi-formal,,duhde2014.txt
+1,2014,paper,Using Natural Language Documentation in the Formal Verification of Hardware Designs,Christopher B. Harris; Ian G. Harris,Formal and semi-formal,,duhde2014.txt
+1,2014,paper,Understanding Compound Systems from their Components' Properties,Syed-Hussein Syed-Alwi; Emmanuelle Encrenaz-Tiphène,Formal and semi-formal,,duhde2014.txt
+1,2014,paper,Design Understanding with Fast Prototyping from Assertions,Katell Morin-Allory; Fatemeh Javaheri; Dominique Borrione,Formal and semi-formal,,duhde2014.txt
+1,2014,session,Posters,,,,duhde2014.txt
+1,2014,poster,Detecting Concurrency Problems in System Level Designs,Alper Sen; Onder Kalaci,Posters,,duhde2014.txt
+1,2014,poster,Automatically connecting hardware blocks via light-weight matching techniques,Jan Malburg; Niklas Krafczyk; Görschwin Fey,Posters,,duhde2014.txt
+1,2014,poster,Exact Solution for Trace Signal Selection with Pseudo Boolean Optimization (PBO),Shridhar Choudhary; Kousuke Oshima; Amir Masoud Gharehbaghi; Takeshi Matsumoto; Masahiro Fujita,Posters,,duhde2014.txt
+1,2014,session,Invited talks,,,,duhde2014.txt
+1,2014,invited,Capturing and Validating Design Understanding using Formal Properties,Raik Brinkmann,Invited talks,,duhde2014.txt
+1,2014,invited,Design Understanding in SOC Development - Recent Advances and New Challenges,Lyes Benalycherif,Invited talks,,duhde2014.txt
+1,2014,session,System level productivity,,,,duhde2014.txt
+1,2014,paper,DiplodocusDF: Analyzing Hardware/Software Interactions with a Dinosaur,Andrea Enrici; Ludovic Apvrille; Renaud Pacalet,System level productivity,,duhde2014.txt
+1,2014,paper,Towards a Multi-dimensional and Dynamic Visualization for ESL Designs,Jannis Stoppe; Marc Michael; Mathias Soeken; Robert Wille; Rolf Drechsler,System level productivity,,duhde2014.txt
+1,2014,session,Reverse and automatic engineering,,,,duhde2014.txt
+1,2014,invited,Software Reverse Engineering,Rainer Koschke,Reverse and automatic engineering,,duhde2014.txt
+1,2014,paper,Increasing Verilog's Generative Power,Cherif R. Salama; Walid Taha,Reverse and automatic engineering,,duhde2014.txt
+1,2014,paper,"zamiaCAD: Understand, Develop and Debug Hardware Designs",Maksim Jenihhin; Valentin Tihhomirov; Syed Saif Abrar; Jaan Raik; Günter Bartsch,Reverse and automatic engineering,,duhde2014.txt
+1,2014,paper,Mutation based Feature Localization,Jan Malburg; Emmanuelle Encrenaz-Tiphène; Görschwin Fey,Reverse and automatic engineering,,duhde2014.txt
+1,2014,panel,Design understanding - where do industry and academia team up?,Ian G. Harris; Lyes Benalycherif; Raik Brinkmann,Reverse and automatic engineering,,duhde2014.txt
+2,2015,invited,Practical applications of hardware design understanding using formal methods,Eli Arbel,,,duhde2015.txt
+2,2015,session,Technical session 1,,,,duhde2015.txt
+2,2015,paper,SystemC-Based Loose Models: RTL Abstraction for Design Understanding,Syed Saif Abrar; Maksim Jenihhin; Jaan Raik,Technical session 1,,duhde2015.txt
+2,2015,paper,Ecore Model Generation from SystemC/C++ Implementations,Jannis Stoppe; Rolf Drechsler,Technical session 1,,duhde2015.txt
+2,2015,paper,Towards analysing feature locations through testing traces with BUT4Reuse,Jabier Martinez; Jan Malburg; Tewfik Ziadi; Görschwin Fey,Technical session 1,,duhde2015.txt
+2,2015,session,Technical session 2,,,,duhde2015.txt
+2,2015,invited,Assertion Mining,Shobha Vasudevan,Technical session 2,,duhde2015.txt
+2,2015,paper,Learning Grammars for Assertion Creation from Natural Language,Christopher B. Harris; Ian G. Harris,Technical session 2,,duhde2015.txt
+2,2015,paper,A Binding Method for Hierarchical Testability Using Results of Test Environment Generation,Jun Nishimaki; Toshinori Hosokawa; Hideo Fujiwara,Technical session 2,,duhde2015.txt
+2,2015,session,Poster session,,,,duhde2015.txt
+2,2015,poster,Is there a chance that computers understand analog design?,Ramy Iskander; Farakh Javid; Marie-Minerve Louërat,Poster session,,duhde2015.txt
+2,2015,poster,Understanding the Heterogeneous Hardware: Do not forget the interconnection!,Liliana Andrade; Cédric Ben Aoun; Benoît Vernay; Torsten Maehne; François Pêcheux; Marie-Minerve Louërat,Poster session,,duhde2015.txt
+2,2015,poster,AMS System-level exploration and verification using UVM in SystemC and SystemC AMS,Yao Li; Zhi Wang; François Pêcheux; Marie-Minerve Louërat; Martin Barnasconi; Thilo Vörtler; Karsten Einwich,Poster session,,duhde2015.txt
+2,2015,poster,Debugging Hardware Designs Using Dynamic Dependency Graphs,Jan Malburg; Alexander Finder; Görschwin Fey,Poster session,,duhde2015.txt
+2,2015,session,Technical session 3,,,,duhde2015.txt
+2,2015,invited,"Parallelization of SystemC-TLM simulations, and modelling of time and power consumption",Matthieu Moy,Technical session 3,,duhde2015.txt
+2,2015,paper,A simulator to understand the effects of fault injection attacks on a microcontroller,Nicolas Moro; Karine Heydemann; Bruno Robisson; Emmanuelle Encrenaz-Tiphène,Technical session 3,,duhde2015.txt
+2,2015,panel,Panel,Lyes Benalycherif; Dominique Borrione; Franco Fummi; Jaan Raik,Technical session 3,,duhde2015.txt
+3,2016,session,Session 1,,,,duhde2016.txt
+3,2016,invited,Where Are My Requirements? A Forgotten Piece of the Trustworthy Design Puzzle,Sandip Ray,Session 1,,duhde2016.txt
+3,2016,paper,Verification and debugging of scientific computations with hardware through extraction of arithmetic assertions,Masahiro Fujita,Session 1,,duhde2016.txt
+3,2016,session,Session 2,,,,duhde2016.txt
+3,2016,paper,The Subset Permutation-Independent Conditional Equivalence Checking Problem,Mathias Soeken; Baruch Sterin; Robert K. Brayton,Session 2,,duhde2016.txt
+3,2016,paper,Transparent Logic in Hardware Designs,Yu-Yun Dai; Robert K. Brayton,Session 2,,duhde2016.txt
+3,2016,paper,Signature-Based Sub-Circuit Extraction,Amir Masoud Gharehbaghi; Masahiro Fujita,Session 2,,duhde2016.txt
+3,2016,paper,Matching Abstract and Concrete Hardware Models for Design Understanding,Tino Flenker,Session 2,,duhde2016.txt
+3,2016,session,Session 3,,,,duhde2016.txt
+3,2016,invited,What can Algebraic Geometry tell us about the Function implemented by a Circuit?,Priyank Kalla,Session 3,,duhde2016.txt
+3,2016,paper,Change Management for Hardware Designers,Martin Ring; Jannis Stoppe; Christoph Lüth; Rolf Drechsler,Session 3,,duhde2016.txt
+3,2016,session,Session 4,,,,duhde2016.txt
+3,2016,paper,Opportunities for Analyzing Hardware Specifications with NLP Techniques,Alejandro Rago; Claudia A. Marcos; J. Andres Diaz-Pace,Session 4,,duhde2016.txt
+3,2016,paper,SycView: Visualize and Profile SystemC Simulations,Denis Becker; Matthieu Moy; Jérôme Cornet,Session 4,,duhde2016.txt
+3,2016,paper,Visualizing Microfluidic Biochips Interactively,Oliver Keszöcze; Robert Wille; Rolf Drechsler,Session 4,,duhde2016.txt
+4,2017,invited,Reactive Program Synthesis and Repair,Barbara Jobstmann,,,duhde2017.txt
+4,2017,session,Research Session 1,,,,duhde2017.txt
+4,2017,paper,ELVE: An Interactive and Extensible Visualisation Tool for Logic Circuits,Grégoire Hirt; Ana Petkovska; Paolo Ienne,Research Session 1,,duhde2017.txt
+4,2017,invited,When and how to automatically repair bugs?,Martin Monperrus,Research Session 1,,duhde2017.txt
+4,2017,session,Research Session 2,,,,duhde2017.txt
+4,2017,paper,Mining Latency Guarantees for RT-level Designs,Jan Malburg; Heinz Riener; Görschwin Fey,Research Session 2,,duhde2017.txt
+4,2017,session,Research Session 3,,,,duhde2017.txt
+4,2017,paper,Verilog2GEXF Dynamic Large Scale Circuit Visualization,Kenneth Schmitz; Jannis Stoppe; Rolf Drechsler,Research Session 3,,duhde2017.txt
+4,2017,paper,Computing Exact Fault Candidates Incrementally,Heinz Riener; Görschwin Fey,Research Session 3,,duhde2017.txt
+4,2017,paper,A Human-Centered Approach to Routing for Digital Microfluidic Biochip,Oliver Keszöcze; Andre Pols; Rolf Drechsler,Research Session 3,,duhde2017.txt
+4,2017,paper,Making Waveforms Great Again,Jannis Stoppe; Rolf Drechsler,Research Session 3,,duhde2017.txt
+4,2017,session,Research Session 4,,,,duhde2017.txt
+4,2017,paper,A Natural Language Interface to Design Cyber-Physical Systems,Sophia Balkovski; Ian G. Harris,Research Session 4,,duhde2017.txt
+4,2017,paper,On Identifying Functional Primitives in Hardware Description Language (HDL) Specifications,Christian Krieg; Martin Mosbeck; Clifford Wolf; Axel Jantsch,Research Session 4,,duhde2017.txt
+5,2018,session,Design Understanding for Risk Reduction,,,,duhde2018.txt
+5,2018,paper,Design Risk Analysis Based on Version Control Data,Raviv Gal,Design Understanding for Risk Reduction,,duhde2018.txt
+5,2018,paper,A Test Register Assignment Method to Reduce the Number of Test Patterns Using Controller Augmentation,Syun Takeda; Toshinori Hosokawa; Hiroshi Yamazaki; Masayoshi Yoshimura,Design Understanding for Risk Reduction,,duhde2018.txt
+5,2018,paper,A Secure Design Method to Detect for Trojan Circuit inserted in Manufacturing Process,Yoshinobu Okuda; Kohei Ohyama; Masayoshi Yoshimura,Design Understanding for Risk Reduction,,duhde2018.txt
+5,2018,session,Turning Data into Knowledge: Tools and Applications I,,,,duhde2018.txt
+5,2018,paper,SymbiYosys: Investigating and Verifying Hardware Designs with Formal Open Source Tools,Clifford Wolf,Turning Data into Knowledge: Tools and Applications I,,duhde2018.txt
+5,2018,paper,Modeling Heterogeneous Embedded Systems with TTool,Daniela Genius; Marie-Minerve Louërat; François Pêcheux; Ludovic Apvrille; Haralampos-G. Stratigopoulos,Turning Data into Knowledge: Tools and Applications I,,duhde2018.txt
+5,2018,session,Turning Data into Knowledge: Tools and Applications II,,,,duhde2018.txt
+5,2018,paper,UMLAUT: Synthesis of Natural Language from Constrained UML Models,Martin Ring; Jannis Stoppe; Rolf Drechsler,Turning Data into Knowledge: Tools and Applications II,,duhde2018.txt
+5,2018,paper,Subtree Identification for Generating Assertions from Natural Language Descriptions,Ian G. Harris,Turning Data into Knowledge: Tools and Applications II,,duhde2018.txt
+5,2018,paper,Time-stamps for Hardware Simulation Models Accurate Time-back Annotation,Rehab Massoud; Jannis Stoppe; Rolf Drechsler,Turning Data into Knowledge: Tools and Applications II,,duhde2018.txt
+5,2018,session,Current and Future Techniques,,,,duhde2018.txt
+5,2018,paper,"Unconventional Computing - What, Why and How",Jan Madsen,Current and Future Techniques,,duhde2018.txt
+5,2018,paper,PGSL: Identifying Functional Primitives in Hardware Description Language (HDL) Specifications,Christian Krieg; Martin Mosbeck; Clifford Wolf; Axel Jantsch,Current and Future Techniques,,duhde2018.txt
+5,2018,paper,Execution Environment for Dynamic Software Runtime Examination,Kenneth Schmitz; Oliver Keszöcze; Jannis Stoppe; Rolf Drechsler,Current and Future Techniques,,duhde2018.txt

@@ -1,0 +1,24 @@
+# Settings of the ESIIT atlas. The workshop was held only together with DATE, so it has no
+# repository of its own: it lives in the folder esiit/ of the DATE atlas, and its page is docs/esiit/
+# (build: ATLAS_SUB=esiit). Made by tools/import_workshops.py.
+id: esiit
+short: "ESIIT"
+name: "International Workshop on Embedded Software for the Industrial IoT"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/DATE_atlas
+site: https://atlas-science.github.io/DATE_atlas/esiit/
+intro: >-
+  Every circle is a person who gave a paper, a poster or a talk at ESIIT, the International Workshop on Embedded Software for the Industrial IoT:
+  a workshop on programs for the small computers in factory machines, sensors and robots that are joined by a network.
+  It was held together with DATE, the conference Design, Automation and Test in Europe,
+  in 2018-2019, and had its own organizers and its own call for papers.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The authors have the ids of dblp, the computer science bibliography, where dblp knows them.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: 2018: the session chairs and the full first names of some authors; 2019: the session chairs.
+talks_note: >-
+  Keynotes, invited talks and panels are shown with a label and counted apart from the papers; turn them
+  off in the list “Show”.

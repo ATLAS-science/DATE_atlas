@@ -1,0 +1,36 @@
+# 3D Integration 2012, held with DATE 2012
+# source: https://past.date-conference.com/date12/conference/session/W5 (read 2026-12-22)
+@session Session 1: Opening | Stephan Eggersglüß {Stephan Eggersglüß Dblpfaxgfaj}
+@keynote Design of 3D Specific Systems: Prospectives and Interface Requirements | Paul D. Franzon {Paul D. Franzon Dblpfxpauldfranzon}
+@invited 3D IC Test Challenges and Emerging Solutions | Stephen Pateras {Stephen Pateras Dblpgfxiag}
+@session Session 3: Design, Automation and Test of 3D-ICs | Andreas Hansson {Andreas Hansson Dblpacxdgbg}
+Fabrication Cost Analysis for 2D, 2.5D, and 3D IC Design | Chao Zhang {Chao Zhang Dblpjexdabjyh}; Guangyu Sun {Guangyu Sun Dblpcjxgehdyd}
+Performance and Efficiency of 3D Stacked DRAM in a Multicore System | Sachin Idgunji {Sachin Idgunji Dblpaexdba}; Djordje Jevdjic {Djordje Jevdjic Dblpjhxbbaci}; Dragomir Milojevic {Dragomir Milojevic Dblpidxddei}; Emre Özer {Emre Özer Dblpdfxegdhyb}
+Designing a 3D Stacked Vector Cache | Ryusuke Egawa {Ryusuke Egawa Dblpjixgbac}; Yusuke Endo {Yusuke Endo Dblpbbixbgbb}; Jubei Tada; Hiroyuki Takizawa {Hiroyuki Takizawa Dblpiaxfeee}; Hiroaki Kobayashi {Hiroaki Kobayashi Dblpcexbheg}; Gensuke Goto {Gensuke Goto Dblpbbixbhjc}
+Quality Inspection Strategy in 3D-Chip Formation Process | Wolfram Steller; Stephan Dobritz; Juliane Krause
+TSV Cost Aware Circuit Partitioning for 3D-SOCs | Amit Kumar {Amit Kumar Dblpbebxecjdye}; Sudhakar M. Reddy {Sudhakar M. Reddy Dblprxsudhakarmreddy}; Irith Pomeranz {Irith Pomeranz Dblppxirithpomeranz}; Bernd Becker {Bernd Becker Dblpbxberndbecker}
+Dynamic Thermal Optimization for 3D NOC | Ra'ed Al-Dujaily {Ra'ed Al-Dujaily Dblpebxbaafc}; Terrence S. T. Mak {Terrence S. T. Mak Dblpegxfcia}; Fei Xia {Fei Xia Dblphjxbaibyb}; Alex Yakovlev {Alex Yakovlev Dblpidxeidh}; Kai-Pui Lam {Kai-Pui Lam Dblpaixficf}; Chi-Sang Poon {Chi-Sang Poon Dblpdjxccij}
+@session Session 4: Efficient 3D System-in-Package | Urban Ingelsson {Urban Ingelsson Dblphbxeedh}
+System-in-Package: Need for a Coherent Chip-Package-Board View | Klaus Pressel {Klaus Pressel Dblpaexdcdb}
+Adapting WLP technologies for packaging of MEMS-SiP | Heikki Kuisma; Sami Nurmi {Sami Nurmi Dblpaaxcigb}
+Failure analysis of open TSV interconnects | Frank Altmann {Frank Altmann Dblpbbjxiedh}; Franz Schrank {Franz Schrank Dblpbfexbbii}
+Defect analysis in wafer bonded interfaces for 3D integration | Matthias Petzold {Matthias Petzold Dblpgfxjegi}; Cathal Cassidy
+Aspects of probing fine pitch structures in 3D using dedicated probe tools | Thomas Thärigen; Peter Hanaway {Peter Hanaway Dblpebxbaidh}; Stojan Kanev; Erik Jan Marinissen {Erik Jan Marinissen Dblpbbxeedi}
+Contact-less testing platform based on capacitive coupling: I/O pad and probe-card design considerations | Roberto Canegallo {Roberto Canegallo Dblpfhxbhha}; Eleonora Franchi {Eleonora Franchi Dblpgdxdega}; Cristian Gozzi {Cristian Gozzi Dblpihxbbhg}; Andrea Santomartino
+@session Session 6: Invited Talk | Bjørn B. Larsen {Bjørn B. Larsen Dblpagxffah}
+@invited Design, Implementation, and Test of 3D-MAPS - a Many-Core Processor Using 3-D Integration Technology | Hsien-Hsin S. Lee {Hsien-Hsin S. Lee Dblpbgixfjjc}
+@session Session 7: Panel Discussion |
+@panel Chip package and board co-design challenges and solution for 3D ICs | Jochen Reisinger {Jochen Reisinger Dblpbeexehah} [moderator]; Peter Schneider {Peter Schneider Dblpdgxfbcfye}; Rainer Kress {Rainer Kress Dblpihxgdeayc}; Heiko Dudek; Franz Schrank {Franz Schrank Dblpbfexbbii}; Ridha Hamza {Ridha Hamza Dblpbexbaief}
+@session Poster Sessions 2 and 5 |
+@poster Timing-aware and Efficient TSV Grouping for 3D-ICs | Yi Zhao {Yi Zhao Dblpfbxebdiyb}; Saqib Khursheed {Saqib Khursheed Dblpifxedbg}; Bashir M. Al-Hashimi {Bashir M. Al-Hashimi Dblpeixfbdj}
+@poster Cell-Based Die-to-Die Wire-Independent Clock Synchronization | Ji-Wei Ke; Shi-Yu Huang {Shi-Yu Huang Dblpjjxccdj}; Chao-Wen Tzeng {Chao-Wen Tzeng Dblpbixfjcg}; Yung-Fa Chou {Yung-Fa Chou Dblpddxhaed}; Ding-Ming Kwai {Ding-Ming Kwai Dblpcfxdjha}
+@poster A 3D Stacked Multi-Core Processor Platform with Improved Testability | Paolo Giovannini {Paolo Giovannini Dblpbchxabib}; Giulia Beanato {Giulia Beanato Dblpbcdxcbic}; Alessandro Cevrero {Alessandro Cevrero Dblpjcxgjbg}; Panagiotis Athanasopoulos {Panagiotis Athanasopoulos Dblpigxbhh}; Yusuf Leblebici {Yusuf Leblebici Dblplxyusufleblebici}
+@poster An Approach for Thermal Optimization of 3D-IC and package | Andy Heinig {Andy Heinig Dblpgfxbaabc}; Christoph Sohrmann {Christoph Sohrmann Dblpbbixbhfd}; Uwe Knöchel {Uwe Knöchel Dblpbdxdjag}
+@poster Exact Wafer Matching Process for 3D Wafer-to-Wafer Integration | Giorgio Di Natale {Giorgio Di Natale Dblphbxfieh}; Marie-Lise Flottes {Marie-Lise Flottes Dblpcdxgbfg}; Rodolphe Giroudeau {Rodolphe Giroudeau Dblpbgxebjd}; Florent Hernandez {Florent Hernandez Dblpbfaxbehi}
+@poster A Novel Inductive Coupling Communications Based on Through Silicon Via Technology | Khaled Salah {Khaled Salah Dblpsxkhaledsalah}; Alaa B. El-Rouby {Alaa B. El-Rouby Dblpddxjcfg}; Hani F. Ragai {Hani F. Ragai Dblpbbjxadef}; Yehea I. Ismail {Yehea I. Ismail Dblpixyeheaiismail}
+@poster The Impact of EDA Tools in 3D IC Design Space Exploration: A Case Study | Abir M'zah {Abir M'zah Dblpbgexccei}; Omar Hammami {Omar Hammami Dblpjcxbidh}; Jouhar Mouine
+@poster Logic Layer Communication Platform for 3D-Stacked Memory-on-Processor Architectures | Masoumeh Ebrahimi {Masoumeh Ebrahimi Dblphexhdff}; Masoud Daneshtalab {Masoud Daneshtalab Dblpfdxhhb}; Pasi Liljeberg {Pasi Liljeberg Dblpccxgga}; Juha Plosila {Juha Plosila Dblpdhxfidb}
+@poster Yield Driven System Integration for 2.5D SoC | Li Jiang {Li Jiang Dblpefxejfeyc}; Qiang Xu {Qiang Xu Dblpedxbcdayb}; Bill Eklow {Bill Eklow Dblpexbilleklow}
+@poster A TSV-Defect-Tolerance Test Interface for 3D ICs | Che-Wei Chou {Che-Wei Chou Dblphbxibcc}; Jin-Fu Li {Jin-Fu Li Dblpbfixijcf}
+@poster A Built-in Delay Measurement Method for TSVs | Han-Yu Wu {Han-Yu Wu Dblpbidxfbde}; Che-Wei Chou {Che-Wei Chou Dblphbxibcc}; Jin-Fu Li {Jin-Fu Li Dblpbfixijcf}
+@poster TSV-Safe: An Architectural Level Framework to Mitigate TSV Electromigration for 3D ICs | Yuanqing Cheng {Yuanqing Cheng Dblpafxbagjg}; Lei Zhang {Lei Zhang Dblpgexfgggyi}; Yinhe Han {Yinhe Han Dblpdcxcgjfyb}; Xiaowei Li {Xiaowei Li Dblpdhxfdhcyb}

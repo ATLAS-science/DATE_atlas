@@ -1,0 +1,14 @@
+# CIM 2020, held with DATE 2020
+# source: https://date20.date-conference.com/workshop/w02 (read 2026-12-22)
+# not found yet: the keynote and the invited talk (they were still open)
+@panel Computation-In-Memory (CIM): from Device to Applications | Henri-Pierre Charles {Henri-Pierre Charles Dblpijxdafb}; Shahar Kvatinsky {Shahar Kvatinsky Dblpjcxbafae}; Alexandre Levisse {Alexandre Levisse Dblpcddxjief}; Georgios Ch. Sirakoulis {Georgios Ch. Sirakoulis Dblpahxgcdi}
+@session Scientific Presentations |
+Impact of On-Chip Interconnect on In-Memory Acceleration of Deep Neural Networks | Gokul Krishnan {Gokul Krishnan Dblpbfbxbbgf}; Sumit K. Mandal {Sumit K. Mandal Dblpccjxedac}; Chaitali Chakrabarti {Chaitali Chakrabarti Dblpefxcice}; Jae-sun Seo {Jae-sun Seo Dblpgaxcdcb}; Umit Y. Ogras {Umit Y. Ogras Dblpgdxgci}; Yu Cao {Yu Cao Dblpgixgfgdyb}
+Conversion-in-Memory Using Floating-Gate Memristive Neural Networks | Loai Danial {Loai Danial Dblpcafxgagh}; Shahar Kvatinsky {Shahar Kvatinsky Dblpjcxbafae}
+Exact Stochastic Computing Multiplication in Memristive Memory | Mohsen Riahi Alam {Mohsen Riahi Alam Dblpbhbxeaij}; M. Hassan Najafi {M. Hassan Najafi Dblpbghxjich}; Nima TaheriNejad {Nima TaheriNejad Dblpedxhcjb}
+Efficient 8-bit matrix multiplication on Computational SRAM architecture | Kévin Mambu {Kévin Mambu Dblpdcaxjjba}; Henri-Pierre Charles {Henri-Pierre Charles Dblpijxdafb}; Maha Kooli {Maha Kooli Dblpbejxjjbf}
+Simulation and experimental characterization of memristive crossbar arrays for computation-in-memory | Johannes Mohr {Johannes Mohr Dblpjjxbdig}; Christopher Bengel {Christopher Bengel Dblpciaxdibi}; M. Abu; Said Hamdioui {Said Hamdioui Dblphfxejea}; Dirk J. Wouters {Dirk J. Wouters Dblpbcbxdhfe}; Stephan Menzel {Stephan Menzel Dblpbbjxeajd}; Rainer Waser {Rainer Waser Dblpdbxdihe}
+Sensing and Processing in Memristive Arrays | Saurabh Khandelwal {Saurabh Khandelwal Dblpbdixfcai}; Shahar Kvatinsky {Shahar Kvatinsky Dblpjcxbafae}; Marco Ottavi {Marco Ottavi Dblpiexfgfh}; Eugenio Martinelli {Eugenio Martinelli Dblpidxbaagf}; Abusaleh Jabir {Abusaleh Jabir Dblpbexdihj}
+Exploration of a Scalable Vector-Tile-based In-Memory Computing Architecture | Roman Gauchi {Roman Gauchi Dblpcfexjeij}; Valentin Egloff {Valentin Egloff Dblpcgixbicd}; Maha Kooli {Maha Kooli Dblpbejxjjbf}; Jean-Philippe Noel {Jean-Philippe Noel Dblpgexjeci}; Bastien Giraud {Bastien Giraud Dblpifxfebd}; Pascal Vivet {Pascal Vivet Dblpbdxgjde}; Subhasish Mitra {Subhasish Mitra Dblpdaxefgb}; Henri-Pierre Charles {Henri-Pierre Charles Dblpijxdafb}
+Reuse-aware architecture and synthesis flow for NVM-based FPGAs | João Paulo Cardoso de Lima {João Paulo Cardoso de Lima Dblpbfgxfcdj}; Rafael Fão de Moura {Rafael Fão de Moura Dblpbhfxfhgc}; Luigi Carro {Luigi Carro Dblpcfxfcbe}
+Toward CIM architecture with a new tile-level simulator | Mahdi Zahedi {Mahdi Zahedi Dblpcefxfceh}; Stephan Wong {Stephan Wong Dblpbcxebec}; Said Hamdioui {Said Hamdioui Dblphfxejea}

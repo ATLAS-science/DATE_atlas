@@ -1,0 +1,19 @@
+edition,year,kind,title,people,session,track,programme
+1,2026,session,Keynote,,,,recps2026.txt
+1,2026,keynote,Maxwait: A Generalized Mechanism for Distributed Time-Sensitive Systems,Edward A. Lee,Keynote,,recps2026.txt
+1,2026,session,Research Paper Session 1,,,,recps2026.txt
+1,2026,paper,Modeling and Simulation of Transformer-based Embodied Agentic AI Tasks on Heterogeneous Edge,Byeonggil Jun; Deeksha Prahlad; Mehdi Ghasemi; Hokeun Kim,Research Paper Session 1,,recps2026.txt
+1,2026,paper,Ensuring Deterministic Timing in a Federated GNSS Correction Pipeline with Lingua Franca,Tejeswini Jayaramareddy; Hokeun Kim; Hoeseok Yang,Research Paper Session 1,,recps2026.txt
+1,2026,paper,A Greenhouse as a Cyber Physical Production System: Automatic Controller Synthesis with Integrated Crop Growth Models,Elia Brentarolli; Davide Quaglia; Tiziano Villa; Luca Benvenuti; Michel A. Reniers,Research Paper Session 1,,recps2026.txt
+1,2026,paper,Hybrid Proactive-Reactive DAG Scheduling in Cyber-Physical Systems Under Uncertainty,Georgios L. Stavrinides; Maria K. Michael; Theocharis Theocharides,Research Paper Session 1,,recps2026.txt
+1,2026,session,Research Paper Session 2,,,,recps2026.txt
+1,2026,paper,Deterministic Reactive Co-Simulation of a Regenerative Active Suspension,Ruicong Ni; Giovanni Pollo; Sara Vinco,Research Paper Session 2,,recps2026.txt
+1,2026,paper,Macros as Abstractions: Simplifying Code Generation for Lingua Franca,Tassilo Tanneberger; Erling Jellum; Jeronimo Castrillon; Edward A. Lee,Research Paper Session 2,,recps2026.txt
+1,2026,paper,Distributed Control Logic Validation through Lingua Franca,Pietro Turco; Sebastiano Gaiardelli; Enrico Fraccaroli; Franco Fummi,Research Paper Session 2,,recps2026.txt
+1,2026,paper,xPPU-Frost: A Testbed for Evaluating Deterministic Industrial Automation Strategies,Samuele Santacà; Sebastiano Gaiardelli; Franco Fummi,Research Paper Session 2,,recps2026.txt
+1,2026,session,Demo Lightning Talks,,,,recps2026.txt
+1,2026,demo,Drone Simulation using Operational Sensor Data with Lingua Franca,Pawan Kumar; Hokeun Kim,Demo Lightning Talks,,recps2026.txt
+1,2026,demo,Configurable Modeling and Simulation of Resilient Real-Time Scheduling,Hwisoo So; Hokeun Kim,Demo Lightning Talks,,recps2026.txt
+1,2026,demo,Time Bounded Integrity Enforcement for Trusted LLM Execution Using OP-TEE and Lingua Franca,Toluwalope Elugbaju; Matthew J. Pinnock; Chanhee Lee,Demo Lightning Talks,,recps2026.txt
+1,2026,demo,Lingua Franca on the Patmos Processor,Ehsan Khodadad; Luca Pezzarossa; Martin Schoeberl,Demo Lightning Talks,,recps2026.txt
+1,2026,demo,Runtime Autonomous Driving Context Analysis using Vision Language Model and Lingua Franca,Manuel Branco Nardi; Daniel Avalos; George Zhao; Martina Ibanez Peredo; Chanhee Lee,Demo Lightning Talks,,recps2026.txt

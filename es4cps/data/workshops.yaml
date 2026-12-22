@@ -1,0 +1,13 @@
+# All ES4CPS workshops, held together with DATE, at the same place, in the same week.
+#
+# n        entry number here (1, 2, 3...); the workshop's own number, where known, is in the comment
+# year     year it took place
+# dates    the workshop's own day where known, else the days of the conference
+# place    city and country: the place of the conference that year
+# web      the page of the workshop or of its proceedings
+# program  the file in data/programs/ with its papers and talks ("" = not found yet)
+# checked  true when the programme was read on that page
+# host     the conference it was held together with: always DATE (date), so in the joint atlas
+#          its galaxy lies inside the DATE galaxy
+
+- {n: 1, year: 2014, dates: "March 28, 2014", place: "Dresden, Germany", web: "https://doi.org/10.1145/2589650", program: "es4cps2014.txt", checked: true, host: date}   # with DATE 2014

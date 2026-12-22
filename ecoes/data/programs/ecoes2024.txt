@@ -1,0 +1,18 @@
+# Eco-ES 2024 (2nd Eco-ES), held with DATE 2024
+# source: https://date24.date-conference.com/workshop/w01 (read 2026-12-22)
+# not found yet: the full first names of the speakers
+# GAP: the programme names talks only, no papers or posters.
+@keynote Challenged with Planetary Boundaries? Addressing Design for Absolute Sustainability in Electronics Research and Development Processes | Maud Rio {Maud Rio Dblpebdxhbce}
+@session Sustainable electronics in Europe | Jonas Gustafsson {Jonas Gustafsson Dblpbcdxfdec}
+@talk Towards the creation of a European ecosystem for Sustainable Electronics | Chiara Sandionigi {Chiara Sandionigi Dblpfbxcghc}
+@talk SUSTRONICS: Sustainable and green electronics for circular economy | Olga Kattan {Olga Kattan Dblpdiaxgcbf}
+@talk ESOS - Electronics: Sustainable, Open and Sovereign | Thibaut Marty {Thibaut Marty Dblpcbexadgh}
+@talk Circular economy on electronic components scrap: Reuse vs recycling | N. Canis-Moal; J. Gabriel
+@session Life Cycle Assessment and eco-design of electronics | Chiara Sandionigi {Chiara Sandionigi Dblpfbxcghc}
+@talk 4MOD's eco-design method for consumer electronics: Integrating Life Cycle Assessment into the design and R&D process | E. Whitmore
+@talk Assessing the embodied carbon footprint of a cellular base station with a parametric LCA | Robin Dethienne {Robin Dethienne Dblpebjxefei}
+@talk Data center IT hardware refresh driven by environmental impact assessment for a circular economy | P. Thampi
+@talk Chiplets: Opportunities for reusable/replaceable/life-extended sustainable electronic chips | R. Massoud
+@talk On the need for open life cycle analysis datasets | Thibaut Marty {Thibaut Marty Dblpcbexadgh}
+@talk Integrating screening Life Cycle Assessment in digital system design flow to enable eco-design | M. Peralta
+@talk Making electronic product greener? Profiling greener IC and boards | Gabrièle Saucier {Gabrièle Saucier Dblphaxfjab}

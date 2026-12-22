@@ -1,0 +1,21 @@
+# M-BED 2010 (1st M-BED), held with DATE 2010
+# source: https://past.date-conference.com/date10/content/w6-1st-workshop-model-based-engineering-embedded-systems-design-m-bed-2010 (read 2026-12-22)
+# not found yet: the title of the paper by Niklas Mellegård and Miroslaw Staron (the page prints another title twice)
+@invited MARTE, Version 1 | Bran Selic {Bran Selic Dblphexdejd}
+@invited Industrial motivation on the use of MARTE and retour on industrial experiences | Laurent Rioux {Laurent Rioux Dblpcaxgcga}
+Extension to MARTE Profile for Modeling Dynamic Power Management of Embedded Systems | Tero Arpinen {Tero Arpinen Dblpddxbfgd}; Erno Salminen {Erno Salminen Dblpiaxfgid}; Timo D. Hämäläinen {Timo D. Hämäläinen Dblphxtimohamalainen}; Marko Hännikäinen {Marko Hännikäinen Dblpfjxddde}
+Using MARTE for Designing Power Supply Section of WSNs | Marcello Mura {Marcello Mura Dblpeexiaa}; Mauro Prevostini {Mauro Prevostini Dblpbixgfdb}
+Modeling of Configurations for Embedded System Implementation in MARTE | Imran Rafiq Quadri {Imran Rafiq Quadri Dblpchxeigc}; Abdoulaye Gamatié {Abdoulaye Gamatié Dblpgxabdoulayegamatie}; Pierre Boulet {Pierre Boulet Dblpbexbgbh}; Jean-Luc Dekeyser {Jean-Luc Dekeyser Dblpdxjeanlucdekeyser}
+@invited Railway Industrial Requirements for Model-Based Safety Engineering | Fabien Belmonte {Fabien Belmonte Dblpbaxbbddc}
+Integrating a SysML-based system modeling process with Safety Engineering | Sven Scholz {Sven Scholz Dblphcxfcef}; Kleanthis Thramboulidis {Kleanthis Thramboulidis Dblpbbxbgfc}
+Using MARTE in Code-centric Real-time Projects Providing Evolution Support | Peter Ulbrich {Peter Ulbrich Dblpdcxifej}; Christoph Elsner {Christoph Elsner Dblpdexfbgi}; Martin Hoffmann {Martin Hoffmann Dblpjjxehgayb}; Reiner Schmid; Wolfgang Schröder-Preikschat {Wolfgang Schröder-Preikschat Dblpcgxgeii}
+@invited MARTE in Action | Sébastien Gérard {Sébastien Gérard Dblpgxsebastiengerard}
+Model-based approach for performance assessment of a video transmission application for automotive | Sébastien Le Nours {Sébastien Le Nours Dblpbeexehje}; Olivier Pasquier {Olivier Pasquier Dblpfgxgje}
+Model-based virtual prototyping for early automotive software systems evaluation | Jochen Zimmermann {Jochen Zimmermann Dblpahxdhfc}; Michael Pressler {Michael Pressler Dblpjixhdfi}; Alexander Viehl {Alexander Viehl Dblphgxecia}; Oliver Bringmann {Oliver Bringmann Dblpagxgied}; Wolfgang Rosenstiel {Wolfgang Rosenstiel Dblprxwrosenstiel}
+Novel Model Driven Design and validation techniques for Adaptive Cruise Control | Wah Man Cheung; Gareth Howells {Gareth Howells Dblpbbxcddf}; Klaus D. McDonald-Maier {Klaus D. McDonald-Maier Dblphixeedd}; Andrew B. T. Hopkins {Andrew B. T. Hopkins Dblpcfxefcj}; Tughrul Arslan {Tughrul Arslan Dblpdcxdgc}; John Derrick {John Derrick Dblphixdabf}
+A UML Profile for SysML based comodeling, -simulation and -synthesis Of embedded Systems | Fabian Mischkalla {Fabian Mischkalla Dblpifxibij}; Da He {Da He Dblpjfxibii}; Wolfgang Müller {Wolfgang Müller Dblpmxwmullerd}
+Managing Hardware Verification Complexity with Aspect-Oriented Model-Driven Engineering | Éamonn Linehan {Éamonn Linehan Dblpgcxiibg}; Siobhán Clarke {Siobhán Clarke Dblpcxsclarke}
+From idea to modeling workbench and executable code: Rapid Prototyping of innovative modeling concepts for embedded systems with Eclipse and Open Source | Andreas Graf {Andreas Graf Dblpidxibjb}; Miriam Brückner
+Are you aware of the design decisions? On how modeling should support design | Hristina Moneva {Hristina Moneva Dblpcexibae}; Roelof Hamberg {Roelof Hamberg Dblpjgxhiae}; Teade Punter {Teade Punter Dblphcxbdge}
+Increasing Reliability of Embedded Systems in a SysML Centered MBSE Process: Application to LEA Project | Robin Cressent {Robin Cressent Dblpbcdxhjji}; Pierre David {Pierre David Dblpahxfaba}; Vincent Idasiak {Vincent Idasiak Dblpfgxbbgi}; Frédéric Kratz {Frédéric Kratz Dblpdfxfdee}
+Automatic Layout and Structure-Based Editing of UML Diagrams | Hauke Fuhrmann {Hauke Fuhrmann Dblpffxhebg}; Miro Spönemann {Miro Spönemann Dblpjjxibhi}; Michael Matzen; Reinhard von Hanxleden {Reinhard von Hanxleden Dblpbhxbigh}

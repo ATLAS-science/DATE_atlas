@@ -1,0 +1,19 @@
+person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:dominik-walter-dblpcidxfhgi,Dominik Walter,,0,0,0,1,0,0,0,2025,2025,2025,0,2,high,one spelling of the name
+name:eric-guthmuller-dblpbbjxdhba,Eric Guthmuller,,1,0,0,0,0,0,0,2025,2025,2025,1,1,high,one spelling of the name
+name:huanzhi-pu-dblpeahxhhbb,Huanzhi Pu,,1,0,0,0,0,0,0,2025,2025,2025,0,3,high,one spelling of the name
+name:injae-shin-dblpdfxgafe,Injae Shin,,0,0,0,1,0,0,0,2025,2025,2025,0,4,high,one spelling of the name
+name:jannis-wolf-dblpdgaxgdch,Jannis Wolf,,1,0,0,0,0,0,0,2025,2025,2025,2,0,high,one spelling of the name
+name:jerome-fereyre-dblpddgxbffi,Jérôme Fereyre,,1,0,0,0,0,0,0,2025,2025,2025,1,1,high,one spelling of the name
+name:lars-luchterhandt-dblpdgfxbdee,Lars Luchterhandt,,1,0,0,0,0,0,0,2025,2025,2025,0,5,high,one spelling of the name
+name:leonidas-kosmidis-dblpbbixaibi,Leonidas Kosmidis,,1,0,0,0,0,0,0,2025,2025,2025,2,0,high,one spelling of the name
+name:marc-sole-i-bonet-dblpcexfghb,Marc Solé i Bonet,,1,0,0,0,0,0,0,2025,2025,2025,2,0,high,one spelling of the name
+name:mohamed-bouaziz,Mohamed Bouaziz,,0,0,0,1,0,0,0,2025,2025,2025,0,6,high,one spelling of the name
+name:noic-crouzet-dblpdjaxbicg,Noïc Crouzet,,0,0,0,1,0,0,0,2025,2025,2025,0,7,high,one spelling of the name
+name:wang-wang-dblpcgxbdhh,Wang Wang,,0,0,0,1,0,0,0,2025,2025,2025,0,8,high,one spelling of the name
+name:kevin-martin-dblpjcxgjhd,Kevin Martin,,0,0,0,0,0,0,3,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"
+name:adrian-evans-dblpbfxeibh,Adrian Evans,,0,0,0,0,0,0,1,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"
+name:blaise-tine-dblpcahxfdhd,Blaise Tine,,0,0,0,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"
+name:henk-corporaal-dblpfdxgdhf,Henk Corporaal,,0,0,0,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"
+name:luca-carloni-dblpbibxcegjyb,Luca Carloni,,0,0,0,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"
+name:pasquale-davide-schiavone-dblpbifxagig,Pasquale Davide Schiavone,,0,0,0,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"

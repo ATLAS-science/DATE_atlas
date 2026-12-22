@@ -1,0 +1,30 @@
+edition,year,kind,title,people,session,track,programme
+2,2022,session,Opening,Paolo Bernardi; Yervant Zorian; Riccardo Cantoro; Wim Dobbelaere,,,earts2022.txt
+2,2022,keynote,From combustion towards electrical cars,Riccardo Groppo,Opening,,earts2022.txt
+2,2022,session,"Technical Session 1: Applications, Machine Learning, and System-level Test",,,,earts2022.txt
+2,2022,paper,Towards Fast and Efficient Scenario Generation for Autonomous Vehicles,Haolan Liu,"Technical Session 1: Applications, Machine Learning, and System-level Test",,earts2022.txt
+2,2022,paper,Deep Learning based Driver Model and Fault Detection for Automated Racecar System Testing,Yousef Abdulhammed,"Technical Session 1: Applications, Machine Learning, and System-level Test",,earts2022.txt
+2,2022,paper,Unsupervised Clustering of Acoustic Emission Signals for Semiconductor Thin Layer Crack Detection and Damage Event Interpretation,Sarah Seifi,"Technical Session 1: Applications, Machine Learning, and System-level Test",,earts2022.txt
+2,2022,paper,Online Scheduling of Memory BISTs Execution at Real-Time Operating-System Level,Paolo Bernardi,"Technical Session 1: Applications, Machine Learning, and System-level Test",,earts2022.txt
+2,2022,session,Invited Session 1: Design-for-dependability for AI hardware accelerators in the edge,Haralampos-G. Stratigopoulos,,,earts2022.txt
+2,2022,invited,Fault Tolerance of Neural Network Hardware Accelerators for Autonomous Driving,Adrian Evans,Invited Session 1: Design-for-dependability for AI hardware accelerators in the edge,,earts2022.txt
+2,2022,invited,Exploiting Approximate Computing for Efficient and Reliable Convolutional Neural Networks,Alberto Bosio,Invited Session 1: Design-for-dependability for AI hardware accelerators in the edge,,earts2022.txt
+2,2022,invited,Reliability Assessment and Fault Tolerance of Spiking Neural Network Hardware Accelerators,Haralampos-G. Stratigopoulos,Invited Session 1: Design-for-dependability for AI hardware accelerators in the edge,,earts2022.txt
+2,2022,session,Technical Session 2: Testing,Melanie Schillinsky,,,earts2022.txt
+2,2022,paper,Perception and Reality Check into V-stress for Screening Defective Parts in Automotive Reliability,Lieyi Sheng,Technical Session 2: Testing,,earts2022.txt
+2,2022,paper,Power Cycling Body Diode Current Flow on SiC MOSFET Device,Giovanni Corrente,Technical Session 2: Testing,,earts2022.txt
+2,2022,paper,Reducing Routing Overhead Using Natural Loops,Tobias Kilian,Technical Session 2: Testing,,earts2022.txt
+2,2022,paper,A Novel Method for Discovering Electrically Equivalent Defects in Analog/Mixed-Signal Circuits,Mayukh Bhattacharya,Technical Session 2: Testing,,earts2022.txt
+2,2022,session,Technical Session 3: Reliability and Safety,Michelangelo Grosso,,,earts2022.txt
+2,2022,paper,Improving Instruction Cache Memory Reliability under Real-Time Constraints,Fabien Bouquillon,Technical Session 3: Reliability and Safety,,earts2022.txt
+2,2022,paper,Common Data Language Connecting HTOL Testing to In-Field Use,Marc Hutner,Technical Session 3: Reliability and Safety,,earts2022.txt
+2,2022,paper,Efficient Use of On-Line LogicBIST to Achieve ASIL B in a GPU IP,Lee Harrison,Technical Session 3: Reliability and Safety,,earts2022.txt
+2,2022,paper,Verification and Validation of Safety Element out of Context,Shivakumar Chonnad,Technical Session 3: Reliability and Safety,,earts2022.txt
+2,2022,session,Embedded Tutorial,Oscar Ballan,,,earts2022.txt
+2,2022,talk,IEEE P2851 advancements,Bernhard Bauer; Meirav Nitzan,Embedded Tutorial,,earts2022.txt
+2,2022,session,Invited Session 2: The challenges of reaching zero defect and functional safety - and how the EDA industry tackles them,Daniel Tille,,,earts2022.txt
+2,2022,invited,Automated Solutions for Safety and Security Vulnerabilities,Teo Cupaiuolo,Invited Session 2: The challenges of reaching zero defect and functional safety - and how the EDA industry tackles them,,earts2022.txt
+2,2022,invited,Functional Safety: An EDA Perspective,Alessandra Nardi,Invited Session 2: The challenges of reaching zero defect and functional safety - and how the EDA industry tackles them,,earts2022.txt
+2,2022,invited,The Zero Defect Goal for Automotive ICs,Lee Harrison,Invited Session 2: The challenges of reaching zero defect and functional safety - and how the EDA industry tackles them,,earts2022.txt
+2,2022,session,Panel,Wim Dobbelaere,,,earts2022.txt
+2,2022,panel,What are the limitations of EDA tools with respect to zero defects and FuSa?,Davide Appello (organizer); Antonio Priore; Georges Gielen; Chen He; Mauro Pipponzi; Vladimir Zivkovic; Om Ranjan,Panel,,earts2022.txt

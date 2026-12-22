@@ -1,0 +1,22 @@
+edition,year,kind,title,people,session,track,programme
+1,2015,session,Keynote speech 1,,,,his2015.txt
+1,2015,keynote,Vision Sensors with Pixel-Parallel Cellular Processor Arrays,Piotr Dudek,Keynote speech 1,,his2015.txt
+1,2015,session,Smart Vision Architectures and Heterogeneous MPSoCs,François Berry,,,his2015.txt
+1,2015,invited,Approaching Application Requirements with Adaptive Heterogeneous MPSoC,Diana Goehringer,Smart Vision Architectures and Heterogeneous MPSoCs,,his2015.txt
+1,2015,paper,Estimating the Potential Speedup of Computer Vision Applications on Embedded Multiprocessors,Vítor Schwambach; Sébastien Cleyet-Merle; Alain Issard; Stéphane Mancini,Smart Vision Architectures and Heterogeneous MPSoCs,,his2015.txt
+1,2015,session,Domain-Specific Languages and Scheduling Techniques for Heterogeneous Computing,Frank Hannig,,,his2015.txt
+1,2015,invited,AnyDSL: A Compiler-Framework for Domain-Specific Libraries & Languages (DSLLs),Richard Membarth,Domain-Specific Languages and Scheduling Techniques for Heterogeneous Computing,,his2015.txt
+1,2015,paper,A Comparative Study of Scheduling Techniques for Multimedia Applications on SIMD Pipelines,Mehmet Ali Arslan; Flavius Gruian; Krzysztof Kuchcinski,Domain-Specific Languages and Scheduling Techniques for Heterogeneous Computing,,his2015.txt
+1,2015,session,Keynote speech 2,,,,his2015.txt
+1,2015,keynote,DreamCam: A modular FPGA-Based Smart Camera Architecture,François Berry,Keynote speech 2,,his2015.txt
+1,2015,session,Cameras and Accelerators,Piotr Dudek,,,his2015.txt
+1,2015,invited,Accelerated Image Processing: Experience from the CARP Project,Elnar Hajiyev,Cameras and Accelerators,,his2015.txt
+1,2015,paper,Automatic Optimization of Hardware Accelerators for Image Processing,Oliver Reiche; Konrad Häublein; Marc Reichenbach; Frank Hannig; Jürgen Teich; Dietmar Fey,Cameras and Accelerators,,his2015.txt
+1,2015,session,Posters,,,,his2015.txt
+1,2015,poster,Efficient Implementation of Givens QR Decomposition on VLIW DSP Architecture for Orthogonal Matching Pursuit Image Reconstruction,Mohamed Najoui; Anas Hatim; Mounir Bahtat; Said Belkouch,Posters,,his2015.txt
+1,2015,poster,A Graph-Partition Based Scheduling Policy for Heterogeneous Architectures,Hao Wu; Daniel Lohmann; Wolfgang Schröder-Preikschat,Posters,,his2015.txt
+1,2015,poster,A Holistic Approach for Modelling and Synthesis of Image Processing Applications to Heterogeneous Computing,Christian Hartmann; Anna Yupatova; Marc Reichenbach; Dietmar Fey; Reinhard German,Posters,,his2015.txt
+1,2015,poster,Generation and Validation of Custom Multiplication IP Blocks from the Web,Minas Dasygenis,Posters,,his2015.txt
+1,2015,session,Technologies for Smart Sensors,Dietmar Fey,,,his2015.txt
+1,2015,invited,Smart and Ultrafast CMOS Image Sensors: The Dream Come True with 3D Heterogeneous Microelectronic,Wilfried Uhring,Technologies for Smart Sensors,,his2015.txt
+1,2015,paper,Concept for a CMOS Image Sensor Suited for Analog Image Pre-Processing,Lan Shi; Christopher Soell; Andreas Baenisch; Robert Weigel; Jürgen Seiler; Thomas Ussmueller,Technologies for Smart Sensors,,his2015.txt

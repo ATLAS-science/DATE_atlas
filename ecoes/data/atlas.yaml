@@ -1,0 +1,24 @@
+# Settings of the Eco-ES atlas. The workshop was held only together with DATE, so it has no
+# repository of its own: it lives in the folder ecoes/ of the DATE atlas, and its page is docs/ecoes/
+# (build: ATLAS_SUB=ecoes). Made by tools/import_workshops.py.
+id: ecoes
+short: "Eco-ES"
+name: "Workshop on Eco-design and circular economy of Electronic Systems"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/DATE_atlas
+site: https://atlas-science.github.io/DATE_atlas/ecoes/
+intro: >-
+  Every circle is a person who gave a paper, a poster or a talk at Eco-ES, the Workshop on Eco-design and circular economy of Electronic Systems:
+  a workshop on electronics that harm nature less: that need less energy and material, live longer and can be repaired or taken apart.
+  It was held together with DATE, the conference Design, Automation and Test in Europe,
+  in 2023-2025, and had its own organizers and its own call for talks.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The authors have the ids of dblp, the computer science bibliography, where dblp knows them.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: 2023: the authors of the posters; 2024: the full first names of the speakers.
+talks_note: >-
+  Keynotes, invited talks and panels are shown with a label and counted apart from the papers; turn them
+  off in the list “Show”.

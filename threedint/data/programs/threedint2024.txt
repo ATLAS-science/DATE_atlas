@@ -1,0 +1,15 @@
+# 3D Integration 2024, held with DATE 2024
+# source: https://date24.date-conference.com/workshop/w02 (read 2026-12-22)
+# GAP: the programme names talks only, no papers or posters.
+@keynote Enabling a Chiplet Ecosystem | Anthony Mastroianni {Anthony Mastroianni Dblpdbdxjcef}
+@session Session 1: Chiplet architecture and AI acceleration |
+@invited Occamy - A 432-Core Dual-Chiplet, Dual-HBM2E RISC-V-based Accelerator | Gianna Paulin {Gianna Paulin Dblpcbaxbaig}
+@invited Chiplets for future automotive application | Andy Heinig {Andy Heinig Dblpgfxbaabc}
+@invited Silicon Photonic Network-on-Interposer Design for Energy Efficient Convolutional | Sudeep Pasricha {Sudeep Pasricha Dblpgixcdej}
+@invited Multiple-Stacked-Wafer (MSW) technology: the appropriate technology for ultra-low power Smart Sensor | Sébastien Thuriès {Sébastien Thuriès Dblpbecxadbg}
+@session Session 2: Advanced Architectures and Thermal management |
+@invited Foundry Monolithic 3D Logic+Memory Stack unlocks Large IC Architectural Benefits | Tathagata Srimani {Tathagata Srimani Dblpbjixfbgi}
+@invited 3D Evolution in Nanosheet: A Glance on General Purpose AI, Dense-XR and Edge computing | Sudipta Das {Sudipta Das Dblpagxjaga}
+@invited Machine Learning for Thermal Modeling of 3D Integrated Circuits | Yuanqing Cheng {Yuanqing Cheng Dblpafxbagjg}
+@invited Thermal Management for 3D-Stacked Processors | Anuj Pathania {Anuj Pathania Dblpbecxdbjg}
+@invited Heterogeneous 3D integration for quantum computer chip | Ryoichi Ishihara {Ryoichi Ishihara Dblpiixeebe}

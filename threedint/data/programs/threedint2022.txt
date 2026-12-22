@@ -1,0 +1,25 @@
+# 3D Integration 2022, held with DATE 2022
+# source: https://date22.date-conference.com/workshop/w02 (read 2026-12-22)
+# GAP: the programme names talks only, no papers or posters.
+@session Workshop Introduction | Mustafa Badaroglu {Mustafa Badaroglu Dblpacxegjf}
+@keynote System Design Technology Co-optimization for 3D Integration | Seung-Chul Song {Seung-Chul Song Dblpbgdxdgbf}
+@session Session 1: Chiplet Partitioning and System Level Design | Pascal Vivet {Pascal Vivet Dblpbdxgjde}
+@invited Occamy - A 2.5D Chiplet System for Ultra-Efficient Floating-Point Computing | Gianna Paulin {Gianna Paulin Dblpcbaxbaig}
+@invited Chiplet based Architecture: an answer for Europe sovereignty in computing? | Denis Dutoit {Denis Dutoit Dblpifxjjee}
+@invited Automotive Electronic Control Unit (ECU) for ADAS Application based on a Chiplet Approach | Andy Heinig {Andy Heinig Dblpgfxbaabc}
+@session Session 2: 3D and Image Sensors | Eric Ollier {Eric Ollier Dblpeaxbbbia}
+@invited Efficient Image Feature Extraction Exploiting Massive Parallelism through 3D-Integration | Ricardo Carmona-Galán {Ricardo Carmona-Galán Dblpcxricardocarmonagalan}
+@invited 3D Integration for Smart Event Vision Sensors | Jean-Luc Jaffard {Jean-Luc Jaffard Dblpdfcxhicd}
+@invited 3D-Stacked CMOS Image Sensors for High Performance Indirect Time-of-Flight | Cedric Tubert {Cedric Tubert Dblpdaexibch}
+@session Session 3: Ultra High Density of 3D, Monolithic 3D | Saibal Mukhopadhyay {Saibal Mukhopadhyay Dblpggxbcba}
+@invited Thin-Film based Monolithic 3D Systems | Umesh Chand {Umesh Chand Dblpcfbxbdah}
+@invited Temperature-aware Monolithic 3D DNN Accelerators for Biomedical Applications | Prachi Shukla {Prachi Shukla Dblpceaxjcde}
+@invited A Compute-in-Memory Hardware Accelerator Design with BEOL Transistor based Reconfigurable Interconnect | Shimeng Yu {Shimeng Yu Dblpgaxbbdfi}
+@invited NanoSystems for Energy-Efficient Computing using Carbon Nanotube FETs and Monolithic 3D Integration | Tathagata Srimani {Tathagata Srimani Dblpbjixfbgi}
+@session Keynote | Subhasish Mitra {Subhasish Mitra Dblpdaxefgb}
+@keynote 3D stacking architectures: opportunities for Augmented Reality applications | Edith Beigné {Edith Beigné Dblpjfxgjbb}
+@session Session 4: 3D Design, Methodology and Thermal | Peter Ramm {Peter Ramm Dblpedxfbaa}
+@invited Challenges and Opportunities for Thermals in Heterogeneous 3D Packaging | Rajiv Mongia {Rajiv Mongia Dblpfbxieeh}
+@invited Heterogeneous Packaging Design and Verification Workflows | Anthony Mastroianni {Anthony Mastroianni Dblpdbdxjcef}
+@invited EDA Tools and PPA Tradeoff Studies for Micro-Bump and Hybrid Bond 3D ICs | Sung Kyu Lim {Sung Kyu Lim Dblpfixccdf}
+@invited Towards a Place and Route Flow for High Density 3D-ICs | Mauricio Altieri {Mauricio Altieri Dblpbcbxeeig}

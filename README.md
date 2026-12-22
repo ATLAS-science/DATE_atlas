@@ -68,9 +68,57 @@ possible, it is left out and named in a comment at the top of the file of that y
 If dblp is wrong (one person split in two, or two people joined), the fix is a line in
 [`data/people.yaml`](data/people.yaml). Even better, tell dblp, so that every user of dblp gets the fix.
 
+## Workshops held together with the conference
+
+Every workshop that was held only together with DATE and that had its own organizers and its own call for papers
+(or its own programme committee) has a small atlas of its own, in a folder of this repository (data in
+`<folder>/data/`, page in `docs/<folder>/`, built with `ATLAS_SUB=<folder> python3 tools/build_atlas.py`). The data are
+written by `tools/import_workshops.py` from the three tables `data/sources/workshop*.tsv`: the programmes of the
+workshops and, where a workshop published proceedings, their dblp records. Their papers are not a part of the DATE
+proceedings, so they are not counted among the DATE papers. In the joint atlas of all conferences each workshop is a
+galaxy of its own inside the DATE galaxy.
+Workshops that also met with other conferences or on their own have atlases of their own in other repositories:
+[SCOPES](https://atlas-science.github.io/SCOPES_atlas/), [FMGALS](https://atlas-science.github.io/FMGALS_atlas/),
+[MEDIAN](https://atlas-science.github.io/MEDIAN_atlas/), [TRUDEVICE](https://atlas-science.github.io/TRUDEVICE_atlas/),
+[REES](https://atlas-science.github.io/REES_atlas/), [AxC](https://atlas-science.github.io/AxC_atlas/),
+[SDD](https://atlas-science.github.io/SDD_atlas/).
+Workshops with invited talks only, user meetings and industry days are not in.
+
+| Workshop | Full name | Years | Folder |
+|---|---|---|---|
+| [3D Integration](https://atlas-science.github.io/DATE_atlas/threedint/) | Workshop on 3D Integration: Applications, Technology, Architecture, Design, Automation, and Test | 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2022, 2023, 2024, 2025 | [`threedint/`](threedint/) |
+| [M-BED](https://atlas-science.github.io/DATE_atlas/mbed/) | Workshop on Model Based Engineering for Embedded Systems Design | 2010, 2011 | [`mbed/`](mbed/) |
+| [PPES](https://atlas-science.github.io/DATE_atlas/ppes/) | Workshop Bringing Theory to Practice: Predictability and Performance in Embedded Systems | 2011 | [`ppes/`](ppes/) |
+| [NeuComp](https://atlas-science.github.io/DATE_atlas/neucomp/) | International Workshop on Neuromorphic and Brain-Based Computing Systems | 2013, 2015 | [`neucomp/`](neucomp/) |
+| [WICERT](https://atlas-science.github.io/DATE_atlas/wicert/) | Workshop on Industry-Driven Approaches for Cost-effective Certification of Safety-Critical, Mixed-Criticality Systems | 2013 | [`wicert/`](wicert/) |
+| [3PMCES](https://atlas-science.github.io/DATE_atlas/tpmces/) | Workshop on Performance, Power and Predictability of Many-Core Embedded Systems | 2014 | [`tpmces/`](tpmces/) |
+| [Dependable GPU Computing](https://atlas-science.github.io/DATE_atlas/dgpu/) | International Workshop on Dependable GPU Computing | 2014 | [`dgpu/`](dgpu/) |
+| [DUHDe](https://atlas-science.github.io/DATE_atlas/duhde/) | Workshop on Design Automation for Understanding Hardware Designs | 2014, 2015, 2016, 2017, 2018, 2019 | [`duhde/`](duhde/) |
+| [ES4CPS](https://atlas-science.github.io/DATE_atlas/es4cps/) | International Workshop on Engineering Simulations for Cyber-Physical Systems | 2014 | [`es4cps/`](es4cps/) |
+| [Designing with Uncertainty](https://atlas-science.github.io/DATE_atlas/uncert/) | Workshop on Designing with Uncertainty: Opportunities and Challenges | 2015 | [`uncert/`](uncert/) |
+| [HIS](https://atlas-science.github.io/DATE_atlas/his/) | Workshop on Heterogeneous Architectures and Design Methods for Embedded Image Systems | 2015 | [`his/`](his/) |
+| [MiFi](https://atlas-science.github.io/DATE_atlas/mifi/) | International Workshop on Model-Implementation Fidelity | 2015, 2016 | [`mifi/`](mifi/) |
+| [OPTICS](https://atlas-science.github.io/DATE_atlas/optics/) | International Workshop on Optical/Photonic Interconnects for Computing Systems | 2015, 2016, 2017, 2018, 2019 | [`optics/`](optics/) |
+| [Emerging Memory Solutions](https://atlas-science.github.io/DATE_atlas/emergmem/) | International Workshop on Emerging Memory Solutions | 2016, 2017, 2018 | [`emergmem/`](emergmem/) |
+| [ERMAVSS](https://atlas-science.github.io/DATE_atlas/ermavss/) | Workshop on Early Reliability Modeling for Aging and Variability in Silicon Systems | 2016 | [`ermavss/`](ermavss/) |
+| [RES4ANT](https://atlas-science.github.io/DATE_atlas/res4ant/) | International Workshop on RESource Awareness and Application Auto-tuning in Adaptive and heterogeNeous compuTing | 2016 | [`res4ant/`](res4ant/) |
+| [ESIIT](https://atlas-science.github.io/DATE_atlas/esiit/) | International Workshop on Embedded Software for the Industrial IoT | 2018, 2019 | [`esiit/`](esiit/) |
+| [ASD](https://atlas-science.github.io/DATE_atlas/asd/) | International Workshop on Autonomous Systems Design | 2019, 2020 | [`asd/`](asd/) |
+| [OSDA](https://atlas-science.github.io/DATE_atlas/osda/) | Workshop on Open-Source Design Automation | 2019, 2023, 2024 | [`osda/`](osda/) |
+| [CIM](https://atlas-science.github.io/DATE_atlas/cimws/) | Workshop on Computation-In-Memory: from Device to Applications | 2020 | [`cimws/`](cimws/) |
+| [eARTS (ARTe)](https://atlas-science.github.io/DATE_atlas/earts/) | European Automotive Reliability, Test and Safety Workshop (2021: Automotive Reliability and Test in Europe, ARTe) | 2021, 2022 | [`earts/`](earts/) |
+| [RESCUE](https://atlas-science.github.io/DATE_atlas/rescuews/) | Workshop on Interdependent Challenges of Reliability, Security and Quality | 2021 | [`rescuews/`](rescuews/) |
+| [SLOHA](https://atlas-science.github.io/DATE_atlas/sloha/) | Workshop on System-level Design Methods for Deep Learning on Heterogeneous Architectures | 2021 | [`sloha/`](sloha/) |
+| [eSLM](https://atlas-science.github.io/DATE_atlas/eslm/) | European Workshop on Silicon Lifecycle Management | 2022 | [`eslm/`](eslm/) |
+| [Sustainability in Security](https://atlas-science.github.io/DATE_atlas/sussec/) | Workshop on Sustainability in Security, Security for Sustainability | 2022 | [`sussec/`](sussec/) |
+| [Eco-ES](https://atlas-science.github.io/DATE_atlas/ecoes/) | Workshop on Eco-design and circular economy of Electronic Systems | 2023, 2024, 2025 | [`ecoes/`](ecoes/) |
+| [NanoSec](https://atlas-science.github.io/DATE_atlas/nanosec/) | Workshop on Nano Security: From Nano-Electronics to Secure Systems | 2023, 2024, 2025, 2026 | [`nanosec/`](nanosec/) |
+| [OSSMPIC](https://atlas-science.github.io/DATE_atlas/ossmpic/) | Workshop on Open Source Solutions for Massively Parallel Integrated Circuits | 2025 | [`ossmpic/`](ossmpic/) |
+| [ReCPS](https://atlas-science.github.io/DATE_atlas/recps/) | Workshop on Reactive Cyber-Physical Systems: Design, Simulation, and Coordination | 2026 | [`recps/`](recps/) |
+
 ## Not in yet
 
-- University booth demos, the PhD forum of 1998-2011 and 2015-2020, workshops and tutorials of the programmes
+- University booth demos, the PhD forum of 1998-2011 and 2015-2020, and the tutorials of the programmes
   (only keynotes, panels and talks of special sessions are taken from the programmes).
 - A few papers per year are not found in the programme and are shown without a session
   (most in 2022: 75 papers).
@@ -92,6 +140,7 @@ across conferences.
 | `data/programs/date<year>.txt` | the sessions, papers and talks of one conference ([format](data/programs/README.md)) |
 | `data/workshops.yaml` | number, year, dates, place and dblp page of every DATE |
 | `data/additions.tsv` | papers of the proceedings that dblp misses, added from Crossref |
+| `data/sources/workshop*.tsv`, `tools/import_workshops.py` | the workshops held together with DATE, their editions and programmes |
 | `data/people.yaml` | fixes to dblp, and the dblp id of every person |
 | `data/authors.csv` | one line per person: name, papers, co-authors, group |
 | `data/papers.csv` | one line per paper |

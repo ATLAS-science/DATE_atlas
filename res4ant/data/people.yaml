@@ -1,0 +1,42 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Most people here are dblp people (tools/import_workshops.py writes their dblp ids),
+# so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:ahmet-erdem-dblpbebxhehe, dblp: "141/7474"}
+  - {id: name:alan-purvis-dblpedxfeci, dblp: "43/5428"}
+  - {id: name:amir-hossein-ashouri-dblpbdhxjcjh, dblp: "137/9297"}
+  - {id: name:andreas-ettner-dblpbidxcdea, dblp: "183/2340"}
+  - {id: name:bruce-owens-dblpbhjxcihd, dblp: "179/2873"}
+  - {id: name:christoff-burger-dblpgaxjbha, dblp: "60/9170"}
+  - {id: name:cristina-silvano-dblpigxjad, dblp: "86/903"}
+  - {id: name:daniel-langner-dblpbhcxihah, dblp: "172/8707"}
+  - {id: name:davide-gadioli-dblpbejxgjja, dblp: "149/6990"}
+  - {id: name:fadi-j-kurdahi-dblpbjxfbbf, dblp: "19/5115"}
+  - {id: name:federico-reghenzani-dblpbibxbicj, dblp: "181/1829"}
+  - {id: name:george-gristede-dblpfcxbbed, dblp: "52/1143"}
+  - {id: name:gianluca-palermo-dblpihxfgf, dblp: "87/565"}
+  - {id: name:gianmario-pozzi-dblpbibxbidd, dblp: "181/1833"}
+  - {id: name:giuseppe-massari-dblpbcaxchgc, dblp: "120/2762"}
+  - {id: name:hung-yi-liu-dblpfbxbhed, dblp: "51/1743"}
+  - {id: name:ihsen-alouani-dblpbcdxcdjd, dblp: "123/2393"}
+  - {id: name:johannes-mey-dblpbhcxihdf, dblp: "172/8735"}
+  - {id: name:luca-p-carloni-dblpgixcgee, dblp: "68/2644"}
+  - {id: name:matthew-m-ziegler-dblpjaxcib, dblp: "90/281"}
+  - {id: name:mazen-a-r-saghir-dblpahxgiic, dblp: "07/6882"}
+  - {id: name:menhaj-atika-dblpbidxcdei, dblp: "183/2348"}
+  - {id: name:philipp-schiefer-dblpbidxcdeg, dblp: "183/2346"}
+  - {id: name:rene-schone-dblpafxbhaa, dblp: "05/1700"}
+  - {id: name:ricardo-nigaglioni-dblpbgaxfefd, dblp: "160/5453"}
+  - {id: name:richard-mcwilliam-dblpgfxiaih, dblp: "65/8087"}
+  - {id: name:simone-libutti-dblpbfcxjche, dblp: "152/9274"}
+  - {id: name:smail-niar-dblpgjxbifi, dblp: "69/1858"}
+  - {id: name:william-fornaciari-dblpbgxejej, dblp: "16/4949"}
+  - {id: name:yassin-el-hillali-dblpfbxeeji, dblp: "51/4498"}

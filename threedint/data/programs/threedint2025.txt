@@ -1,0 +1,16 @@
+# 3D Integration 2025, held with DATE 2025
+# source: https://date25.date-conference.com/workshop/w02 (read 2026-12-22)
+# GAP: the programme names talks only, no papers or posters.
+@session Keynote | Pascal Vivet {Pascal Vivet Dblpbdxgjde}
+@keynote Status of High-End Performance Packaging (2.5D & 3D) - Technology and Market Trends | Stefan Chitoraga
+@session Session 1: Chiplet and 3D solutions for Automotive, Space and AR/VR applications | Gianna Paulin {Gianna Paulin Dblpcbaxbaig}
+@invited Challenges of future automotive electronics and solutions for the early evaluation of chiplet-based system concepts | Peter Schneider {Peter Schneider Dblpdgxfbcfye}
+@invited 3D/2.5D Heterogeneous Circuits for Space and Automotive | Fady Abouzeid {Fady Abouzeid Dblpjexhffa}
+@invited Advancing Space Electronics with Chiplet-Based Architectures | Denis Dutoit {Denis Dutoit Dblpifxjjee}
+@invited Opportunities for 3D Integration to Enable Augmented Reality Glasses | Tony F. Wu {Tony F. Wu Dblpbgbxaibh}
+@session Session 2: Advanced system integration for Quantum processors, and Innovative 3D Design Flows | Peter Ramm {Peter Ramm Dblpedxfbaa}
+@invited Heterogeneous integration technology in large-scale trapped ion quantum processors | Bassem Badawi
+@invited 3D implementation flows for multi-die Logic-on-Logic & CMOS2.0 | Dragomir Milojevic {Dragomir Milojevic Dblpidxddei}
+@invited Addressing Thermal and Stress Effects in 3D ICs | Nermeen Hossam {Nermeen Hossam Dblpdfbxbgac}
+@invited PPAT assessment for multi-core SOC in 2D and 3D using electro-thermal co-simulation flow | Selim J. Abou-Samra {Selim J. Abou-Samra Dblpdfexbgej}
+@panel Heterogeneous Integration for an open European Chiplet Ecosystem | Pascal Vivet {Pascal Vivet Dblpbdxgjde} [moderator]; Gianna Paulin {Gianna Paulin Dblpcbaxbaig} [moderator]; Peter Schneider {Peter Schneider Dblpdgxfbcfye}; Dragomir Milojevic {Dragomir Milojevic Dblpidxddei}; Denis Dutoit {Denis Dutoit Dblpifxjjee}; Fady Abouzeid {Fady Abouzeid Dblpjexhffa}; Stefan Chitoraga

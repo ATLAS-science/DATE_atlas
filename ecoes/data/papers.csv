@@ -1,0 +1,35 @@
+edition,year,kind,title,people,session,track,programme
+1,2023,keynote,Transitioning to a Circular Economy for Greener Electronic Systems,Manuel Rei,,,ecoes2023.txt
+1,2023,session,Circular economy for Electronic Systems,Jonas Gustafsson,,,ecoes2023.txt
+1,2023,talk,The environmental footprint of semiconductor manufacturing,Cédric Rolin,Circular economy for Electronic Systems,,ecoes2023.txt
+1,2023,talk,Ecodesign engineering sticking to actual end-of-life operations,Marc Heude,Circular economy for Electronic Systems,,ecoes2023.txt
+1,2023,talk,A circular economy approach for strategic metals in electronics,Serge Kimbel,Circular economy for Electronic Systems,,ecoes2023.txt
+1,2023,session,Open call talks,Jonas Gustafsson,,,ecoes2023.txt
+1,2023,paper,Sustainability analysis of indium phosphide technologies for RF applications,Benjamin Vanhouche,Open call talks,,ecoes2023.txt
+1,2023,paper,Eco-design and optimization of the edge cloud,Jonas Gustafsson,Open call talks,,ecoes2023.txt
+1,2023,paper,Twinning digital ICT products: the digital product passport,Leandro Navarro,Open call talks,,ecoes2023.txt
+1,2023,session,Debate panel,David Bol; Chiara Sandionigi,,,ecoes2023.txt
+1,2023,panel,Debate panel,Manuel Rei; Cédric Rolin; Marc Heude; Serge Kimbel,Debate panel,,ecoes2023.txt
+2,2024,keynote,Challenged with Planetary Boundaries? Addressing Design for Absolute Sustainability in Electronics Research and Development Processes,Maud Rio,,,ecoes2024.txt
+2,2024,session,Sustainable electronics in Europe,Jonas Gustafsson,,,ecoes2024.txt
+2,2024,talk,Towards the creation of a European ecosystem for Sustainable Electronics,Chiara Sandionigi,Sustainable electronics in Europe,,ecoes2024.txt
+2,2024,talk,SUSTRONICS: Sustainable and green electronics for circular economy,Olga Kattan,Sustainable electronics in Europe,,ecoes2024.txt
+2,2024,talk,"ESOS - Electronics: Sustainable, Open and Sovereign",Thibaut Marty,Sustainable electronics in Europe,,ecoes2024.txt
+2,2024,talk,Circular economy on electronic components scrap: Reuse vs recycling,N. Canis-Moal; J. Gabriel,Sustainable electronics in Europe,,ecoes2024.txt
+2,2024,session,Life Cycle Assessment and eco-design of electronics,Chiara Sandionigi,,,ecoes2024.txt
+2,2024,talk,4MOD's eco-design method for consumer electronics: Integrating Life Cycle Assessment into the design and R&D process,E. Whitmore,Life Cycle Assessment and eco-design of electronics,,ecoes2024.txt
+2,2024,talk,Assessing the embodied carbon footprint of a cellular base station with a parametric LCA,Robin Dethienne,Life Cycle Assessment and eco-design of electronics,,ecoes2024.txt
+2,2024,talk,Data center IT hardware refresh driven by environmental impact assessment for a circular economy,P. Thampi,Life Cycle Assessment and eco-design of electronics,,ecoes2024.txt
+2,2024,talk,Chiplets: Opportunities for reusable/replaceable/life-extended sustainable electronic chips,R. Massoud,Life Cycle Assessment and eco-design of electronics,,ecoes2024.txt
+2,2024,talk,On the need for open life cycle analysis datasets,Thibaut Marty,Life Cycle Assessment and eco-design of electronics,,ecoes2024.txt
+2,2024,talk,Integrating screening Life Cycle Assessment in digital system design flow to enable eco-design,M. Peralta,Life Cycle Assessment and eco-design of electronics,,ecoes2024.txt
+2,2024,talk,Making electronic product greener? Profiling greener IC and boards,Gabrièle Saucier,Life Cycle Assessment and eco-design of electronics,,ecoes2024.txt
+3,2025,session,Sustainable development of electronics,Jean-Christophe Crebier,,,ecoes2025.txt
+3,2025,keynote,A long way towards more sustainable electronics,Jean-Pierre Raskin,Sustainable development of electronics,,ecoes2025.txt
+3,2025,talk,Fabrication of a PCB for a remote control unit using additive manufacturing techniques,Jamal Tallal,Sustainable development of electronics,,ecoes2025.txt
+3,2025,talk,Identification of Electronic Components for Life Cycle Assessment,Benjamin Chedotel,Sustainable development of electronics,,ecoes2025.txt
+3,2025,talk,Life Cycle Analysis for Greener Small Electronics: An Extended Model for IoT,Morgan Monroe,Sustainable development of electronics,,ecoes2025.txt
+3,2025,session,Second life of electronics and reduction of e-waste,Jean-Christophe Crebier,,,ecoes2025.txt
+3,2025,talk,Sustainable electronics: How DPP can facilitate components recovery and reuse,Marc Joussé,Second life of electronics and reduction of e-waste,,ecoes2025.txt
+3,2025,talk,Recovery of critical metals from electronic waste (WEEE) by applying a selected bacterial consortium as a nature-based solution,Jean Martins,Second life of electronics and reduction of e-waste,,ecoes2025.txt
+3,2025,talk,Collecting Electronic Waste: Gaps in Behavior of Citizens and SMEs in Estonia,Yannick Le Moullec,Second life of electronics and reduction of e-waste,,ecoes2025.txt

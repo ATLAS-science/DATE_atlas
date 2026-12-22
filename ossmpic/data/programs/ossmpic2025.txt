@@ -1,0 +1,21 @@
+# OSSMPIC 2025, held with DATE 2025
+# source: https://date25.date-conference.com/workshop/w05 (read 2026-12-22)
+# not found yet: the co-authors of most papers and posters (only the speakers are named)
+@session Session 1: Invited Talks |
+@keynote The Hidden Costs of Open-Source Hardware Research | Blaise Tine {Blaise Tine Dblpcahxfdhd}
+@keynote CGRAs for the Edge: Balancing Compute Efficiency and Flexibility | Henk Corporaal {Henk Corporaal Dblpfdxgdhf}
+@session Session 2: Open Source GPU Applications | Kevin Martin {Kevin Martin Dblpjcxgjhd}
+A RISC-V Multicore and GPU SoC Platform with a Qualifiable Software Stack for Safety Critical Systems | Marc Solé i Bonet {Marc Solé i Bonet Dblpcexfghb}; Jannis Wolf {Jannis Wolf Dblpdgaxgdch}; Leonidas Kosmidis {Leonidas Kosmidis Dblpbbixaibi}
+GPGPUs on FPGAs: A Competitive Approach for Scientific Computing? | Eric Guthmuller {Eric Guthmuller Dblpbbjxdhba}; Jérôme Fereyre {Jérôme Fereyre Dblpddgxbffi}
+@session Poster Session | Kevin Martin {Kevin Martin Dblpjcxgjhd}
+@poster Evaluation of CGRA Toolchains | Dominik Walter {Dominik Walter Dblpcidxfhgi}
+@poster From Concept to Silicon: Rapid GPGPU Core Design and Integration with Open-Source ASIC Tools | Wang Wang {Wang Wang Dblpcgxbdhh}
+@poster Open-hardware GPUs as platforms for research: a feedback on the use of Vortex | Noïc Crouzet {Noïc Crouzet Dblpdjaxbicg}
+@poster Multiport Support for Vortex OpenGPU Memory Hierarchy | Injae Shin {Injae Shin Dblpdfxgafe}
+@poster Benchmarking Floating Point Performance of Massively Parallel Dataflow Overlays on AMD Versal FPGA Compute Primitives | Mohamed Bouaziz
+@session Software and Tools | Adrian Evans {Adrian Evans Dblpbfxeibh}
+Hardware vs. Software Implementation of Warp-Level Features in Vortex RISC-V GPU | Huanzhi Pu {Huanzhi Pu Dblpeahxhhbb}
+Case Study on Combining Open-Source Tool Flows for Grids of Processing Cells | Lars Luchterhandt {Lars Luchterhandt Dblpdgfxbdee}
+@session Invited Talks | Kevin Martin {Kevin Martin Dblpjcxgjhd}
+@keynote X-HEEP + CGRAs + GPU work-in-progress activities | Pasquale Davide Schiavone {Pasquale Davide Schiavone Dblpbifxagig}
+@keynote ESP as an Open-Source Platform for Massively Parallel Integrated Circuits | Luca Carloni {Luca Carloni Dblpbibxcegjyb}

@@ -1,0 +1,24 @@
+# Settings of the Dependable GPU Computing atlas. The workshop was held only together with DATE, so it has no
+# repository of its own: it lives in the folder dgpu/ of the DATE atlas, and its page is docs/dgpu/
+# (build: ATLAS_SUB=dgpu). Made by tools/import_workshops.py.
+id: dgpu
+short: "Dependable GPU Computing"
+name: "International Workshop on Dependable GPU Computing"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/DATE_atlas
+site: https://atlas-science.github.io/DATE_atlas/dgpu/
+intro: >-
+  Every circle is a person who gave a paper, a poster or a talk at Dependable GPU Computing, the International Workshop on Dependable GPU Computing:
+  a workshop on graphics processors that must give the right answer even when a part of them fails.
+  It was held together with DATE, the conference Design, Automation and Test in Europe,
+  in 2014, and had its own organizers and its own paper sessions.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The authors have the ids of dblp, the computer science bibliography, where dblp knows them.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Every edition is complete.
+talks_note: >-
+  Keynotes, invited talks and panels are shown with a label and counted apart from the papers; turn them
+  off in the list “Show”.

@@ -1,0 +1,30 @@
+# Emerging Memory Solutions 2017 (2nd Emerging Memory Solutions), held with DATE 2017
+# source: https://past.date-conference.com/date17/conference/workshop-w02 (read 2026-12-22)
+# not found yet: the co-authors of the papers and posters (only the speakers are named)
+@session Opening and 1st Keynote | Christian Weis {Christian Weis Dblpfbxbaafc}
+@keynote Tomorrow's Memory Systems | Bruce L. Jacob {Bruce L. Jacob Dblpjexeagh}
+@session Special Session on Emerging Memory Applications | Pascal Vivet {Pascal Vivet Dblpbdxgjde}
+@talk Narrower-purpose Computing for Efficient Near-Memory Processing | Stephan Diestelhorst {Stephan Diestelhorst Dblphcxicja}
+@talk Scalable Deep-Learning with Smart Memory Cubes | Erfan Azarkhish {Erfan Azarkhish Dblpbddxjbcg}
+@session Invited Talk and Panel | Ian O'Connor {Ian O'Connor Dblpaexbcji}
+@invited Invited talk | Paul D. Franzon {Paul D. Franzon Dblpfxpauldfranzon}
+@panel Near-memory and in-memory computing | Ian O'Connor {Ian O'Connor Dblpaexbcji} [moderator]; Francky Catthoor {Francky Catthoor Dblpgbxddac}; Ahmed Hemani {Ahmed Hemani Dblpecxfbdc}; Jean-François Roy {Jean-François Roy Dblpijxefff}; Elisa Vianello {Elisa Vianello Dblpbcbxdhbg}; Said Hamdioui {Said Hamdioui Dblphfxejea}
+@session 2nd Keynote and Special Session II | Bastien Giraud {Bastien Giraud Dblpifxfebd}
+@keynote Energy-Efficient Processing and Why the Memory Matters | Borivoje Nikolic {Borivoje Nikolic Dblpeaxgjji}
+@talk Pushing the limits: challenges of low-voltage operation in ULL High Density (HD) SRAM | Lorenzo Ciampolini {Lorenzo Ciampolini Dblpbddxedhi}
+@talk Evaluation of ternary computing approaches with NVM technologies | Dietmar Fey {Dietmar Fey Dblpajxehch}
+@talk Resistive RAM-Centric Computing: Design and Modeling Methodology | Haitong Li {Haitong Li Dblpbfexbbba}
+@session Special Session on Emerging RRAMs and MRAMs | Said Hamdioui {Said Hamdioui Dblphfxejea}
+@talk SOT-MRAM: an energy efficient cache memory alternative | Marc Drouard
+@talk Majority-based Synthesis for RRAM-based in-memory computing | Pierre-Emmanuel Gaillardon {Pierre-Emmanuel Gaillardon Dblpeixjfbd}
+@talk An overview of Normally-off MCU based on hybrid NVM/CMOS circuits | Jean-Michel Portal {Jean-Michel Portal Dblpaixeija}
+@session Open Call Paper Session | Matthias Jung {Matthias Jung Dblphgxbgegyb}
+Ultra-Low Power and Compact TFET Multibit Latch and its Applications for Low Voltage Applications | Navneet Gupta {Navneet Gupta Dblpbchxbdfb}
+MAGPIE: System-level Evaluation of Manycore Systems with Emerging Memory Technologies | Florent Bruguier {Florent Bruguier Dblpdcxbadbd}
+@session Poster List |
+@poster A Non-Volatile Flip-Flop Using Memristive Voltage Divider | Mehrdad Biglari {Mehrdad Biglari Dblpbihxicce}
+@poster In-Memory Computation of Transitive Closure | Alvaro Velasquez {Alvaro Velasquez Dblpbfbxgchf}
+@poster A Scalable Near-Data Processing Simulator | Geraldo F. Oliveira {Geraldo F. Oliveira Dblpbjhxjfie}
+@poster Disruptive 3D Technology: Recent Advances on COOLCUBE(TM) | Mélanie Brocard {Mélanie Brocard Dblpdfxbbcec}
+@poster 300 MM & 200 MM ADVANCED MEMORY PLATFORM AND MPW SHUTTLE AT LETI | Elisa Vianello {Elisa Vianello Dblpbcbxdhbg}
+@poster 4T SRAM Bitcell in 3D CoolCube Technology Exploiting Dynamic Back Biasing | Réda Boumchedda {Réda Boumchedda Dblpcadxhabb}

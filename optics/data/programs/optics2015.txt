@@ -1,0 +1,23 @@
+# OPTICS 2015 (1st OPTICS), held with DATE 2015
+# source: https://past.date-conference.com/date15/conference/workshop-w09 (read 2026-12-22)
+# GAP: the programme names talks only, no papers or posters.
+@session Introduction | Gabriela Nicolescu {Gabriela Nicolescu Dblpdjxbfig}
+@talk Introduction to OPTICS workshop | Gabriela Nicolescu {Gabriela Nicolescu Dblpdjxbfig}; Mahdi Nikdast {Mahdi Nikdast Dblpahxidbe}
+@session System Design, Architecture, Modelling, and Applications | Sébastien Le Beux {Sébastien Le Beux Dblpeexbcdi}
+@talk Scalable Optical Interconnects for Computing Systems and the Need for Electro-Optical Integration | Antonio La Porta {Antonio La Porta Dblpcggxggaj}
+@talk Towards a Vertically Integrated Synthesis Flow for Predictable Design of Wavelength-Routed Optical NoCs | Davide Bertozzi {Davide Bertozzi Dblpeixfdja}
+@talk Inter/Intra-Chip Optical Networks: Opportunities and Challenges | Jiang Xu {Jiang Xu Dblpcaxedjgyb}
+@talk A Force-Directed Placement Algorithm for 3D Optical Networks-on-Chip | Anja von Beuningen {Anja von Beuningen Dblpbhhxjeba}; Ulf Schlichtmann {Ulf Schlichtmann Dblpahxgieb}
+@talk System-Level Design Space Exploration for SoCs Integrating Optical Networks on Chip | Fabiano Hessel {Fabiano Hessel Dblpddxfgei}
+@talk Meet in the Middle: Leveraging Optical Interconnection Opportunities in Chip Multi Processors | Sandro Bartolini {Sandro Bartolini Dblpbaxghj}
+@talk Electronic vs Photonic NoCs: Should They Compete or Collaborate? | José Flich {José Flich Dblpihxbbfi}
+@talk Bandwidth Requirements in Manycore Architectures: What Can 3D Bring? | Olivier Sentieys {Olivier Sentieys Dblpcixeabe}
+@session Silicon Photonics Devices, Circuits, and Challenges | Jiang Xu {Jiang Xu Dblpcaxedjgyb}
+@talk Building a Scalable Design Environment for Silicon Photonics through PDKs | John Ferguson {John Ferguson Dblpbexicb}
+@talk Recent Development of Si-Photonics in 300mm Fab | Sébastien Cremer {Sébastien Cremer Dblpcibxadje}
+@talk Silicon Photonics for Interposer | Yvain Thonnart {Yvain Thonnart Dblpafxbbhh}
+@talk Thermal Management of Optical Interconnects | Yaoyao Ye {Yaoyao Ye Dblpffxhjga}
+@talk Parametric Exploration of Vertical Tapered Coupler for 3D Optical Interconnection | Romain Schuster; Alberto Parini {Alberto Parini Dblpdaixjdaj}; Gaetano Bellanca {Gaetano Bellanca Dblpcbjxfhad}
+@talk The Last Mile? Remaining Challenges in Optical Interconnect | Ian O'Connor {Ian O'Connor Dblpaexbcji}
+@session Panel |
+@panel Panel | Ian O'Connor {Ian O'Connor Dblpaexbcji} [moderator]; John Ferguson {John Ferguson Dblpbexicb}; Antonio La Porta {Antonio La Porta Dblpcggxggaj}; Gabriela Nicolescu {Gabriela Nicolescu Dblpdjxbfig}; Olivier Sentieys {Olivier Sentieys Dblpcixeabe}; Davide Bertozzi {Davide Bertozzi Dblpeixfdja}; Jiang Xu {Jiang Xu Dblpcaxedjgyb}

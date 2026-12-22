@@ -1,0 +1,24 @@
+# Settings of the eARTS atlas. The workshop was held only together with DATE, so it has no
+# repository of its own: it lives in the folder earts/ of the DATE atlas, and its page is docs/earts/
+# (build: ATLAS_SUB=earts). Made by tools/import_workshops.py.
+id: earts
+short: "eARTS (ARTe)"
+name: "European Automotive Reliability, Test and Safety Workshop (2021: Automotive Reliability and Test in Europe, ARTe)"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/DATE_atlas
+site: https://atlas-science.github.io/DATE_atlas/earts/
+intro: >-
+  Every circle is a person who gave a paper, a poster or a talk at eARTS, the European Automotive Reliability, Test and Safety Workshop (2021: Automotive Reliability and Test in Europe, ARTe):
+  a workshop on testing the chips in cars, so that they work for many years and never put people in danger.
+  It was held together with DATE, the conference Design, Automation and Test in Europe,
+  in 2021-2022, and had its own organizers and its own call for papers.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The authors have the ids of dblp, the computer science bibliography, where dblp knows them.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: 2021: the whole programme; 2022: the co-authors of the papers (only the speakers are named).
+talks_note: >-
+  Keynotes, invited talks and panels are shown with a label and counted apart from the papers; turn them
+  off in the list “Show”.

@@ -1,0 +1,32 @@
+edition,year,kind,title,people,session,track,programme
+1,2014,session,Keynote Presentation,,,,tpmces2014.txt
+1,2014,keynote,Trustworthy Contract Computing through Seamless System Build and Operation,Tapani Ahonen,Keynote Presentation,,tpmces2014.txt
+1,2014,session,Session 1,,,,tpmces2014.txt
+1,2014,talk,Predictable Portability of Parallel Code Based on Increased Semantic Information Sharing and Fork-Join Programming,Konstantin Popov,Session 1,,tpmces2014.txt
+1,2014,session,Managing Execution in Dynamic Environment,,,,tpmces2014.txt
+1,2014,paper,Efficient Leader Election for Synchronous Shared-Memory Systems,Vicent Sanz Marco; Raimund Kirner; Michael Zolda,Managing Execution in Dynamic Environment,,tpmces2014.txt
+1,2014,paper,A Proposal on Parallel Software Development for Network-on-Chip based Many-Core system,Guoqing Zhang; Tapani Ahonen,Managing Execution in Dynamic Environment,,tpmces2014.txt
+1,2014,paper,A Power-Aware Framework for Executing Streaming Programs on Networks-on-Chip,Nilesh Karavadara; Simon Folie; Michael Zolda; Vu Thien Nga Nguyen; Raimund Kirner,Managing Execution in Dynamic Environment,,tpmces2014.txt
+1,2014,session,Invited Talk,,,,tpmces2014.txt
+1,2014,invited,Performance Prediction and Software Development on Many-core Processor Platform,Benoît Dupont de Dinechin,Invited Talk,,tpmces2014.txt
+1,2014,session,Reliability and Safety of Multi-Core Platforms,,,,tpmces2014.txt
+1,2014,paper,Hardware/Software-based Runtime Control of Multicore Processors-on-Chip for Reliability Management under Aging Constraints,Walter Stechele; Erol Koser,Reliability and Safety of Multi-Core Platforms,,tpmces2014.txt
+1,2014,talk,MPSoC performance degradation (due to aging) predictability at high abstraction level and Applications,Olivier Héron,Reliability and Safety of Multi-Core Platforms,,tpmces2014.txt
+1,2014,session,European Projects Cluster,,,,tpmces2014.txt
+1,2014,paper,European Project Cluster on Mixed-Criticality Systems,Salvador Trujillo; Roman Obermaisser; Kim Grüttner; Francisco J. Cazorla; Jon Pérez,European Projects Cluster,,tpmces2014.txt
+1,2014,session,System Design Technologies,,,,tpmces2014.txt
+1,2014,paper,Timing Analysis of a Heterogeneous Architecture with Massively Parallel Processor Arrays,Deepak Gangadharan; Alexandru Tanase; Frank Hannig; Jürgen Teich,System Design Technologies,,tpmces2014.txt
+1,2014,paper,An Accurate Power Estimation Method for MPSoC Based on SystemC Virtual Prototyping,Khouloud Zine Elabidine,System Design Technologies,,tpmces2014.txt
+1,2014,paper,Parallelization of Object Detection Algorithm through Hardware Threads for MPSoCs,David Watson; Ali Ahmadinia; Gordon Morison; Tom Buggy,System Design Technologies,,tpmces2014.txt
+1,2014,session,Panel Session,,,,tpmces2014.txt
+1,2014,panel,What is still needed to have a reliable embedded system development ecosystem in place?,Achim Rettberg (moderator); Sven Karlsson; Tapani Ahonen; Kim Grüttner; Benoît Dupont de Dinechin; Walter Stechele,Panel Session,,tpmces2014.txt
+1,2014,session,Poster Presentations,,,,tpmces2014.txt
+1,2014,poster,Adaptive Resource Control in Multi-core Systems,Alexei Iliasov; Ashur Rafiev; Alexander B. Romanovsky; Andrey Mokhov; Alex Yakovlev; Fei Xia,Poster Presentations,,tpmces2014.txt
+1,2014,poster,Criticality-Aware Functionality Allocation for Distributed Multicore Real-Time Systems,Junhe Gan; Paul Pop; Jan Madsen,Poster Presentations,,tpmces2014.txt
+1,2014,poster,Estimating Video Decoding Energies And Processing Times Utilizing Virtual Hardware,Sebastian Berschneider; Christian Herglotz; Marc Reichenbach; Dietmar Fey; André Kaup,Poster Presentations,,tpmces2014.txt
+1,2014,poster,Increased Reliability of Many-Core Platforms through Thermal Feedback Control,Matthias Becker; Kristian Sandström; Moris Behnam; Thomas Nolte,Poster Presentations,,tpmces2014.txt
+1,2014,poster,Performance Analysis of a Computer Vision Application with the STHORM OpenCL SDK,Vítor Schwambach; Sébastien Cleyet-Merle; Alain Issard; Stéphane Mancini,Poster Presentations,,tpmces2014.txt
+1,2014,poster,PSE - Performance Simulation Environment,Jussi Hanhirova; Vesa Hirvisalo,Poster Presentations,,tpmces2014.txt
+1,2014,poster,Scaling Performance of FFT Computation on an Industrial Integrated GPU Co-processor: Experiments with Algorithm Adaptation,Mohamed Amine Bergach; Serge Tissot; Michel Syska; Robert de Simone,Poster Presentations,,tpmces2014.txt
+1,2014,poster,Smart Scheduling of Streaming Applications via Timed Automata,Waheed Ahmad; Robert de Groote; Philip K. F. Hölzenspies; Mariëlle Stoelinga; Jaco van de Pol,Poster Presentations,,tpmces2014.txt
+1,2014,poster,System Level Design Framework for Many-core Architectures,Pablo Peñil; Luis Diaz; Pablo Sánchez,Poster Presentations,,tpmces2014.txt

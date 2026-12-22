@@ -1,0 +1,30 @@
+# 3D Integration 2013, held with DATE 2013
+# source: https://past.date-conference.com/date13/conference/workshop-W5 (read 2026-12-22)
+@session Session 1: Opening | Bjørn B. Larsen {Bjørn B. Larsen Dblpagxffah}
+@talk Welcome Address | Qiang Xu {Qiang Xu Dblpedxbcdayb}
+@keynote 3D IC Design and CAD Research: Challenges and Opportunities | Sung Kyu Lim {Sung Kyu Lim Dblpfixccdf}
+@invited 3D IC Test Challenges and Solutions | Erik Jan Marinissen {Erik Jan Marinissen Dblpbbxeedi}
+@session Sessions 2 and 5: Posters |
+@poster A Novel On-Chip TSV-Based Bandpass Filter Design | Khaled Salah {Khaled Salah Dblpsxkhaledsalah}
+@poster Explicit and Unconditionally Stable Method for the Fast 3-D Simulation of Stacked Chip Power Distribution Networks Connected by Through Silicon Via Arrays | Tadatoshi Sekine {Tadatoshi Sekine Dblpiexbjhe}; Hideki Asai {Hideki Asai Dblpdhxdjcg}
+@poster Layout-Technology Interactions and Optimization of Interposer Based Designs | Andy Heinig {Andy Heinig Dblpgfxbaabc}; Uwe Knöchel {Uwe Knöchel Dblpbdxdjag}
+@poster Physically Based Approach of Simple Compact Modeling for 3D Interconnect in RF Circuits | Fengyuan Sun {Fengyuan Sun Dblpbehxgjbj}; Jean-Etienne Lorival {Jean-Etienne Lorival Dblpcbxihjh}; Francis Calmon {Francis Calmon Dblpdfxdgdf}; Christian Gontrand {Christian Gontrand Dblpchxbhhb}
+@poster Modeling of 3D-IC Fabrication Step Sequences | Armin Grünewald {Armin Grünewald Dblpbgfxccfa}; Kai Hahn {Kai Hahn Dblpccxeigg}; Rainer Brück {Rainer Brück Dblpfdxdicjyb}
+@poster TSV Interposer for 3D Wafer Level System in Packages | M. Jürgen Wolf
+@poster A New TSV Test Method with Bisection | Huiyun Li {Huiyun Li Dblpffxdfed}
+@poster WIOMING, a Low Power WideIO Compatible 3D Circuit | Denis Dutoit {Denis Dutoit Dblpifxjjee}; Pascal Vivet {Pascal Vivet Dblpbdxgjde}; Alexandre Valentian {Alexandre Valentian Dblpaixhjgd}
+@poster Analyzing 3D NoC Occupancy and Latency | Yan Ghidini {Yan Ghidini Dblpbcbxeegj}; Matheus T. Moreira {Matheus T. Moreira Dblpcdxdjea}; Thais Webber {Thais Webber Dblpjexcchf}; Ney Calazans {Ney Calazans Dblpcxneylvcalazans}; César A. M. Marcon {César A. M. Marcon Dblpbdxgfba}
+@session Session 3: Design, Manufacturing and Test of 3D-ICs | M. Haykel Ben Jamaa {M. Haykel Ben Jamaa Dblpiixcaed}
+Silicon Interposers with Through Silicon Vias - A Base Approach for 3D Wafer Level System Integration | Kai Zoschke {Kai Zoschke Dblpbcxbaabd}; Rene Puschmann {Rene Puschmann Dblpbdjxgeaj}; Oswin Ehrmann {Oswin Ehrmann Dblpbiixjedb}; M. Jürgen Wolf; Klaus-Dieter Lang {Klaus-Dieter Lang Dblpbdixjcdf}
+Thermal-aware Energy Efficient Run-Time Incremental Mapping for 3-D Networks-on-Chips | Xiaohang Wang {Xiaohang Wang Dblpbdxedbiyb}; Mei Yang {Mei Yang Dblpdcxgefiyb}; Yingtao Jiang {Yingtao Jiang Dblpjixcfij}; Maurizio Palesi {Maurizio Palesi Dblpefxbacf}; Terrence S. T. Mak {Terrence S. T. Mak Dblpegxfcia}
+3D MPSoC Design Using 2D EDA Tools: Analysis of Parameters | Mohamad Hairol Jabbar {Mohamad Hairol Jabbar Dblpdgxbafef}; Abir M'zah {Abir M'zah Dblpbgexccei}; Omar Hammami {Omar Hammami Dblpjcxbidh}; Dominique Houzet {Dominique Houzet Dblphfxhfd}
+Pre-bond Test of TSVs in 3D SICs using Ring Oscillators | Yassine Fkih {Yassine Fkih Dblpbfbxefge}; Pascal Vivet {Pascal Vivet Dblpbdxgjde}; Bruno Rouzeyre {Bruno Rouzeyre Dblphfxbbda}; Marie-Lise Flottes {Marie-Lise Flottes Dblpcdxgbfg}; Giorgio Di Natale {Giorgio Di Natale Dblphbxfieh}
+@session Session 4: Performance, Reliability and Cost Modelling of 3D ICs | Rishad A. Shafik {Rishad A. Shafik Dblpgaxgbh}
+MoNICA: A Performance- and Thermal-Aware Floorplan Tool for Heterogeneous 3D NoC-based MPSoCs | Felipe Frantz {Felipe Frantz Dblpegxbafbc}; Débora Matos {Débora Matos Dblphaxfadd}; Lioua Labrak {Lioua Labrak Dblpihxjcad}; Fabien Clermidy {Fabien Clermidy Dblpiaxefeb}; Ian O'Connor {Ian O'Connor Dblpaexbcji}; Luigi Carro {Luigi Carro Dblpcfxfcbe}; Altamiro Amadeu Susin {Altamiro Amadeu Susin Dblpaaxefcj}
+Short-Circuit Current Free NEMFET Based Logic and NEMFET-MOS Hybrid 3D Memory | Marius Enachescu {Marius Enachescu Dblpjbxhfgj}; Mihai Lefter {Mihai Lefter Dblpbcjxhgii}; George Razvan Voicu {George Razvan Voicu Dblphexifgj}; Sorin Dan Cotofana {Sorin Dan Cotofana Dblpcxsorincotofana}
+3D-COSTAR: A Cost Model for 3D Stacked ICs | Mottaqiallah Taouil {Mottaqiallah Taouil Dblphdxjafg}; Said Hamdioui {Said Hamdioui Dblphfxejea}; Erik Jan Marinissen {Erik Jan Marinissen Dblpbbxeedi}; Sudipta Bhawmik {Sudipta Bhawmik Dblpdixgchf}
+WIOMING, a Low Power Wide IO Compatible 3D Circuit | Denis Dutoit {Denis Dutoit Dblpifxjjee}; Pascal Vivet {Pascal Vivet Dblpbdxgjde}; Alexandre Valentian {Alexandre Valentian Dblpaixhjgd}
+@session Session 6: Invited Talk | Denis Dutoit {Denis Dutoit Dblpifxjjee}
+@invited Expanding the Design-Manufacturing Interface for 3D IC | Juan C. Rey {Juan C. Rey Dblpbixgbie}
+@session Session 7: Panel Discussion | Pascal Vivet {Pascal Vivet Dblpbdxgjde}
+@panel Panel Discussion | Paul D. Franzon {Paul D. Franzon Dblpfxpauldfranzon}; Georg Kimmich {Georg Kimmich Dblpgbxbedf}; Juan C. Rey {Juan C. Rey Dblpbixgbie}; Ravi Varadarajan {Ravi Varadarajan Dblpefxefce}; Dragomir Milojevic {Dragomir Milojevic Dblpidxddei}

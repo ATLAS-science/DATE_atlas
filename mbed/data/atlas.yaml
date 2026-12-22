@@ -1,0 +1,24 @@
+# Settings of the M-BED atlas. The workshop was held only together with DATE, so it has no
+# repository of its own: it lives in the folder mbed/ of the DATE atlas, and its page is docs/mbed/
+# (build: ATLAS_SUB=mbed). Made by tools/import_workshops.py.
+id: mbed
+short: "M-BED"
+name: "Workshop on Model Based Engineering for Embedded Systems Design"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/DATE_atlas
+site: https://atlas-science.github.io/DATE_atlas/mbed/
+intro: >-
+  Every circle is a person who gave a paper, a poster or a talk at M-BED, the Workshop on Model Based Engineering for Embedded Systems Design:
+  a workshop on designing small built-in computers from a model, a drawing that a program can check and turn into code.
+  It was held together with DATE, the conference Design, Automation and Test in Europe,
+  in 2010-2011, and had its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The authors have the ids of dblp, the computer science bibliography, where dblp knows them.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: 2010: the title of the paper by Niklas Mellegård and Miroslaw Staron (the page prints another title twice); 2011: the programme.
+talks_note: >-
+  Keynotes, invited talks and panels are shown with a label and counted apart from the papers; turn them
+  off in the list “Show”.

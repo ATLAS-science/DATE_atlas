@@ -1,0 +1,30 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Most people here are dblp people (tools/import_workshops.py writes their dblp ids),
+# so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:adam-cron-dblpfhxgffe, dblp: "57/6554"}
+  - {id: name:artur-jutman-dblpbgxddeb, dblp: "16/3341"}
+  - {id: name:chih-hao-wang-dblphexbcai, dblp: "74/1208"}
+  - {id: name:dan-alexandrescu-dblpdgxegga, dblp: "36/4660"}
+  - {id: name:grigor-tshagharyan-dblpcfcxhcij, dblp: "252/7289"}
+  - {id: name:hans-joachim-wunderlich-dblpacxbcjh, dblp: "02/1297"}
+  - {id: name:harish-dattatraya-dixit-dblpccdxhbai, dblp: "223/7108"}
+  - {id: name:jurgen-alt-dblpdjxfbeb, dblp: "39/5141"}
+  - {id: name:lee-harrison-dblpccexjdci, dblp: "224/9328"}
+  - {id: name:mark-tehranipoor-dblptxmohammadtehranipoor, dblp: "t/MohammadTehranipoor"}
+  - {id: name:muhammad-shafique-dblpsxmuhammadshafique, dblp: "s/MuhammadShafique"}
+  - {id: name:natalia-lylina-dblpcebxajdc, dblp: "241/0932"}
+  - {id: name:sankaran-menon-dblpchixgbid, dblp: "278/6183"}
+  - {id: name:siraj-ahmed-shaikh-dblpsxsirajashaikh, dblp: "s/SirajAShaikh"}
+  - {id: name:somayeh-sadeghi-kohan-dblpeixbbaha, dblp: "48/11070"}
+  - {id: name:stephen-crosher-dblpdccxggbf, dblp: "322/6615"}
+  - {id: name:subrat-mishra-dblpcidxdcjh, dblp: "283/3297"}
+  - {id: name:sybille-hellebrand-dblpjdxfhjj, dblp: "93/5799"}

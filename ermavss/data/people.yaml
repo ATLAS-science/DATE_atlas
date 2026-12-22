@@ -1,0 +1,42 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Most people here are dblp people (tools/import_workshops.py writes their dblp ids),
+# so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:abhijit-k-deb-dblpaixdhca, dblp: "08/3720"}
+  - {id: name:ahmed-benhassain-dblpbhjxdaej, dblp: "179/3049"}
+  - {id: name:ajith-sivadasan-dblpbhjxdbgh, dblp: "179/3167"}
+  - {id: name:alireza-namazi-dblpfixhffe, dblp: "58/7554"}
+  - {id: name:bart-vermeulen-dblpahxfchc, dblp: "07/5272"}
+  - {id: name:basel-halak-dblpdcxdgje, dblp: "32/3694"}
+  - {id: name:cyril-descleves-dblpbiexfdjj, dblp: "184/5399"}
+  - {id: name:dagmar-peters-drolshagen-dblpbcjxhffd, dblp: "129/7553"}
+  - {id: name:dimitrios-rodopoulos-dblpddxbafdi, dblp: "33/10538"}
+  - {id: name:dimitrios-soudris-dblpsxdimitriossoudris, dblp: "s/DimitriosSoudris"}
+  - {id: name:eric-jeandeau-dblpbiexfdjg, dblp: "184/5396"}
+  - {id: name:fabian-oboril-dblphexbaiab, dblp: "74/10801"}
+  - {id: name:florian-cacho-dblpeaxbbceh, dblp: "40/11247"}
+  - {id: name:francky-catthoor-dblpgbxddac, dblp: "61/3302"}
+  - {id: name:haider-abbas-dblpaexhedg, dblp: "04/7436"}
+  - {id: name:illani-mohd-nawi-dblpbidxfccc, dblp: "183/5222"}
+  - {id: name:lorena-anghel-dblpbcxbadei, dblp: "12/10348"}
+  - {id: name:luc-van-dijk-dblpbiexfdja, dblp: "184/5390"}
+  - {id: name:mark-zwolinski-dblpjjxcdha, dblp: "99/2370"}
+  - {id: name:mehdi-baradaran-tahoori-dblpffxdfij, dblp: "55/3589"}
+  - {id: name:meisam-abdollahi-dblpgcxjjee, dblp: "62/9944"}
+  - {id: name:mohamed-selim-dblpbgcxbaeh, dblp: "162/1047"}
+  - {id: name:nico-hellwege-dblpbcjxhffi, dblp: "129/7558"}
+  - {id: name:philippe-roussel-dblpfgxdiaa, dblp: "56/3800"}
+  - {id: name:rick-wong-dblpaexhcga, dblp: "04/7260"}
+  - {id: name:shengyu-duan-dblpbiexfdjb, dblp: "184/5391"}
+  - {id: name:steffen-paul-dblpfhxdej, dblp: "57/349"}
+  - {id: name:theodor-hillebrand-dblpbiexfdia, dblp: "184/5380"}
+  - {id: name:vincent-huard-dblphaxfgch, dblp: "70/5627"}
+  - {id: name:yiannakis-sazeides-dblpdixbbda, dblp: "38/1130"}

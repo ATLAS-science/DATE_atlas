@@ -1,0 +1,15 @@
+edition,year,kind,title,people,session,track,programme
+1,2019,paper,Fault-Tolerance by Graceful Degradation for Car Platoons,M. Baha E. Zarrouki; Verena Klös; Markus Grabowski; Sabine Glesner,,,asd2019.txt
+1,2019,paper,Feasibility Study and Benchmarking of Embedded MPC for Vehicle Platoons,Iñaki Martín Soroa; Amr Ibrahim; Dip Goswami; Hong Li,,,asd2019.txt
+1,2019,paper,IDF-Autoware: Integrated Development Framework for ROS-Based Self-Driving Systems Using MATLAB/Simulink,Shota Tokunaga; Yuki Horita; Yasuhiro Oda; Takuya Azumi,,,asd2019.txt
+1,2019,paper,Controlling Concurrent Change - A Multiview Approach Toward Updatable Vehicle Automation Systems,Mischa Möstl; Marcus Nolte; Johannes Schlatow; Rolf Ernst,,,asd2019.txt
+1,2019,paper,Safety and Security Analysis of AEB for L4 Autonomous Vehicle Using STPA,Shefali Sharma; Adan Flores; Chris Hobbs; Jeff Stafford; Sebastian Fischmeister,,,asd2019.txt
+1,2019,paper,Towards a Formal Model of Recursive Self-Reflection,Axel Jantsch,,,asd2019.txt
+1,2019,paper,A Dependable Detection Mechanism for Intersection Management of Connected Autonomous Vehicles (Interactive Presentation),Rachel Dedinsky; Mohammad Khayatian; Mohammadreza Mehrabian; Aviral Shrivastava,,,asd2019.txt
+1,2019,paper,TrueView: A LIDAR Only Perception System for Autonomous Vehicle (Interactive Presentation),Mohammed Yazid Lachachi; Mohamed Ouslim; Smaïl Niar; Abdelmalik Taleb-Ahmed,,,asd2019.txt
+1,2019,paper,Generation of a Reconfigurable Probabilistic Decision-Making Engine based on Decision Networks: UAV Case Study (Interactive Presentation),Sara Zermani; Catherine Dezan,,,asd2019.txt
+2,2020,paper,Towards a Reliable and Context-Based System Architecture for Autonomous Vehicles,Tobias Kain; Philipp Mundhenk; Julian-Steffen Müller; Hans Tompits; Maximilian Wesche; Hendrik Decke,,,asd2020.txt
+2,2020,paper,Fusion: A Safe and Secure Software Platform for Autonomous Driving,Philipp Mundhenk; Enrique Parodi; Roland Schabenberger,,,asd2020.txt
+2,2020,paper,Adaptable Demonstrator Platform for the Simulation of Distributed Agent-Based Automotive Systems,Philipp Weiss; Sebastian Nagel; Andreas Weichslgartner; Sebastian Steinhorst,,,asd2020.txt
+2,2020,paper,Agile Requirement Engineering for a Cloud System for Automated and Networked Vehicles,Armin Mokhtarian; Alexandru Kampmann; Bassam Alrifaee; Stefan Kowalewski; Bastian Lampe; Lutz Eckstein,,,asd2020.txt
+2,2020,paper,BreachFlows: Simulation-Based Design with Formal Requirements for Industrial CPS (Extended Abstract),Alexandre Donzé,,,asd2020.txt

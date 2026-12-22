@@ -1,0 +1,12 @@
+# MiFi 2016 (2nd MiFi), held with DATE 2016
+# source: https://past.date-conference.com/date16/conference/workshop-w03 (read 2026-12-22)
+# not found yet: the chair of the first session
+# GAP: the programme names talks only, no papers or posters.
+@session Session 1 |
+@talk Technology trends and their impact on HPC benchmarks | Xavier Vigouroux {Xavier Vigouroux Dblpgdxeggg}
+@talk Fidelity of native-based performance models for Design Space Exploration | Eugenio Villar {Eugenio Villar Dblphixfgic}; Fernando Herrera {Fernando Herrera Dblpcbxbjea}
+@talk Thoughts on the Fidelity of (Data-Flow) Models for Real-Time MPSOC Architectures | Kees Goossens {Kees Goossens Dblpgxkeesgoossens}
+@session Session 2 | Eugenio Villar {Eugenio Villar Dblphixfgic}
+@talk A Timed-automata based Middleware for Time-critical Multicore Applications | Saddek Bensalem {Saddek Bensalem Dblpabxfgce}
+@talk Microprocessor Thermal Modelling and Validation | Giovanni Beltrame {Giovanni Beltrame Dblpjjxeeha}
+@talk Accurate environment model for obstacle detection using multiple noisy range sensors and implementation on industrial targets | Julien Mottin {Julien Mottin Dblpbcdxcdcb}; Diego Puschini {Diego Puschini Dblpjixfhjh}; Tiana A. Rakotovao {Tiana A. Rakotovao Dblpbhexiaii}

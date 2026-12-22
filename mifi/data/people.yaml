@@ -1,0 +1,42 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Most people here are dblp people (tools/import_workshops.py writes their dblp ids),
+# so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:alex-yakovlev-dblpidxeidh, dblp: "83/4837"}
+  - {id: name:alexander-b-romanovsky-dblprxalexanderbromanovsky, dblp: "r/AlexanderBRomanovsky"}
+  - {id: name:alexei-iliasov-dblpbbxefhj, dblp: "11/4579"}
+  - {id: name:ali-aalsaud-dblpbhexbbgd, dblp: "174/1163"}
+  - {id: name:anca-molnos-dblpfjxdbei, dblp: "59/3148"}
+  - {id: name:ashur-rafiev-dblpfcxdfa, dblp: "52/350"}
+  - {id: name:bojan-nokovic-dblpbfaxaica, dblp: "150/0820"}
+  - {id: name:diego-puschini-dblpjixfhjh, dblp: "98/5797"}
+  - {id: name:emil-sekerinski-dblpcgxfebc, dblp: "26/5412"}
+  - {id: name:eugenio-villar-dblphixfgic, dblp: "78/5682"}
+  - {id: name:fei-xia-dblphjxbaibyb, dblp: "79/1081-1"}
+  - {id: name:fernando-herrera-dblpcbxbjea, dblp: "21/1940"}
+  - {id: name:giovanni-beltrame-dblpjjxeeha, dblp: "99/4470"}
+  - {id: name:ingo-sander-dblpcbxbcfh, dblp: "21/1257"}
+  - {id: name:jean-francois-monin-dblpjexbcbd, dblp: "94/1213"}
+  - {id: name:julien-mottin-dblpbcdxcdcb, dblp: "123/2321"}
+  - {id: name:kamyar-mirzazad-barijough-dblpbgdxaace, dblp: "163/0024"}
+  - {id: name:kees-goossens-dblpgxkeesgoossens, dblp: "g/KeesGoossens"}
+  - {id: name:kim-gruttner-dblphgxbdcj, dblp: "76/1329"}
+  - {id: name:martijn-koedam-dblpihxbaejb, dblp: "87/10491"}
+  - {id: name:matin-hashemi-dblpghxddga, dblp: "67/3360"}
+  - {id: name:rem-gensh-dblpbgbxiajc, dblp: "161/8092"}
+  - {id: name:saddek-bensalem-dblpabxfgce, dblp: "01/5624"}
+  - {id: name:seyed-hosein-attarzadeh-niaki-dblpeaxchjb, dblp: "40/2791"}
+  - {id: name:soheil-ghiasi-dblpggxcbjd, dblp: "66/2193"}
+  - {id: name:tiana-a-rakotovao-dblpbhexiaii, dblp: "174/8088"}
+  - {id: name:vania-joloboff-dblpcixbjjj, dblp: "28/1999"}
+  - {id: name:volodymyr-khibin-dblpbgbxbhag, dblp: "161/1706"}
+  - {id: name:xavier-vigouroux-dblpgdxeggg, dblp: "63/4666"}
+  - {id: name:xiaomu-shi-dblpbexbacgc, dblp: "14/10262"}

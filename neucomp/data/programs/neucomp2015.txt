@@ -1,0 +1,12 @@
+# NeuComp 2015 (2nd NeuComp), held with DATE 2015
+# source: https://past.date-conference.com/date15/conference/workshop-w03 (read 2026-12-22)
+# not found yet: the posters and the session chairs
+# GAP: the programme names talks only, no papers or posters.
+@talk The SPiNNaker Project | Steve Furber {Steve Furber Dblpfxstephenbfurber}
+@talk On-line learning in real-time behaving neuromorphic systems | Giacomo Indiveri {Giacomo Indiveri Dblpjixbchf}
+@talk The Brain simulator | Romain Brette {Romain Brette Dblpebxgafe}
+@talk Digital Neuromorphic Systems | Rajit Manohar {Rajit Manohar Dblpmxrajitmanohar}
+@talk Computational Neuroscience for Technology: Event-based Vision Sensors and Information Processing | Jörg Conradt {Jörg Conradt Dblpgjxdfbf}
+@talk The design and design automation of memristor-based neuromorphic computing systems | Yiran Chen {Yiran Chen Dblpiaxbgeb}
+@talk Biological inspiration, functionality and hardware implementation aspects of BCPNN | Anders Lansner {Anders Lansner Dblpcaxeacf}
+@talk Tools and Frameworks for Constructing Spiking Neural Network Models of Brain Circuits | Kristofor D. Carlson {Kristofor D. Carlson Dblpffxjidi}

@@ -1,0 +1,9 @@
+edition,year,kind,title,people,session,track,programme
+1,2014,paper,Combining Fault-Injection with Property-Based Testing,Benjamin Vedder; Thomas Arts; Jonny Vinter; Magnus Jonsson,,,es4cps2014.txt
+1,2014,paper,Home Energy Simulation for Non-Intrusive Load Monitoring Applications,Krishnan Srinivasarengan; Y. G. Goutam; M. Girish Chandra,,,es4cps2014.txt
+1,2014,paper,Physical Security Evaluation at an Early Design-Phase: A Side-Channel Aware Simulation Methodology,Shivam Bhasin; Jean-Luc Danger; Tarik Graba; Yves Mathieu; Daisuke Fujimoto; Makoto Nagata,,,es4cps2014.txt
+1,2014,paper,ArchOn: Architecture-open Resource-driven Cross-layer Modelling Framework,Ashur Rafiev; Alexei Iliasov; Alexander B. Romanovsky; Andrey Mokhov; Fei Xia; Alexandre Yakovlev,,,es4cps2014.txt
+1,2014,paper,DSL methods for CPS simulation in the cloud: Experience report,Peter Kourzanov,,,es4cps2014.txt
+1,2014,paper,Reducing Simulation Testing Time by Parallel Execution of Loosely Coupled Segments of a Test Scenario,Md. Abdullah Al Mamun; Jörgen Hansson,,,es4cps2014.txt
+1,2014,paper,Simulations on Consumer Tests: A Perspective for Driver Assistance Systems,Delf Block; Sönke Heeren; Stefan Kühnel; André Leschke; Bernhard Rumpe; Vladislavs Serebro,,,es4cps2014.txt
+1,2014,paper,Modeling and Simulation of Energy-Aware Adaptive Policies for Automatic Weather Stations,Daniel Cesarini; Luca Cassano; Alessio Fagioli; Marco Avvenuti,,,es4cps2014.txt

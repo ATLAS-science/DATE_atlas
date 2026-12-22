@@ -1,0 +1,34 @@
+edition,year,kind,title,people,session,track,programme
+1,2019,paper,LiteX: an open-source SoC builder and library based on Migen Python DSL,Florent Kermarrec; Sébastien Bourdeauducq; Jean-Christophe Le Lann; Hannah Badier,,,osda2019.txt
+1,2019,paper,On Hardware Verification In An Open Source Context,Ben Marshall,,,osda2019.txt
+1,2019,paper,PyGears: A Functional Approach to Hardware Design,Bogdan Vukobratović; Andrea Erdeljan; Damjan Rakanović,,,osda2019.txt
+1,2019,paper,Enabling FPGA Domain-specific Compilers Through Open Source,Alireza Kaviani; Chris Lavin,,,osda2019.txt
+1,2019,poster,Minitracer: A minimalist requirements tracer for HDL designs,Carlos López-Melendo; Hipólito Guzmán-Miranda,,,osda2019.txt
+1,2019,paper,OpenFPGA: a Complete Open Source Framework for FPGA Prototyping,Baudouin Chauviere; Aurélien Alacchi; Edouard Giacomin; Xifan Tang; Pierre-Emmanuel Gaillardon,,,osda2019.txt
+1,2019,talk,Draft of CERN OHL (Open Hardware Licence) v2: We need your feedback,Tristan Gingold,,,osda2019.txt
+1,2019,talk,GHDL: Present and Future,Tristan Gingold,,,osda2019.txt
+1,2019,invited,UVVM - The fastest growing FPGA verification methodology world-wide!,Espen Tallaksen,,,osda2019.txt
+1,2019,paper,PRGA: An Open-source Framework for Building and Using Custom FPGAs,Ang Li; David Wentzlaff,,,osda2019.txt
+1,2019,paper,An Open-source Framework for Xilinx FPGA Reliability Evaluation,Aitzan Sari; Vasileios Vlagkoulis; Mihalis Psarakis,,,osda2019.txt
+1,2019,paper,Python Wraps Yosys for Rapid Open-Source EDA Application Development,Benedikt Tutzer; Christian Krieg; Clifford Wolf; Axel Jantsch,,,osda2019.txt
+1,2019,invited,FuseSoC - Cores never been so much fun,Olof Kindgren,,,osda2019.txt
+2,2023,session,Front-end and Applications,,,,osda2023.txt
+2,2023,invited,vhd2vl,Larry Doolittle,Front-end and Applications,,osda2023.txt
+2,2023,invited,SODA Synthesizer,Antonino Tumeo,Front-end and Applications,,osda2023.txt
+2,2023,invited,OpenRAM,Matthew Guthaus,Front-end and Applications,,osda2023.txt
+2,2023,invited,TaskFlow,Tsung-Wei Huang,Front-end and Applications,,osda2023.txt
+2,2023,invited,Caravel,Tim Edwards,Front-end and Applications,,osda2023.txt
+2,2023,invited,BSV and BH,Rishiyur S. Nikhil,Front-end and Applications,,osda2023.txt
+2,2023,invited,Spade,Frans Skarman,Front-end and Applications,,osda2023.txt
+2,2023,session,Poster Session,,,,osda2023.txt
+2,2023,poster,Hog 2023.1: a collaborative management tool to handle Git-based HDL repository,Davide Cieri; Nicolò Vladi Biesuz; Rimsky Alejandro Rojas Caballero; Francesco Gonnella; Nico Giangiacomi; Guillermo Loustau De Linares; Andrew Peck,Poster Session,,osda2023.txt
+2,2023,poster,Programming Language Assisted Waveform Analysis: A Case Study on the Instruction Performance of SERV,Lucas Klemmer; Daniel Große,Poster Session,,osda2023.txt
+2,2023,poster,Newad: A register map automation tool for Verilog,Vamsi K. Vytla; Larry Doolittle,Poster Session,,osda2023.txt
+2,2023,poster,Towards Power Characterization of FPGA Architectures To Enable Open-Source Power Estimation Using Micro-Benchmarks,Stefan Riesenberger; Christian Krieg,Poster Session,,osda2023.txt
+2,2023,session,Back-End and Verification,,,,osda2023.txt
+2,2023,invited,OpenROAD,Andrew B. Kahng,Back-End and Verification,,osda2023.txt
+2,2023,invited,Coriolis2,Jean-Paul Chaput,Back-End and Verification,,osda2023.txt
+2,2023,invited,"nextpnr, FABulous",Myrtle Shah,Back-End and Verification,,osda2023.txt
+2,2023,invited,GHDL,Tristan Gingold,Back-End and Verification,,osda2023.txt
+2,2023,invited,OSVVM,Jim Lewis,Back-End and Verification,,osda2023.txt
+2,2023,invited,"Yosys, EQY, MCY",Claire Xenia Wolf,Back-End and Verification,,osda2023.txt

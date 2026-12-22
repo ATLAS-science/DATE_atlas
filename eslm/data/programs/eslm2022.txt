@@ -1,0 +1,18 @@
+# eSLM 2022, held with DATE 2022
+# source: https://date22.date-conference.com/workshop/w07 (read 2026-12-22)
+# not found yet: the session chairs
+@session Presentation Session 1 |
+Path Margin Analysis and Embedded In-Chip Monitoring for Failure Prediction and Reliability Optimization during the Silicon Lifecycle | Ramsay Allen; Stephen Crosher {Stephen Crosher Dblpdccxggbf}
+Enabling Silicon Life Cycle Management Means Looking Beyond Silicon | Muhammad Shafique {Muhammad Shafique Dblpsxmuhammadshafique}; Mike Denley
+Using Reconfigurable Scan Networks to Support Silicon Lifecycle Management | Natalia Lylina {Natalia Lylina Dblpcebxajdc}; Chih-Hao Wang {Chih-Hao Wang Dblphexbcai}; Hans-Joachim Wunderlich {Hans-Joachim Wunderlich Dblpacxbcjh}
+@invited A cross-layer approach towards management of Silicon lifecycle | Subrat Mishra {Subrat Mishra Dblpcidxdcjh}
+@session Presentation Session 2 |
+Using SLM to address the challenge of security in connected vehicles | Lee Harrison {Lee Harrison Dblpccexjdci}; Siraj Ahmed Shaikh {Siraj Ahmed Shaikh Dblpsxsirajashaikh}
+EM-Aware Interconnect BIST | Somayeh Sadeghi-Kohan {Somayeh Sadeghi-Kohan Dblpeixbbaha}; Sybille Hellebrand {Sybille Hellebrand Dblpjdxfhjj}; Hans-Joachim Wunderlich {Hans-Joachim Wunderlich Dblpacxbcjh}
+Silicon Lifecycle Management using Embedded Test & Repair | Grigor Tshagharyan {Grigor Tshagharyan Dblpcfcxhcij}
+@invited Secure Silicon Lifecycle Management from Fab to Deployment | Mark Tehranipoor {Mark Tehranipoor Dblptxmohammadtehranipoor}
+@session Presentation Session 3 |
+In-field debug of compute systems | Sankaran Menon {Sankaran Menon Dblpchixgbid}; Rolf Kuehnis
+@panel Challenges of the SLM ecosystem | Hans-Joachim Wunderlich {Hans-Joachim Wunderlich Dblpacxbcjh} [moderator]; Dan Alexandrescu {Dan Alexandrescu Dblpdgxegga}; Jürgen Alt {Jürgen Alt Dblpdjxfbeb}; Sonny Banwari; Artur Jutman {Artur Jutman Dblpbgxddeb}; Martino Quattrocchi; Antonio Scrofani; Aileen Ryan; Mark Tehranipoor {Mark Tehranipoor Dblptxmohammadtehranipoor}
+@invited Ensuring Security from Edge Through Edge Throughout the Silicon Lifecycle | Adam Cron {Adam Cron Dblpfhxgffe}
+@keynote Silent Data Corruptions in Large Scale Infrastructure | Harish Dattatraya Dixit {Harish Dattatraya Dixit Dblpccdxhbai}

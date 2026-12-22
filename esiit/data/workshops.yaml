@@ -1,0 +1,14 @@
+# All ESIIT workshops, held together with DATE, at the same place, in the same week.
+#
+# n        entry number here (1, 2, 3...); the workshop's own number, where known, is in the comment
+# year     year it took place
+# dates    the workshop's own day where known, else the days of the conference
+# place    city and country: the place of the conference that year
+# web      the page of the workshop or of its proceedings
+# program  the file in data/programs/ with its papers and talks ("" = not found yet)
+# checked  true when the programme was read on that page
+# host     the conference it was held together with: always DATE (date), so in the joint atlas
+#          its galaxy lies inside the DATE galaxy
+
+- {n: 1, year: 2018, dates: "March 23, 2018", place: "Dresden, Germany", web: "https://past.date-conference.com/date18/conference/workshop-w06", program: "esiit2018.txt", checked: true, host: date}   # 1st ESIIT, with DATE 2018
+- {n: 2, year: 2019, dates: "March 29, 2019", place: "Florence, Italy", web: "https://date19.date-conference.com/conference/workshop-w06", program: "esiit2019.txt", checked: true, host: date}   # 2nd ESIIT, with DATE 2019

@@ -1,0 +1,125 @@
+edition,year,kind,title,people,session,track,programme
+1,2015,session,Introduction,Gabriela Nicolescu,,,optics2015.txt
+1,2015,talk,Introduction to OPTICS workshop,Gabriela Nicolescu; Mahdi Nikdast,Introduction,,optics2015.txt
+1,2015,session,"System Design, Architecture, Modelling, and Applications",Sébastien Le Beux,,,optics2015.txt
+1,2015,talk,Scalable Optical Interconnects for Computing Systems and the Need for Electro-Optical Integration,Antonio La Porta,"System Design, Architecture, Modelling, and Applications",,optics2015.txt
+1,2015,talk,Towards a Vertically Integrated Synthesis Flow for Predictable Design of Wavelength-Routed Optical NoCs,Davide Bertozzi,"System Design, Architecture, Modelling, and Applications",,optics2015.txt
+1,2015,talk,Inter/Intra-Chip Optical Networks: Opportunities and Challenges,Jiang Xu,"System Design, Architecture, Modelling, and Applications",,optics2015.txt
+1,2015,talk,A Force-Directed Placement Algorithm for 3D Optical Networks-on-Chip,Anja von Beuningen; Ulf Schlichtmann,"System Design, Architecture, Modelling, and Applications",,optics2015.txt
+1,2015,talk,System-Level Design Space Exploration for SoCs Integrating Optical Networks on Chip,Fabiano Hessel,"System Design, Architecture, Modelling, and Applications",,optics2015.txt
+1,2015,talk,Meet in the Middle: Leveraging Optical Interconnection Opportunities in Chip Multi Processors,Sandro Bartolini,"System Design, Architecture, Modelling, and Applications",,optics2015.txt
+1,2015,talk,Electronic vs Photonic NoCs: Should They Compete or Collaborate?,José Flich,"System Design, Architecture, Modelling, and Applications",,optics2015.txt
+1,2015,talk,Bandwidth Requirements in Manycore Architectures: What Can 3D Bring?,Olivier Sentieys,"System Design, Architecture, Modelling, and Applications",,optics2015.txt
+1,2015,session,"Silicon Photonics Devices, Circuits, and Challenges",Jiang Xu,,,optics2015.txt
+1,2015,talk,Building a Scalable Design Environment for Silicon Photonics through PDKs,John Ferguson,"Silicon Photonics Devices, Circuits, and Challenges",,optics2015.txt
+1,2015,talk,Recent Development of Si-Photonics in 300mm Fab,Sébastien Cremer,"Silicon Photonics Devices, Circuits, and Challenges",,optics2015.txt
+1,2015,talk,Silicon Photonics for Interposer,Yvain Thonnart,"Silicon Photonics Devices, Circuits, and Challenges",,optics2015.txt
+1,2015,talk,Thermal Management of Optical Interconnects,Yaoyao Ye,"Silicon Photonics Devices, Circuits, and Challenges",,optics2015.txt
+1,2015,talk,Parametric Exploration of Vertical Tapered Coupler for 3D Optical Interconnection,Romain Schuster; Alberto Parini; Gaetano Bellanca,"Silicon Photonics Devices, Circuits, and Challenges",,optics2015.txt
+1,2015,talk,The Last Mile? Remaining Challenges in Optical Interconnect,Ian O'Connor,"Silicon Photonics Devices, Circuits, and Challenges",,optics2015.txt
+1,2015,session,Panel,,,,optics2015.txt
+1,2015,panel,Panel,Ian O'Connor (moderator); John Ferguson; Antonio La Porta; Gabriela Nicolescu; Olivier Sentieys; Davide Bertozzi; Jiang Xu,Panel,,optics2015.txt
+2,2016,session,Morning Session I,Sébastien Le Beux,,,optics2016.txt
+2,2016,talk,Towards Next Generation of Silicon Photonics Technology,Sébastien Cremer,Morning Session I,,optics2016.txt
+2,2016,talk,Laser Integration Challenges for On-Chip Optical Interconnects,Yoan Léger,Morning Session I,,optics2016.txt
+2,2016,talk,Electro-Optical Integration of III-V-on-Silicon for Efficient On-Chip Laser Sources,Marc Seifried,Morning Session I,,optics2016.txt
+2,2016,talk,Integrated Nanophotonics for fJ/bit On-Chip Optical Communications,Akihiko Shinya,Morning Session I,,optics2016.txt
+2,2016,paper,Selective Coupling Functionalities for On-Chip Mode-Division Multiplexing,Alberto Parini; Yann Boucher; Christophe Peucheret,Morning Session I,,optics2016.txt
+2,2016,paper,PhoNoCMap: an Application Mapping Tool for Photonic Networks-on-Chip,Edoardo Fusella; Alessandro Cilardo,Morning Session I,,optics2016.txt
+2,2016,paper,OptiShare: a Dynamic Channel Sharing Scheme for Power Efficient On-Chip Optical Architectures,Eldhose Peter; Smruti R. Sarangi,Morning Session I,,optics2016.txt
+2,2016,paper,Synthesis of Optical Circuits with Contradictory Optimization Objectives,Arighna Deb; Robert Wille; Oliver Keszöcze; Stefan Hillmich; Rolf Drechsler,Morning Session I,,optics2016.txt
+2,2016,session,Morning Session II,Mahdi Nikdast,,,optics2016.txt
+2,2016,talk,Optical Interconnections and Power Consumption in Cloud Computing,Alan Rolf Mickelson,Morning Session II,,optics2016.txt
+2,2016,talk,Communication Requirements Inside a Chip,José Flich,Morning Session II,,optics2016.txt
+2,2016,talk,Modeling and Analysis of Off-Chip Optical and Electrical Interconnects and Interfaces,Jiang Xu,Morning Session II,,optics2016.txt
+2,2016,session,Afternoon Session I,Jiang Xu,,,optics2016.txt
+2,2016,talk,Impact of High-Speed Modulation on the Scalability of Silicon Photonic,Sébastien Rumley,Afternoon Session I,,optics2016.txt
+2,2016,talk,Towards Energy-Proportional Optical Interconnects,Nikos Hardavellas,Afternoon Session I,,optics2016.txt
+2,2016,talk,Design Space Exploration of Optical Interfaces for Silicon Photonic Interconnects,Olivier Sentieys,Afternoon Session I,,optics2016.txt
+2,2016,talk,Thermal Management of Manycore Systems with Photonic NoCs,Ayse K. Coskun,Afternoon Session I,,optics2016.txt
+2,2016,session,Afternoon Session II,Gabriela Nicolescu,,,optics2016.txt
+2,2016,talk,Network-on-Chip Using Silicon Photonics Waveguide Arrays,Isabella Cerutti,Afternoon Session II,,optics2016.txt
+2,2016,talk,Enabling Silicon Photonics Technology with EDA,Ruping Cao,Afternoon Session II,,optics2016.txt
+2,2016,talk,Fabrication Non-Uniformity in Silicon Photonic Interconnects,Mahdi Nikdast,Afternoon Session II,,optics2016.txt
+2,2016,talk,Layout Design of Wavelength-Routed Optical NoCs: the Global Picture,Davide Bertozzi,Afternoon Session II,,optics2016.txt
+2,2016,talk,Thermal Aware Design Method for On-Chip Optical Interconnect,Ian O'Connor,Afternoon Session II,,optics2016.txt
+2,2016,session,Panel Discussion,,,,optics2016.txt
+2,2016,panel,Panel Discussion,Ian O'Connor (moderator); Alan Rolf Mickelson; Gabriela Nicolescu; Sébastien Rumley; Sébastien Cremer; Yoan Léger,Panel Discussion,,optics2016.txt
+3,2017,session,What is New on the Technology Side?,Sébastien Le Beux,,,optics2017.txt
+3,2017,talk,Electro-Optical Integration Technology for High-Bandwidth Optical Interconnects,Bert Jan Offrein,What is New on the Technology Side?,,optics2017.txt
+3,2017,talk,"On the Way to Photonic Interposers, Building Blocks for Short-Distance Optical Communication",Yvain Thonnart,What is New on the Technology Side?,,optics2017.txt
+3,2017,talk,Germanium Receivers for Low Power Consumption Photonic Circuits,Laurent Vivien,What is New on the Technology Side?,,optics2017.txt
+3,2017,talk,Opportunities and Obstacles of Monolithic III-V Integration on Silicon,Yoan Léger,What is New on the Technology Side?,,optics2017.txt
+3,2017,session,Applications of Silicon Photonics,Mahdi Nikdast,,,optics2017.txt
+3,2017,talk,Applications of CMOS-Compatible Integrated Photonics Beyond Interconnect and Telecom,Xavier Rottenberg,Applications of Silicon Photonics,,optics2017.txt
+3,2017,talk,Optics in Data Center Disaggregation,Alan Rolf Mickelson,Applications of Silicon Photonics,,optics2017.txt
+3,2017,talk,An Optical Parallel Adder Towards Light Speed Data Processing,Tohru Ishihara,Applications of Silicon Photonics,,optics2017.txt
+3,2017,session,Opportunities and Challenges,Jiang Xu,,,optics2017.txt
+3,2017,talk,Scaling Up Silicon Photonic Circuits: Where Are the Challenges?,Wim Bogaerts,Opportunities and Challenges,,optics2017.txt
+3,2017,talk,Impact of Planar Photonic Switch Architecture on Worse-Case Power Penalty,Sébastien Rumley,Opportunities and Challenges,,optics2017.txt
+3,2017,talk,Towards Accurate Silicon Photonics Platform Qualification for Static and Dynamic Purposes,Jean-François Carpentier,Opportunities and Challenges,,optics2017.txt
+3,2017,talk,Temperature Sensitivity Analysis and Power Consumption Optimization of Optical Networks-on-Chip,Yaoyao Ye,Opportunities and Challenges,,optics2017.txt
+3,2017,session,Design Automation and Methodologies,Sébastien Le Beux,,,optics2017.txt
+3,2017,talk,Towards Electronic-Photonic Design Automation for Optical Interconnect Networks,Nikolay Karelin,Design Automation and Methodologies,,optics2017.txt
+3,2017,talk,Challenges for mask layout for silicon photonic devices and circuits,Marcel van der Vliet,Design Automation and Methodologies,,optics2017.txt
+3,2017,talk,From Circuit-Level to Component-Level Simulation and Back - PDK Driven Design Automation,Jonas Flueckiger,Design Automation and Methodologies,,optics2017.txt
+3,2017,talk,Design Automation Beyond its Electronic Roots: Toward a Synthesis Methodology for Wavelength-Routed Optical Networks-on-Chip,Davide Bertozzi,Design Automation and Methodologies,,optics2017.txt
+3,2017,talk,Silicon Photonics Scalable Design Framework: From Design Concept to Physical Verification,Hossam Sarhan,Design Automation and Methodologies,,optics2017.txt
+4,2018,session,Technological Advances,Sébastien Le Beux,,,optics2018.txt
+4,2018,keynote,Silicon photonics technology for advanced computing applications,Bert Jan Offrein,Technological Advances,,optics2018.txt
+4,2018,talk,Silicon photonics: towards heterogeneous and multi-layer integration for very high density circuits,Stéphane Bernabé,Technological Advances,,optics2018.txt
+4,2018,talk,Monolithic III-V quantum-dot lasers for silicon photonics,Siming Chen,Technological Advances,,optics2018.txt
+4,2018,talk,Towards low power electro-optics modulators,Laurent Vivien,Technological Advances,,optics2018.txt
+4,2018,session,Silicon Photonics in High Performance Computing,Sébastien Le Beux; Mahdi Nikdast,,,optics2018.txt
+4,2018,talk,The IIT Delhi photonics stack,Smruti R. Sarangi,Silicon Photonics in High Performance Computing,,optics2018.txt
+4,2018,talk,Electro-photonic NoC designs for kilocore systems,José L. Abellán,Silicon Photonics in High Performance Computing,,optics2018.txt
+4,2018,talk,RSON: an inter/intra-chip silicon photonic network for rack-scale computing systems,Peng Yang,Silicon Photonics in High Performance Computing,,optics2018.txt
+4,2018,session,Silicon Photonics Design Automation,Jiang Xu,,,optics2018.txt
+4,2018,keynote,Enabling photonic IC design,Pieter Dumon,Silicon Photonics Design Automation,,optics2018.txt
+4,2018,talk,"EDA for ONoCs: Achievements, challenges, and opportunities",Ulf Schlichtmann,Silicon Photonics Design Automation,,optics2018.txt
+4,2018,talk,Interfacing 3D-stacked electronic and optical NoCs with mixed CMOS-ECL bridges: a realistic preliminary assessment,Davide Bertozzi,Silicon Photonics Design Automation,,optics2018.txt
+4,2018,talk,Offline optimization of wavelength allocation and laser to deal with Energy-Performance tradeoffs in nanophotonic interconnects,Cédric Killian,Silicon Photonics Design Automation,,optics2018.txt
+4,2018,session,"Design requirements, Challenges, and Applications",Jiang Xu,,,optics2018.txt
+4,2018,talk,Thermally-tuned photonic links towards full electro-optical computing,Yvain Thonnart,"Design requirements, Challenges, and Applications",,optics2018.txt
+4,2018,talk,Crosstalk in petabyte/s interconnection,Alan Rolf Mickelson,"Design requirements, Challenges, and Applications",,optics2018.txt
+4,2018,talk,"Photonics in computing: use ""more than a link"" for getting ""more than Moore""",Nikos Pleros,"Design requirements, Challenges, and Applications",,optics2018.txt
+4,2018,talk,A light speed integrated optical parallel multiplier exploiting approximate binary logarithms with deterministic errors,Jun Shiomi,"Design requirements, Challenges, and Applications",,optics2018.txt
+4,2018,talk,Optimal pairing and non-uniform channel alignment of microring-based transceivers for comb laser-driven DWDM silicon photonics,Yuyang Wang,"Design requirements, Challenges, and Applications",,optics2018.txt
+4,2018,session,Panel Discussion,,,,optics2018.txt
+4,2018,panel,Panel Discussion,Laurent Vivien (moderator); Bert Jan Offrein; Davide Bertozzi; Nikos Pleros; Pieter Dumon; Stéphane Bernabé; Yvain Thonnart,Panel Discussion,,optics2018.txt
+5,2019,session,From system level simulations to silicon photonic circuit fabrication,,,,optics2019.txt
+5,2019,keynote,EPDA for EPSoC design: From co-simulation to photonic circuit generators,Vladimir Stojanovic,From system level simulations to silicon photonic circuit fabrication,,optics2019.txt
+5,2019,invited,MPW services for Photonics & ICs prototyping,Jean-Christophe Crébier,From system level simulations to silicon photonic circuit fabrication,,optics2019.txt
+5,2019,session,"Silicon Photonics for on-chip interconnects, IO and computing",,,,optics2019.txt
+5,2019,invited,3 µm and 12 µm SOI platforms for optical interconnects and I/O coupling,Timo Aalto,"Silicon Photonics for on-chip interconnects, IO and computing",,optics2019.txt
+5,2019,invited,Electronics-photonics integration in advanced CMOS platforms using a photonics module: a transceiver application in 65 nm bulk CMOS,Fabio Pavanello,"Silicon Photonics for on-chip interconnects, IO and computing",,optics2019.txt
+5,2019,invited,Advancing silicon photonics for traditional and novel computing paradigms,Bert Jan Offrein,"Silicon Photonics for on-chip interconnects, IO and computing",,optics2019.txt
+5,2019,invited,Integrated Optical Neural Networks Exploiting Light Speed Approximate Parallel Multipliers,Jun Shiomi,"Silicon Photonics for on-chip interconnects, IO and computing",,optics2019.txt
+5,2019,session,Poster Presentation (session 1),,,,optics2019.txt
+5,2019,poster,Design Automation for Wavelength-Routed Optical NoCs,Tsun-Ming Tseng; Ulf Schlichtmann,Poster Presentation (session 1),,optics2019.txt
+5,2019,poster,High-Radix Nonblocking Integrated Optical Switching Fabric for Data Center,Zhifei Wang; Jiang Xu; Peng Yang,Poster Presentation (session 1),,optics2019.txt
+5,2019,poster,Integrated spiking nanolaser,Maxime Delmulle; Sylvain Combrié; Fabrice Raineri; Alfredo De Rossi,Poster Presentation (session 1),,optics2019.txt
+5,2019,poster,RSON: an Inter/Intra-Chip Silicon Photonic Network for Rack-Scale Computing Systems,Peng Yang; Zhifei Wang; Zhehui Wang; Jiang Xu,Poster Presentation (session 1),,optics2019.txt
+5,2019,poster,Hardware Emulation Platform of Optical Network-on-Chip,Lucien Del Bosque; Ian O'Connor; Sébastien Le Beux,Poster Presentation (session 1),,optics2019.txt
+5,2019,poster,BOSIM: Holistic Optical Switch Models for Silicon Photonic Networks,Xuanqi Chen; Zhifei Wang; Yi-Shing Chang,Poster Presentation (session 1),,optics2019.txt
+5,2019,poster,Stochastic Computing with Integrated Optics,Hassnaa El-Derhalli; Sébastien Le Beux; Sofiène Tahar,Poster Presentation (session 1),,optics2019.txt
+5,2019,session,New Devices for New Architectures,,,,optics2019.txt
+5,2019,invited,Recent advances in silicon photonics,Laurent Vivien,New Devices for New Architectures,,optics2019.txt
+5,2019,invited,Mode division multiplexing for optical networks on chip - potential and limitations,Christophe Peucheret,New Devices for New Architectures,,optics2019.txt
+5,2019,invited,III-V semiconductor on silicon nanodevices for high performance computing,Fabrice Raineri,New Devices for New Architectures,,optics2019.txt
+5,2019,invited,Hardware-software Co-design of Optical Neural Networks,Zheng Zhao; Zhoufeng Ying; Ray T. Chen; David Z. Pan,New Devices for New Architectures,,optics2019.txt
+5,2019,session,Poster presentation (session 2),,,,optics2019.txt
+5,2019,poster,FODON: Ultra-High-Radix Low-Loss Optical Switching Fabric,Zhifei Wang; Zhehui Wang; Jiang Xu,Poster presentation (session 2),,optics2019.txt
+5,2019,poster,All-optical sampling with hybrid III-V on Silicon nano-resonators for photonic computing,Léa Constans; Sylvain Combrié; Fabrice Raineri; Alfredo De Rossi,Poster presentation (session 2),,optics2019.txt
+5,2019,poster,MOCA: an Inter/Intra-Chip Optical Network for Memory,Zhehui Wang; Jiang Xu; Zhifei Wang,Poster presentation (session 2),,optics2019.txt
+5,2019,poster,Enabling System-Level Design with Optical Networks-On-Chip Through Architecture Integration and Topology Synthesis,Zhehui Wang; Jiang Xu; Zhifei Wang,Poster presentation (session 2),,optics2019.txt
+5,2019,poster,Quantitative Analysis of Optical/Electrical Interconnects and Optical-Electrical Interfaces,Mahdi Tala; Maddalena Nonato; Oliver Schrape,Poster presentation (session 2),,optics2019.txt
+5,2019,poster,Light Up your Many Core,Zhehui Wang; Jiang Xu; Zhifei Wang,Poster presentation (session 2),,optics2019.txt
+5,2019,poster,Crosstalk Noise Reduction through Adaptive Power Control in Inter/Intra-Chip Optical Networks,Clément Zrounba; Sébastien Le Beux; Ian O'Connor,Poster presentation (session 2),,optics2019.txt
+5,2019,session,Toward large scale on-chip optical interconnects,,,,optics2019.txt
+5,2019,invited,Designing large-scale photonic integrated circuits,Umar Khan,Toward large scale on-chip optical interconnects,,optics2019.txt
+5,2019,invited,"EDA for WRONoCs: From Topology to Physical Design, and Breaking Down Barriers",Ulf Schlichtmann,Toward large scale on-chip optical interconnects,,optics2019.txt
+5,2019,invited,A System-Level Perspective on Silicon Photonic Network-on-Chips,Aditya Narayan,Toward large scale on-chip optical interconnects,,optics2019.txt
+5,2019,invited,ONoCs: from offline optimization to run time adaptability,Cédric Killian,Toward large scale on-chip optical interconnects,,optics2019.txt
+5,2019,session,Panel,Davide Bertozzi,,,optics2019.txt
+5,2019,panel,Bringing on-chip optical interconnects into the real world,Davide Bertozzi (moderator); Ian O'Connor; Yvain Thonnart; Laurent Vivien; Vladimir Stojanovic,Panel,,optics2019.txt

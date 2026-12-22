@@ -1,0 +1,36 @@
+# Emerging Memory Solutions 2016 (1st Emerging Memory Solutions), held with DATE 2016
+# source: https://past.date-conference.com/date16/conference/workshop-w07 (read 2026-12-22)
+@session Opening and 1st Keynote | Christian Weis {Christian Weis Dblpfbxbaafc}
+@keynote Tomorrow's High-Bandwidth, High-Capacity, Low-Power Memory System | Bruce L. Jacob {Bruce L. Jacob Dblpjexeagh}
+@session Special Session on "Memory Challenges in Emerging Applications" | Pascal Vivet {Pascal Vivet Dblpbdxgjde}
+@talk New Approaches to Unified Memories | Paul D. Franzon {Paul D. Franzon Dblpfxpauldfranzon}
+@talk Turning memory challenges into opportunities | Andreas Hansson {Andreas Hansson Dblpacxdgbg}
+@talk Non-Volatile MCU for IoT Applications | Fabien Clermidy {Fabien Clermidy Dblpiaxefeb}
+@talk MAD: New LETI Non-Volatile Memory MPW Prototype Platform | Fabien Clermidy {Fabien Clermidy Dblpiaxefeb}
+@session Invited Talk and Panel | Robert C. Aitken {Robert C. Aitken Dblpifxfbjh}
+@invited Circuit and architectural techniques for minimum-energy operation of SRAM-based cache arrays | Borivoje Nikolic {Borivoje Nikolic Dblpeaxgjji}
+@panel Will current memories be replaced by new emerging NV memories? When and which ones? | Robert C. Aitken {Robert C. Aitken Dblpifxfbjh} [moderator]; Ahmed Hemani {Ahmed Hemani Dblpecxfbdc}; Ivan Ivanov; Ian O'Connor {Ian O'Connor Dblpaexbcji}; Yervant Zorian {Yervant Zorian Dblpaixdjhc}; Jan Van Houdt {Jan Van Houdt Dblpbbxieeg}
+@session 2nd Keynote | Bastien Giraud {Bastien Giraud Dblpifxfebd}
+@keynote Abundant-Data Computing: The N3XT 1,000XT | Subhasish Mitra {Subhasish Mitra Dblpdaxefgb}
+@session Special Session on "Trends in Emerging Memory Technologies" | Gregory Di Pendina {Gregory Di Pendina Dblpgbxdfbi}
+@talk Embedded ECC Solutions for emerging memories (PCMs) | Marco Ferrari
+@talk Can RRAMs be more than just memories? | Pierre-Emmanuel Gaillardon {Pierre-Emmanuel Gaillardon Dblpeixjfbd}
+@talk OxRAM Memory: From technology to macrocell design | Jean-Michel Portal {Jean-Michel Portal Dblpaixeija}
+@session Industry Short Talks | Matthias Jung {Matthias Jung Dblphgxbgegyb}
+@talk High Bandwidth Memory for future system architectures | Yanghan Yoon; Jaejin Lee {Jaejin Lee Dblpdaxiia}
+@talk Scalable and efficient Processing In memory for Big Data | Jean-François Roy {Jean-François Roy Dblpijxefff}
+@session Open Call Paper Session | Kaya Can Akyel {Kaya Can Akyel Dblpbddxecdj}
+Spin Orbit Torque memory for non-volatile microprocessor caches | Fabian Oboril {Fabian Oboril Dblphexbaiab}; Rajendra Bishnoi {Rajendra Bishnoi Dblpbecxaced}; Mojtaba Ebrahimi {Mojtaba Ebrahimi Dblpaexbbbfj}; Mehdi Baradaran Tahoori {Mehdi Baradaran Tahoori Dblpffxdfij}; Gregory Di Pendina {Gregory Di Pendina Dblpgbxdfbi}; Kotb Jabeur {Kotb Jabeur Dblpdexjfeg}; Guillaume Prenat {Guillaume Prenat Dblpchxgdei}
+A counter-based read circuit tolerant to process variation for low-voltage operating STT-MRAM | Yohei Umeki {Yohei Umeki Dblpbbhxdbic}; Koji Yanagida {Koji Yanagida Dblpcgxhbia}; Hiroaki Kurotsu; Hiroto Kitahara {Hiroto Kitahara Dblpbggxddef}; Haruki Mori {Haruki Mori Dblpbggxdbaf}; Shintaro Izumi {Shintaro Izumi Dblpbbxhaie}; Masahiko Yoshimoto {Masahiko Yoshimoto Dblpccxcifg}; Hiroshi Kawaguchi {Hiroshi Kawaguchi Dblpaaxjef}; Shusuke Yoshimoto {Shusuke Yoshimoto Dblpfexbjdb}; Koji Tsunoda {Koji Tsunoda Dblpbgaxbfje}; Toshihiro Sugii {Toshihiro Sugii Dblpbgaxbgba}
+Enabling Low Leakage SRAM Memories at system level: A case study | Ajay Kapoor {Ajay Kapoor Dblpaixjebe}; Nur Engin {Nur Engin Dblpiexbhjj}
+A Case for Near Memory Computation Inside the Smart Memory Cube | Erfan Azarkhish {Erfan Azarkhish Dblpbddxjbcg}; Davide Rossi {Davide Rossi Dblpedxcibfyb}; Igor Loi {Igor Loi Dblphbxijh}; Luca Benini {Luca Benini Dblpbxlucabenini}
+Design Considerations of Die-Stacked DRAM Caches | Rou-Li Melody Wang; Yun-Chao Yu {Yun-Chao Yu Dblpbfgxbedg}; Jin-Fu Li {Jin-Fu Li Dblpbfixijcf}
+@session Poster List | Kaya Can Akyel {Kaya Can Akyel Dblpbddxecdj}
+@poster Memristor: The Enabler for Processing-in-Memory | Said Hamdioui {Said Hamdioui Dblphfxejea}
+@poster Architecture Evaluation Tool for 3D CAMs | Yong-Xiao Chen {Yong-Xiao Chen Dblpbbgxhffa}; Jin-Fu Li {Jin-Fu Li Dblpbfixijcf}
+@poster Application study: RRAM for Low-Power Microcontrollers | Frank Vater {Frank Vater Dblphexbiid}; Mario Schölzel {Mario Schölzel Dblpacxfdae}
+@poster RAPIDO Testing of Assisted Write and Read operations for Ultra-Low Power SRAMs | Joseph Nguyen {Joseph Nguyen Dblpbifxccij}; David Turgis {David Turgis Dblpbfexbchc}; David Bonciani {David Bonciani Dblpbifxcdif}; Brice Lhomme {Brice Lhomme Dblpbifxcdid}; Yann Carminati {Yann Carminati Dblpbifxcchh}; Olivier Callen {Olivier Callen Dblphbxbjac}; Guillaume Guirleo {Guillaume Guirleo Dblpbifxcdcb}; Lorenzo Ciampolini {Lorenzo Ciampolini Dblpbddxedhi}; Gérard Ghibaudo {Gérard Ghibaudo Dblpfcxdhch}
+@poster A Wide-Operating Range Standard-Cell Based Memory in 28nm FD-SOI | Oskar Andersson {Oskar Andersson Dblpdaxbadfa}; Babak Mohammadi {Babak Mohammadi Dblpgjxbbdhi}; Joachim Neves Rodrigues {Joachim Neves Rodrigues Dblpdixehg}
+@poster Case study: 3D memory customisations for three data-parallel scientific applications | Nasim Farahini {Nasim Farahini Dblpbdaxhhde}; Matthias Jung {Matthias Jung Dblphgxbgegyb}; Pei Liu {Pei Liu Dblpiexdcbayd}; Syed M. A. H. Jafri {Syed M. A. H. Jafri Dblpefxiaac}; Christian Weis {Christian Weis Dblpfbxbaafc}; Ahmed Hemani {Ahmed Hemani Dblpecxfbdc}; Norbert Wehn {Norbert Wehn Dblpeixgjia}
+@poster 300 mm & 200 mm Advanced Memories Platform and MPW Shuttle at Leti | Kaya Can Akyel {Kaya Can Akyel Dblpbddxecdj}; Fabien Clermidy {Fabien Clermidy Dblpiaxefeb}; Jean-François Nodin {Jean-François Nodin Dblpbbjxidfj}; Luca Perniola {Luca Perniola Dblpejxjiga}
+@poster Processing within a Memristive Memory | Rotem Ben Hur {Rotem Ben Hur Dblpbifxihgh}; Shahar Kvatinsky {Shahar Kvatinsky Dblpjcxbafae}

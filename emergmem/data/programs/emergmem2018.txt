@@ -1,0 +1,25 @@
+# Emerging Memory Solutions 2018 (3rd Emerging Memory Solutions), held with DATE 2018
+# source: https://past.date-conference.com/date18/conference/workshop-w02 (read 2026-12-22)
+# not found yet: the co-authors of the papers (only the speakers are named)
+@session Keynote | Christian Weis {Christian Weis Dblpfbxbaafc}
+@keynote Processing Data Where It Makes Sense in Modern Computing Systems: Enabling In-Memory Computation | Onur Mutlu {Onur Mutlu Dblpmxonurmutlu}
+@session Invited Talk about Emerging Neuromorphic Applications | Pascal Vivet {Pascal Vivet Dblpbdxgjde}
+@invited SpiNNaker2: Energy Efficient Neuromorphic Computing in 22nm FDSOI CMOS | Sebastian Höppner {Sebastian Höppner Dblpbjxjeda}
+@session Industry Talk and Panel | Ian O'Connor {Ian O'Connor Dblpaexbcji}
+@talk Applications of phase-change memory in non-von Neumann computing | Manuel Le Gallo {Manuel Le Gallo Dblpbhgxifej}
+@panel Deep Learning: what is the best Memory to choose? | Ian O'Connor {Ian O'Connor Dblpaexbcji} [moderator]; Elisa Vianello {Elisa Vianello Dblpbcbxdhbg}; Andrew J. Walker {Andrew J. Walker Dblpbfcxefcf}; Manuel Le Gallo {Manuel Le Gallo Dblpbhgxifej}
+@session Keynote and Special Session I on "In-Memory Computing" | Said Hamdioui {Said Hamdioui Dblphfxejea}
+@keynote Memory-Centric Architectures for Artificial Intelligence | Paul D. Franzon {Paul D. Franzon Dblpfxpauldfranzon}
+@talk Memristive Memory Processing Unit (mMPU) for Real Processing in Memory | Nishil Talati {Nishil Talati Dblpbgbxdchj}
+@talk The Processing In Memory Revolution | Fabrice Devaux {Fabrice Devaux Dblpgdxdbe}
+@talk Conceptual design of a RISC-V compatible processor core using ternary arithmetic unit with memristive MLC storage | Dietmar Fey {Dietmar Fey Dblpajxehch}
+@session Special Session II on "Emerging RRAMs and Alternatives" | Bastien Giraud {Bastien Giraud Dblpifxfebd}
+@talk Challenges for Memristive Circuit Design | Anne Siemon {Anne Siemon Dblpbedxheig}
+@talk Reliability Modeling Framework for Emerging STT-MRAM | Rajendra Bishnoi {Rajendra Bishnoi Dblpbecxaced}
+@talk Compact modeling of resistive switching memories | Marc Bocquet {Marc Bocquet Dblpaaxbaifg}
+@session Open Call Paper Session | Matthias Jung {Matthias Jung Dblphgxbgegyb}
+Quantifying the Performance Overhead of NVML | William Wang {William Wang Dblpggxjife}
+RRAM-based Automata Processor | Jintao Yu {Jintao Yu Dblpbgexbjjg}
+Energy Efficient DRAM Cache with Unconventional Row Buffer Size | Nyunyi M. Tshibangu {Nyunyi M. Tshibangu Dblpbdjxgebb}
+A 3-D Priority Address Encoder for 3-D Content Addressable Memories | Jin-Fu Li
+Asynchronous Ultra Wide Voltage Range Two-Port SRAM Circuit for Fast Wake-up IoT Platform | Réda Boumchedda {Réda Boumchedda Dblpcadxhabb}

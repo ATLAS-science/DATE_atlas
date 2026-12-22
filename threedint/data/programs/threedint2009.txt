@@ -1,0 +1,38 @@
+# 3D Integration 2009, held with DATE 2009
+# source: https://past.date-conference.com/date09/conference/workshop-W5 (read 2026-12-22)
+@session Session 1 | Lisa G. McIlrath {Lisa G. McIlrath Dblpgdxbfjj}
+@keynote The Promise of Through-Silicon Vias | Sitaram Arkalgud {Sitaram Arkalgud Dblpehxhjga}
+@invited Requirements for Design-for-3D Environment | Riko Radojcic {Riko Radojcic Dblpghxgdai}
+@session Session 2 | Peter Schneider {Peter Schneider Dblpdgxfbcfye}
+3D Integration Perspective for Multimedia Products | Dominique Henoff; Laurent Bonnot {Laurent Bonnot Dblpfjxhjgb}
+Z-Axis Interconnections: Fabrication and Electrical Performance | Voya R. Markovich; Rabindra N. Das; Michael Rowlands; John Lauffer
+Impact of Design Choices on 3D SiC Manufacturing Cost | Dimitrios Velenis {Dimitrios Velenis Dblpfgxggcc}; Michele Stucchi {Michele Stucchi Dblpiaxgaah}; Erik Jan Marinissen {Erik Jan Marinissen Dblpbbxeedi}; Eric Beyne {Eric Beyne Dblpbexejih}
+@session Session 3 | Yuan Xie {Yuan Xie Dblpxxyuanxie}
+Clock and Power Distribution Networks for 3D Integrated Circuits | Ioannis Savidis {Ioannis Savidis Dblpdhxddih}; Eby G. Friedman {Eby G. Friedman Dblpgfxbejh}; Vasilis F. Pavlidis {Vasilis F. Pavlidis Dblpedxdhbe}; Giovanni De Micheli {Giovanni De Micheli Dblpdxgdemicheli}
+Hierarchical Cache System for 3D-Multi-Core Processors in Sub 90nm CMOS | Kumiko Nomura {Kumiko Nomura Dblpdexbbhe}; Keiko Abe {Keiko Abe Dblpgbxhigd}; Shinobu Fujita {Shinobu Fujita Dblpahxgcha}; Yasuhiko Kurosawa {Yasuhiko Kurosawa Dblpgfxjedd}; Atsushi Kageshima {Atsushi Kageshima Dblpejxjede}
+Test Strategies for 3D Die-Stacked Integrated Circuits | Dean L. Lewis {Dean L. Lewis Dblpffxhjgb}; Hsien-Hsin S. Lee {Hsien-Hsin S. Lee Dblpbgixfjjc}
+@session Panel |
+@panel The Future of 3D Integration From All Angles | Pol Marchal {Pol Marchal Dblpgdxbhgh} [moderator]; Lisa G. McIlrath {Lisa G. McIlrath Dblpgdxbfjj}; Krishnendu Chakrabarty {Krishnendu Chakrabarty Dblpcxkrishnenduchakrabarty}; Paul Siblerud; Nicolas Sillon {Nicolas Sillon Dblpjgxhjga}; Pascal Urard {Pascal Urard Dblpefxfiia}; Geert Van der Plas {Geert Van der Plas Dblpcexfbab}
+@session Poster Sessions 1 & 2 |
+@poster 3D Technologies and Data Structures – An Overview | Robert Fischbach {Robert Fischbach Dblphaxhffe}; Jens Lienig {Jens Lienig Dblpfdxciga}
+@poster System-Level Exploration of 3D Interconnection Schemes | Kostas Siozios {Kostas Siozios Dblpsxksiozios}; Antonis Papanikolaou {Antonis Papanikolaou Dblpbggxcceg}; Alexandros Bartzas {Alexandros Bartzas Dblpjgxeacf}; Dimitrios Soudris {Dimitrios Soudris Dblpsxdimitriossoudris}
+@poster 3D Integrated Smart Antenna Systems | Nakul Haridas {Nakul Haridas Dblpehxejgh}; Tughrul Arslan {Tughrul Arslan Dblpdcxdgc}
+@poster 3D Integration Program Overview | Laurent Bonnot {Laurent Bonnot Dblpfjxhjgb}; Pascal Ancey {Pascal Ancey Dblpbfxedba}; Damien Riquet {Damien Riquet Dblpbbjxdeda}; Pascal Urard {Pascal Urard Dblpefxfiia}; David Henry {David Henry Dblpgixhei}; Astrid Astier
+@poster Topology Exploration and Buffer Sizing for 3D Networks-on-Chip | Alexandros Bartzas {Alexandros Bartzas Dblpjgxeacf}; Kostas Siozios {Kostas Siozios Dblpsxksiozios}; Dimitrios Soudris {Dimitrios Soudris Dblpsxdimitriossoudris}
+@poster Closed-Form Equations for Through-Silicon Via Parasitics in 3D ICs | Roshan Weerasekera {Roshan Weerasekera Dblpehxbgfd}; Dinesh Pamunuwa {Dinesh Pamunuwa Dblpghxdece}; Matt Grange {Matt Grange Dblpgbxhjdj}; Hannu Tenhunen {Hannu Tenhunen Dblpgixffff}; Li-Rong Zheng {Li-Rong Zheng Dblpbfxhcag}
+@poster 3D-NOCs, TSVs, Asynchronous Circuits, and Serial Vertical Links | Abbas Sheibanyrad {Abbas Sheibanyrad Dblpihxfggh}; Frédéric Pétrot {Frédéric Pétrot Dblpebxbaah}
+@poster Modular Modeling of RF Behavior of Interconnect Structures in 3D Integration | Jörn Stolle {Jörn Stolle Dblphhxbaabc}; Sven Reitz {Sven Reitz Dblpcfxddib}; Peter Schneider {Peter Schneider Dblpdgxfbcfye}; Andreas Wilde {Andreas Wilde Dblpagxdgjh}
+@poster Evaluating Noise Coupling Issues in Mixed-Signal 3D ICs | Liuchun Cai {Liuchun Cai Dblpbedxdjff}; Ramesh Harjani {Ramesh Harjani Dblpccxchbc}
+@poster Design, Verification and Simulation of 3D Circuit | Guruprasad Katti {Guruprasad Katti Dblpefxhjgb}; Bart De Wachter {Bart De Wachter Dblpehxbache}; Marc Nelis {Marc Nelis Dblpefxbabid}; Morin Dehan {Morin Dehan Dblpbaxidcf}; Miroslav Cupak {Miroslav Cupak Dblpghxb}; Kristof Croes {Kristof Croes Dblpbixbjff}; Gerd Beeckman; Pol Marchal {Pol Marchal Dblpgdxbhgh}; Michele Stucchi {Michele Stucchi Dblpiaxgaah}; Wim Dehaene {Wim Dehaene Dblpfgxfefa}
+@poster Examination of Delay and Signal Integrity Metrics in TSVs | Matt Grange {Matt Grange Dblpgbxhjdj}; Roshan Weerasekera {Roshan Weerasekera Dblpehxbgfd}; Dinesh Pamunuwa {Dinesh Pamunuwa Dblpghxdece}; Hannu Tenhunen {Hannu Tenhunen Dblpgixffff}
+@poster On-Chip Waveform Capturing Functionality Partitioned for 3D Realization | Yuuki Araga {Yuuki Araga Dblpehxjecj}; Yoji Bando {Yoji Bando Dblpajxjfga}; Takushi Hashida {Takushi Hashida Dblpchxgeej}; Makoto Nagata {Makoto Nagata Dblpjfxcacj}
+@poster Thermal Aware Test Scheduling for Stacked Multi-Chip Modules | N. S. Vinay {N. S. Vinay Dblpgfxbbaha}; Virendra Singh {Virendra Singh Dblpdbxehjf}; Erik Larsson {Erik Larsson Dblpgaxfggf}
+@poster A Prospective Analysis of High-Frequency Cross-Coupling Mechanisms for the Next 3D Packaging Generation | Roberto Antonicelli
+@poster Power Integrity Issues in 3D ICs using TSVs | Waqar Ahmad {Waqar Ahmad Dblphdxbacdi}; Qiang Chen {Qiang Chen Dblpgcxchbjybe}; Roshan Weerasekera {Roshan Weerasekera Dblpehxbgfd}; Hannu Tenhunen {Hannu Tenhunen Dblpgixffff}; Li-Rong Zheng {Li-Rong Zheng Dblpbfxhcag}
+@poster Core Test Wrapper Optimization for 3D ICs with TSVs | Brandon Noia {Brandon Noia Dblpcaxiddi}; Krishnendu Chakrabarty {Krishnendu Chakrabarty Dblpcxkrishnenduchakrabarty}
+@poster Application of Substrate Noise Simulation Methodology to 3D Stacking | Stephane Bronckers {Stephane Bronckers Dblpjdxffjj}; Geert Van der Plas {Geert Van der Plas Dblpcexfbab}; Pol Marchal {Pol Marchal Dblpgdxbhgh}; Yves Rolain {Yves Rolain Dblpabxgagb}
+@poster Impact of Thinning on 65nm Device Performance | Dan Perry {Dan Perry Dblpdhxgjfg}; Urmi Ray; Sam Gu {Sam Gu Dblpfjxbagch}; Mark Nakamoto {Mark Nakamoto Dblpehxbabhh}; Wing Sy {Wing Sy Dblpihxbadei}; Kevin Wang; Wouter Ruythooren {Wouter Ruythooren Dblpagxbachd}; Bart Swinnen {Bart Swinnen Dblpjgxbgce}; Yu Yang {Yu Yang Dblpbgxefaf}; Jurgen Burggraf {Jurgen Burggraf Dblpbdjxgdbe}; David Matheis-Weiss; C. J. Berry; KiWook Lee {KiWook Lee Dblpchixdbdj}
+@poster Bandwidth Optimization for Through Silicon Via Bundles in 3D ICs | Awet Yemane Weldezion {Awet Yemane Weldezion Dblpddxhjdj}; Li-Rong Zheng {Li-Rong Zheng Dblpbfxhcag}; Hannu Tenhunen {Hannu Tenhunen Dblpgixffff}; Roshan Weerasekera {Roshan Weerasekera Dblpehxbgfd}; Dinesh Pamunuwa {Dinesh Pamunuwa Dblpghxdece}
+@poster Water-Level Based Manufacturing Technologies for Realization of TSV and 3D-Based Applications | Stefan Pargfrieder; Daniel Burgstaller {Daniel Burgstaller Dblpbdjxgdjf}; Otto Bobenstetter; Bioh Kim {Bioh Kim Dblpjaxhjgc}
+@poster SOC Test Architecture and Method for 3D-IC | Chih-Yen Lo {Chih-Yen Lo Dblpfgxebae}; Yu-Tsao Hsing {Yu-Tsao Hsing Dblpijxcbd}; Li-Ming Denq {Li-Ming Denq Dblpbexehg}; Cheng-Wen Wu {Cheng-Wen Wu Dblphexbaaa}
+@poster Vertical Links for 3D Network-on-Chip | Igor Loi {Igor Loi Dblphbxijh}; Federico Angiolini {Federico Angiolini Dblpiaxbidf}; Luca Benini {Luca Benini Dblpbxlucabenini}

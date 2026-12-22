@@ -1,0 +1,13 @@
+# All ERMAVSS workshops, held together with DATE, at the same place, in the same week.
+#
+# n        entry number here (1, 2, 3...); the workshop's own number, where known, is in the comment
+# year     year it took place
+# dates    the workshop's own day where known, else the days of the conference
+# place    city and country: the place of the conference that year
+# web      the page of the workshop or of its proceedings
+# program  the file in data/programs/ with its papers and talks ("" = not found yet)
+# checked  true when the programme was read on that page
+# host     the conference it was held together with: always DATE (date), so in the joint atlas
+#          its galaxy lies inside the DATE galaxy
+
+- {n: 1, year: 2016, dates: "March 18, 2016", place: "Dresden, Germany", web: "https://ceur-ws.org/Vol-1566", program: "ermavss2016.txt", checked: true, host: date}   # with DATE 2016

@@ -1,0 +1,17 @@
+# DUHDe 2016 (3rd DUHDe), held with DATE 2016
+# source: https://past.date-conference.com/date16/conference/workshop-w02 (read 2026-12-22)
+@session Session 1 |
+@invited Where Are My Requirements? A Forgotten Piece of the Trustworthy Design Puzzle | Sandip Ray {Sandip Ray Dblpgbxbe}
+Verification and debugging of scientific computations with hardware through extraction of arithmetic assertions | Masahiro Fujita {Masahiro Fujita Dblpfgxbhgiye}
+@session Session 2 |
+The Subset Permutation-Independent Conditional Equivalence Checking Problem | Mathias Soeken {Mathias Soeken Dblpcaxdegg}; Baruch Sterin {Baruch Sterin Dblpghxfiib}; Robert K. Brayton {Robert K. Brayton Dblpbxrobertkbrayton}
+Transparent Logic in Hardware Designs | Yu-Yun Dai {Yu-Yun Dai Dblpbgdxdhad}; Robert K. Brayton {Robert K. Brayton Dblpbxrobertkbrayton}
+Signature-Based Sub-Circuit Extraction | Amir Masoud Gharehbaghi {Amir Masoud Gharehbaghi Dblpfixcfig}; Masahiro Fujita {Masahiro Fujita Dblpfgxbhgiye}
+Matching Abstract and Concrete Hardware Models for Design Understanding | Tino Flenker {Tino Flenker Dblpbhhxbbeb}
+@session Session 3 |
+@invited What can Algebraic Geometry tell us about the Function implemented by a Circuit? | Priyank Kalla {Priyank Kalla Dblpcaxehfj}
+Change Management for Hardware Designers | Martin Ring {Martin Ring Dblpbdcxajga}; Jannis Stoppe {Jannis Stoppe Dblpdbxifhd}; Christoph Lüth {Christoph Lüth Dblplxcluth}; Rolf Drechsler {Rolf Drechsler Dblpdxrolfdrechsler}
+@session Session 4 |
+Opportunities for Analyzing Hardware Specifications with NLP Techniques | Alejandro Rago {Alejandro Rago Dblpbcfxicee}; Claudia A. Marcos {Claudia A. Marcos Dblpdcxhedc}; J. Andres Diaz-Pace {J. Andres Diaz-Pace Dblpjaxbdbd}
+SycView: Visualize and Profile SystemC Simulations | Denis Becker {Denis Becker Dblpgixbacic}; Matthieu Moy {Matthieu Moy Dblpaaxfjdd}; Jérôme Cornet {Jérôme Cornet Dblpcjxehie}
+Visualizing Microfluidic Biochips Interactively | Oliver Keszöcze {Oliver Keszöcze Dblpfixbaafc}; Robert Wille {Robert Wille Dblpjixbhee}; Rolf Drechsler {Rolf Drechsler Dblpdxrolfdrechsler}

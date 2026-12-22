@@ -1,0 +1,19 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,session,Session 1: Invited Talks,,,,ossmpic2025.txt
+1,2025,keynote,The Hidden Costs of Open-Source Hardware Research,Blaise Tine,Session 1: Invited Talks,,ossmpic2025.txt
+1,2025,keynote,CGRAs for the Edge: Balancing Compute Efficiency and Flexibility,Henk Corporaal,Session 1: Invited Talks,,ossmpic2025.txt
+1,2025,session,Session 2: Open Source GPU Applications,Kevin Martin,,,ossmpic2025.txt
+1,2025,paper,A RISC-V Multicore and GPU SoC Platform with a Qualifiable Software Stack for Safety Critical Systems,Marc Solé i Bonet; Jannis Wolf; Leonidas Kosmidis,Session 2: Open Source GPU Applications,,ossmpic2025.txt
+1,2025,paper,GPGPUs on FPGAs: A Competitive Approach for Scientific Computing?,Eric Guthmuller; Jérôme Fereyre,Session 2: Open Source GPU Applications,,ossmpic2025.txt
+1,2025,session,Poster Session,Kevin Martin,,,ossmpic2025.txt
+1,2025,poster,Evaluation of CGRA Toolchains,Dominik Walter,Poster Session,,ossmpic2025.txt
+1,2025,poster,From Concept to Silicon: Rapid GPGPU Core Design and Integration with Open-Source ASIC Tools,Wang Wang,Poster Session,,ossmpic2025.txt
+1,2025,poster,Open-hardware GPUs as platforms for research: a feedback on the use of Vortex,Noïc Crouzet,Poster Session,,ossmpic2025.txt
+1,2025,poster,Multiport Support for Vortex OpenGPU Memory Hierarchy,Injae Shin,Poster Session,,ossmpic2025.txt
+1,2025,poster,Benchmarking Floating Point Performance of Massively Parallel Dataflow Overlays on AMD Versal FPGA Compute Primitives,Mohamed Bouaziz,Poster Session,,ossmpic2025.txt
+1,2025,session,Software and Tools,Adrian Evans,,,ossmpic2025.txt
+1,2025,paper,Hardware vs. Software Implementation of Warp-Level Features in Vortex RISC-V GPU,Huanzhi Pu,Software and Tools,,ossmpic2025.txt
+1,2025,paper,Case Study on Combining Open-Source Tool Flows for Grids of Processing Cells,Lars Luchterhandt,Software and Tools,,ossmpic2025.txt
+1,2025,session,Invited Talks,Kevin Martin,,,ossmpic2025.txt
+1,2025,keynote,X-HEEP + CGRAs + GPU work-in-progress activities,Pasquale Davide Schiavone,Invited Talks,,ossmpic2025.txt
+1,2025,keynote,ESP as an Open-Source Platform for Massively Parallel Integrated Circuits,Luca Carloni,Invited Talks,,ossmpic2025.txt
