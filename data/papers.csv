@@ -7228,7 +7228,7 @@ edition,year,kind,title,people,session,track,programme
 20,2017,invited,Further Simplification of Approximate Adders Using Input Data Ranges in Iot,Jeong-A Lee,7.1 IoT Day Hot Topic Session: IoT Deployment,,date2017.txt
 20,2017,invited,How Asic Development Will Change for Future Iot Mems Sensors,Dirk Droste,7.1 IoT Day Hot Topic Session: IoT Deployment,,date2017.txt
 20,2017,invited,Distributed Wayside Architecture - Iot for Railway Infrastructure,Peter Hefti,7.1 IoT Day Hot Topic Session: IoT Deployment,,date2017.txt
-20,2017,session,7.2 In-memory Computing and Security for Non-volatile Memory Technologies,Luca Amaru; Pierre-Emmanuel Gaillardon,,,date2017.txt
+20,2017,session,7.2 In-memory Computing and Security for Non-volatile Memory Technologies,Luca Gaetano Amarù; Pierre-Emmanuel Gaillardon,,,date2017.txt
 20,2017,paper,Automated synthesis of compact crossbars for sneak-path based in-memory computing,Dwaipayan Chakraborty; Sumit Kumar Jha,7.2 In-memory Computing and Security for Non-volatile Memory Technologies,,date2017.txt
 20,2017,paper,Hybrid spiking-based multi-layered self-learning neuromorphic system based on memristor crossbar arrays,Amr M. Hassan; Chaofei Yang; Chenchen Liu; Hai Li; Yiran Chen,7.2 In-memory Computing and Security for Non-volatile Memory Technologies,,date2017.txt
 20,2017,paper,ReVAMP: ReRAM based VLIW architecture for in-memory computing,Debjyoti Bhattacharjee; Rajeswari Devadoss; Anupam Chattopadhyay,7.2 In-memory Computing and Security for Non-volatile Memory Technologies,,date2017.txt
@@ -7652,7 +7652,7 @@ edition,year,kind,title,people,session,track,programme
 21,2018,paper,Real-time object detection towards high power efficiency,Jincheng Yu; Kaiyuan Guo; Yiming Hu; Xuefei Ning; Jiantao Qiu; Huizi Mao; Song Yao; Tianqi Tang; Boxun Li; Yu Wang; Huazhong Yang,6.5 Special Session: Three Years of Low-Power Image Recognition Challenge,,date2018.txt
 21,2018,paper,A retrospective evaluation of energy-efficient object detection solutions on embedded devices,Ying Wang; Zhenyu Quan; Jiajun Li; Yinhe Han; Huawei Li; Xiaowei Li,6.5 Special Session: Three Years of Low-Power Image Recognition Challenge,,date2018.txt
 21,2018,paper,"Joint optimization of speed, accuracy, and energy for embedded image recognition systems",Duseok Kang; Donghyun Kang; Jintaek Kang; Sungjoo Yoo; Soonhoi Ha,6.5 Special Session: Three Years of Low-Power Image Recognition Challenge,,date2018.txt
-21,2018,session,4.1 Executive Session: Exact Synthesis and SAT,Patrick Vuillod; Luca Amaru,,,date2018.txt
+21,2018,session,4.1 Executive Session: Exact Synthesis and SAT,Patrick Vuillod; Luca Gaetano Amarù,,,date2018.txt
 21,2018,paper,Improving circuit size upper bounds using SAT-solvers,Alexander S. Kulikov,4.1 Executive Session: Exact Synthesis and SAT,,date2018.txt
 21,2018,paper,Practical exact synthesis,Mathias Soeken; Winston Haaswijk; Eleonora Testa; Alan Mishchenko; Luca Gaetano Amarù; Robert K. Brayton; Giovanni De Micheli,4.1 Executive Session: Exact Synthesis and SAT,,date2018.txt
 21,2018,paper,SAT-based redundancy removal,Krishanu Debnath; Rajeev Murgai; Mayank Jain; Janet Olson,4.1 Executive Session: Exact Synthesis and SAT,,date2018.txt
@@ -8900,7 +8900,7 @@ edition,year,kind,title,people,session,track,programme
 24,2021,paper,RAISE: A Resistive Accelerator for Subject-Independent EEG Signal Classification,Fan Chen; Linghao Song; Hai Li; Yiran Chen,"3.4 Advances with Emerging Technologies: Biochips, Memory-Centric Computing, and Ion Trap Quantum Architectures",,date2021.txt
 24,2021,paper,Exact Physical Design of Quantum Circuits for Ion-Trap-based Quantum Architectures,Oliver Keszöcze; Naser MohammadZadeh; Robert Wille,"3.4 Advances with Emerging Technologies: Biochips, Memory-Centric Computing, and Ion Trap Quantum Architectures",,date2021.txt
 24,2021,paper,Double DQN for Chip-Level Synthesis of Paper-Based Digital Microfluidic Biochips,Fang-Chi Wu; Jian-De Li; Katherine Shu-Min Li; Sying-Jyan Wang; Tsung-Yi Ho,"3.4 Advances with Emerging Technologies: Biochips, Memory-Centric Computing, and Ion Trap Quantum Architectures",,date2021.txt
-24,2021,session,3.5 Regularity and Optimization for Logic Synthesis,Luca Amaru; Eleonora Testa,,,date2021.txt
+24,2021,session,3.5 Regularity and Optimization for Logic Synthesis,Luca Gaetano Amarù; Eleonora Testa,,,date2021.txt
 24,2021,paper,Preserving Self-Duality During Logic Synthesis for Emerging Reconfigurable Nanotechnologies,Shubham Rai; Heinz Riener; Giovanni De Micheli; Akash Kumar,3.5 Regularity and Optimization for Logic Synthesis,,date2021.txt
 24,2021,paper,Autosymmetry of Incompletely Specified Functions,Anna Bernasconi; Valentina Ciriani,3.5 Regularity and Optimization for Logic Synthesis,,date2021.txt
 24,2021,paper,Synthesis of SI Circuits from Burst-Mode Specifications,Alex Chan; Danil Sokolov; Victor Khomenko; David Lloyd; Alex Yakovlev,3.5 Regularity and Optimization for Logic Synthesis,,date2021.txt
