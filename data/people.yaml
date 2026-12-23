@@ -106,6 +106,8 @@ same:
   - {ids: [name:william-h-widen-dblpcacxeahg, name:william-widen], confidence: high, evidence: "printed 'William Widen' without a dblp id; the only DATE author with this name"}
   - {ids: [name:yaw-s-obeng-dblpbgaxhahc, name:yaw-obeng], confidence: high, evidence: "printed 'Yaw Obeng' without a dblp id; the only DATE author with this name"}
   - {ids: [name:zephan-m-enciso-dblpchexehgi, name:zephan-enciso], confidence: high, evidence: "printed 'Zephan Enciso' without a dblp id; the only DATE author with this name"}
+  # One person with two dblp ids.
+  - {ids: [name:luca-gaetano-amaru-dblpbcjxhhbj, name:luca-amaru-dblpeeixhbfj], confidence: high, evidence: "dblp has split one person in two (129/7719 and 448/7159); 'Luca Amaru' chairs the logic synthesis sessions of DATE 2017, 2018 and 2021 with P.-E. Gaillardon, P. Vuillod and E. Testa, all of them co-authors of Luca Gaetano Amarù; confirmed by the atlas owner 2026-12-23"}
 different: []
 
 info:

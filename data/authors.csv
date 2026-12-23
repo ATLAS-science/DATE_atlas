@@ -156,6 +156,7 @@ name:gabriela-nicolescu-dblpdjxbfig,Gabriela Nicolescu,G. Nicolescu; G Nicolescu
 name:olivier-sentieys-dblpcixeabe,Olivier Sentieys,,17,0,0,0,0,0,8,2002,2026,2002 2015 2016 2017 2018 2019 2020 2021 2022 2023 2024 2025 2026,29,0,high,one spelling of the name
 name:paolo-ienne-dblpixpienne,Paolo Ienne,P. Ienne,15,0,0,2,0,0,8,2002,2017,2002 2003 2004 2005 2006 2007 2008 2009 2012 2013 2014 2015 2016 2017,38,0,high,one spelling of the name
 name:abbas-rahimi-dblpeixjdfa,Abbas Rahimi,,17,0,0,0,0,3,1,2011,2024,2011 2012 2013 2014 2015 2016 2017 2019 2020 2022 2023 2024,48,0,high,one spelling of the name
+name:luca-gaetano-amaru-dblpbcjxhhbj,Luca Gaetano Amarù,Luca G. Amarù; Luca Amaru,17,0,0,0,0,0,3,2013,2024,2013 2014 2016 2017 2018 2019 2020 2021 2022 2024,40,0,high,"checked (same): dblp has split one person in two (129/7719 and 448/7159); 'Luca Amaru' chairs the logic synthesis sessions of DATE 2017, 2018 and 2021 with P.-E. Gaillardon, P. Vuillod and E. Testa, all of them co-authors of Luca Gaetano Amarù; confirmed by the atlas owner 2026-12-23"
 name:michael-glass-dblpfhxgcah,Michael Glaß,Michael Glass,15,0,0,2,0,0,3,2007,2020,2007 2008 2009 2010 2012 2013 2014 2015 2017 2018 2019 2020,39,0,high,one spelling of the name
 name:andrea-calimera-dblpdgxcjb,Andrea Calimera,,12,2,0,3,0,0,1,2007,2021,2007 2008 2009 2010 2011 2012 2013 2014 2018 2019 2021,32,0,high,one spelling of the name
 name:hao-yu-dblpgexeidcyb,Hao Yu,,17,0,0,0,0,0,1,2012,2025,2012 2013 2014 2015 2016 2020 2021 2022 2023 2024 2025,66,0,high,one spelling of the name
@@ -166,7 +167,6 @@ name:wolfgang-muller-dblpmxwmullerd,Wolfgang Müller,,11,1,0,5,0,0,1,2001,2024,2
 name:yier-jin-dblpdexhfg,Yier Jin,,17,0,0,0,0,0,1,2012,2026,2012 2014 2016 2018 2019 2020 2022 2023 2025 2026,43,0,high,one spelling of the name
 name:fan-yang-dblpcjxdaibyb,Fan Yang,,16,0,0,1,0,0,0,2010,2026,2010 2015 2016 2017 2019 2020 2022 2023 2024 2025 2026,43,0,high,one spelling of the name
 name:janardhan-rao-doppa-dblpddxidff,Janardhan Rao Doppa,,17,0,0,0,0,0,0,2016,2026,2016 2017 2019 2020 2021 2022 2023 2024 2025 2026,30,0,high,one spelling of the name
-name:luca-gaetano-amaru-dblpbcjxhhbj,Luca Gaetano Amarù,Luca G. Amarù,17,0,0,0,0,0,0,2013,2024,2013 2014 2016 2017 2018 2019 2020 2022 2024,40,0,high,one spelling of the name
 name:niraj-k-jha-dblpjxnirajkjha,Niraj K. Jha,,13,2,0,2,0,0,0,1998,2012,1998 1999 2003 2004 2005 2006 2007 2009 2010 2012,23,0,high,one spelling of the name
 name:ru-huang-dblpehxfgbjyb,Ru Huang,,17,0,0,0,0,0,0,2020,2025,2020 2022 2023 2024 2025,59,0,high,one spelling of the name
 name:sharad-malik-dblphjxgjde,Sharad Malik,,17,0,0,0,0,0,0,2001,2026,2001 2003 2004 2005 2013 2015 2016 2017 2021 2022 2026,32,0,high,one spelling of the name
@@ -18628,7 +18628,6 @@ name:endric-schubert-dblpaixhdfg,Endric Schubert,E. Schubert,0,0,0,0,0,2,1,2009,
 name:evgeny-osipov-dblphcxchjf,Evgeny Osipov,,0,0,0,0,0,2,1,2022,2022,2022,0,-1,medium,"speaker or session chair only, known by name"
 name:ioana-vatajelu,Ioana Vatajelu,,0,0,0,0,0,0,3,2018,2023,2018 2021 2023,0,-1,medium,"speaker or session chair only, known by name"
 name:jean-marie-brunet,Jean-Marie Brunet,,0,0,0,0,0,2,1,2021,2021,2021,0,-1,medium,"speaker or session chair only, known by name"
-name:luca-amaru-dblpeeixhbfj,Luca Amaru,,0,0,0,0,0,0,3,2017,2021,2017 2018 2021,0,-1,medium,"speaker or session chair only, known by name"
 name:lukas-krupp-dblpcicxegff,Lukas Krupp,,0,0,0,0,0,1,2,2025,2026,2025 2026,0,-1,medium,"speaker or session chair only, known by name"
 name:maria-michael-dblpccjxbhfi,Maria Michael,,0,0,0,0,0,0,3,2016,2025,2016 2024 2025,0,-1,medium,"speaker or session chair only, known by name"
 name:martin-rajman-dblpiixgfdc,Martin Rajman,,0,0,0,0,0,1,2,2015,2017,2015 2017,0,-1,medium,"speaker or session chair only, known by name"
